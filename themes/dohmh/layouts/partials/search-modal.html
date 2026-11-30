@@ -22,6 +22,28 @@
                             return;
                         }
 
+                        // Pagefind runs a query on every 500ms typing pause and on every filter
+                        // click, so sending a GA event per query logged prefixes ("ast" before
+                        // "asthma") and repeats. Hold the latest term and send it once, when
+                        // the search ends: a result click, the modal closing, or the page going away.
+
+                        let pendingSearchTerm = '';
+
+                        // Sends the held term once, tagged with how the search ended
+
+                        const sendSearchEvent = (outcome) => {
+
+                            if (!pendingSearchTerm || typeof gtag !== 'function') return;
+
+                            gtag('event', 'search', {
+                                search_term: pendingSearchTerm,
+                                search_outcome: outcome
+                            });
+
+                            pendingSearchTerm = '';
+
+                        };
+
                         new PagefindUI({
 
                             element: '#search',
@@ -32,11 +54,7 @@
                             debounceTimeoutMs: 500,
                             processTerm: function (term) {
 
-                                if (typeof gtag === 'function') {
-                                    gtag('event', 'search', {
-                                        search_term: term
-                                    });
-                                }
+                                pendingSearchTerm = term.trim();
 
                                 return term;
 
@@ -69,6 +87,23 @@
                             search_input.select();
 
                         });
+
+                        // A result click navigates away, so send before the page unloads
+
+                        search_root.addEventListener('click', (event) => {
+                            if (event.target.closest('.pagefind-ui__result-link')) {
+                                sendSearchEvent('result_click');
+                            }
+                        });
+
+                        // Bootstrap 4 fires modal events through jQuery only
+
+                        $(search_modal).on('hidden.bs.modal', () => sendSearchEvent('closed'));
+
+                        // Covers leaving the page with the modal still open
+
+                        window.addEventListener('pagehide', () => sendSearchEvent('left_page'));
+
                     });
                 </script>
             </div>
