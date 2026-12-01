@@ -15,7 +15,7 @@ newDataExplorer: true
 headerDE: true
 excludeFooter: true
 tags:
-categories: ["healthoutcomes", "inequality", "injuryandviolence"]
+categories: ["healthoutcomes", "inequality"]
 keywords: ["mortality", "death", "dying", "health"]
 indicators:
   - header: null
