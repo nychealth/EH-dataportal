@@ -7,7 +7,7 @@ draft: false
 <div class="col-md-12 col-sm-12">
       <div class="card card-left-border shadow-sm mb-2 fs-sm">
       <div class="card-body">
-      <h5 class="card-title">Visit Nyc.gov/health/workplaceheat for heat safety guidance and resources for employers and workers.</h5>
+      <h5 class="card-title"><a href="https://www.nyc.gov/site/doh/health/emergency-preparedness/emergencies-extreme-weather-heat.page?article=collapsible9">Visit Nyc.gov/health/workplaceheat for heat safety guidance and resources</a> for employers and workers.</h5>
    </div>
    </div>
 </div>
