@@ -29,16 +29,28 @@
 
                         let pendingSearchTerm = '';
 
-                        // Sends the held term once, tagged with how the search ended
+                        // Sends the held term once, tagged with how the search ended. A result
+                        // click or a page leave unloads the page before gtag.js sends, so those
+                        // two go through site.js's handoff and are sent by the next page.
 
                         const sendSearchEvent = (outcome) => {
 
-                            if (!pendingSearchTerm || typeof gtag !== 'function') return;
+                            if (!pendingSearchTerm) return;
 
-                            gtag('event', 'search', {
+                            const params = {
                                 search_term: pendingSearchTerm,
                                 search_outcome: outcome
-                            });
+                            };
+
+                            if (outcome === 'closed') {
+
+                                if (typeof gtag === 'function') gtag('event', 'search', params);
+
+                            } else if (typeof window.sendAnalyticsEventOnNextPage === 'function') {
+
+                                window.sendAnalyticsEventOnNextPage('search', params);
+
+                            }
 
                             pendingSearchTerm = '';
 
@@ -88,7 +100,7 @@
 
                         });
 
-                        // A result click navigates away, so send before the page unloads
+                        // A result click navigates away; the result page sends the event
 
                         search_root.addEventListener('click', (event) => {
                             if (event.target.closest('.pagefind-ui__result-link')) {
