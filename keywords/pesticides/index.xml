@@ -6,8 +6,15 @@
     <description>Recent content in Pesticides on Environment &amp; Health Data Portal</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 28 May 2021 18:02:58 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Apr 2025 11:14:56 -0400</lastBuildDate>
     <atom:link href="https://a816-dohbesp.nyc.gov/IndicatorPublic/keywords/pesticides/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Pesticide Use by NYC Agencies</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/pesticides-report/</link>
+      <pubDate>Tue, 08 Apr 2025 11:14:56 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/pesticides-report/</guid>
+      <description>&lt;p&gt;Local Law 37 was enacted on May 9, 2005, making New York City (NYC) the largest municipality in the nation to regulate agency use of pesticides on City-owned and -leased property. Local Law 54 of 2007 required agencies to report their pesticide use to the NYC Department of Health and Mental Hygiene (the Health Department) annually. This report summarizes pesticides applied by or on behalf of agencies on City-owned or leased property. When compared with total commercial pesticide use citywide, NYC agency use accounted for an estimated 2% of total volume of liquid pesticides and 20% of total pounds of solid pesticides (based on 2022 reference data, which is the most recent year for which New York State data have been processed). These estimates exclude non-toxic carbon dioxide rodenticide gas applications and mosquito larvicide applications, respectively.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Pesticides</title>
       <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/pesticides/</link>
