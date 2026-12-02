@@ -32,6 +32,16 @@ indicators:
       - 2466
       - 2467
       - 2468
+  - header: null
+    IndicatorID:
+      - 2469
+      - 2470
+      - 2471
+      - 2472
+      - 2473
+      - 2474
+      - 2475
+      - 2483
 related:
   - title: "Economic stability creates health"
     url: "data-stories/economic-stability/"
