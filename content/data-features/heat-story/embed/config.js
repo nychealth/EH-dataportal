@@ -805,23 +805,8 @@ config = {
         },
         */
 
-        {
-            "id": "heat-sensitivity",
-            "title": "Heat story video (QDA)",
-            "themes": ["Heat"],
-            "content": "<p>Navigating heat sensitivity</p>",
-            "videoId": "FqqVJZUWirE", 
-            "mapState": {
-                "lat": 40.7032036,
-                "lng": -73.9191882,
-                "zoom": 12,
-                "layers": [
-                    "nycAfternoon",
-                    "Heat_vulnerability_index"
-                ]
-            }
-        },
-
+        
+/* EI videos, to be added after translation and editing. This one will need to be reuploaded with captions.
                 {
             "id": "bill-stress",
             "title": "Heat story video (EI_0533_1)",
@@ -837,7 +822,7 @@ config = {
                 ]
             }
         },
-
+*/
         {
             "id": "heat-traffic-pollution",
             "title": "Heat, traffic and odors are exhausting",
@@ -1026,6 +1011,23 @@ config = {
             }
         },
 /*QDA published*/
+/* video submission, awaiting more details                
+{
+            "id": "heat-sensitivity",
+            "title": "Heat story video",
+            "themes": ["Heat"],
+            "content": "<p>Navigating heat sensitivity</p>",
+            "videoId": "FqqVJZUWirE", 
+            "mapState": {
+                "lat": 40.7032036,
+                "lng": -73.9191882,
+                "zoom": 12,
+                "layers": [
+                    "nycAfternoon",
+                    "Heat_vulnerability_index"
+                ]
+            }
+        },*/
         {
             "id": "debilitating-heat",
             "title": "Debilitating heat",
@@ -1063,10 +1065,11 @@ config = {
                     "heat_stress" 
                 ]
             }
-        },
+        },*/
         {
             "id": "Unbearable-heat",
             "title": "Unbearable without AC",
+            "themes": ["AC"],
             "content": "My building runs colder than other buildings I've lived in and visited in Washington Heights, but during the summer, it is STILL unbearable without AC. After my unit broke last August and with no budget to repair it, I had to avoid my kitchen and living room due to intense heat and humidity. I suffer from PCOS and other chronic medical conditions. The medications I take for these effect my hormones, and make me very heat-sensitive. My summer activities are often impaired by nausea, fatigue, muscle cramps and intense headaches. My apartment building, management and neighborhood, to my knowledge, have no resources to change the situation.<br><strong>-Washington Heights resident</strong>",
             "marker": {
                 "lat": 40.83448753023138,
@@ -1081,7 +1084,7 @@ config = {
                     "heat_stress" 
                 ]
             }
-        },*/
+        },
 /* SQWM stories */
         {
             "id": "Psychosocial-wellbeing",
@@ -1262,7 +1265,28 @@ config = {
                     "Daytime_summer_surface_temperature"
                 ]
             }
-        }
+        },
+/// Fountain house stories
+
+/// Center for Hope stories
+        {
+            "id": "Hot-and-tired",
+            "title": "Hot and tired",
+            "themes": ["Sleep"],
+            "content": "When outside is extremely hot, I feel extremely hot and tired and finding myself wanting to drink more water. Even my foot swells when its hot outside. At night I sleep with two fans and my head toward the fans and my windows open. The only way I can sleep is when the fans are cooling off my head and I am able to sleep better that way. <br><strong>-Rebecca (she/her), 2026</strong>",
+            "marker": {
+                "lat": 40.61746073955568,
+                "lng": -74.07653407976258,
+            },
+            "mapState": {
+                "lat": 40.61746073955568,
+                "lng": -74.07653407976258,
+                "zoom": 12,
+                "layers": [ 
+                    "Daytime_summer_surface_temperature"
+                ]
+            }
+        } 
     ],
     "themes": [
         "Finances",
