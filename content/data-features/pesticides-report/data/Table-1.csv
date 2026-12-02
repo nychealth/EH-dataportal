@@ -1,6 +1,7 @@
-Pesticide Type,Volume (gallons),Percent of total volume,Weight (pounds),Percent of total weight,Percent without larvicides,Total Applications,Percent of applications
-Rodenticide,"13,879.29",68.93%,"63,843.17",32.73%,47.20%,"142,880.00",16.94%
-Insecticide,"1,005.23",4.99%,"101,097.35",51.83%,30.50%,"695,719.00",82.49%
-Herbicide,"1,318.46",6.55%,"21,989.44",11.27%,16.30%,"3,440.00",0.41%
-Fungicide,"3,838.08",19.06%,"8,133.03",4.17%,6.00%,"1,289.00",0.15%
-Other,93.16,0.46%,0.48,0.00%,0.00%,90.00,0.01%
+Pesticide type,Volume (gallons),Percent of total volume,Percent without CO2 gas,Weight (pounds),Percent of total weight,Percent without larvicides,Total applications,Percent of applications
+Rodenticide,20461.3,75.1%,7.0%,53303.4,26.2%,37.0%,122648,14.6%
+Insecticide,992.8,3.6%,14.0%,73820.1,36.3%,11.0%,714775,84.8%
+Herbicide,1563,5.7%,21.0%,63149.5,31.1%,43.0%,3680,0.4%
+Fungicide,4133.9,15.2%,57.0%,13052,6.4%,9.0%,1497,0.2%
+Other,79,0.3%,1.0%,0.4,0.0%,0.0%,66,0.0%
+Total,27229.9,100.0%,100.0%,203325.3,100.0%,100.0%,842666,100.0%

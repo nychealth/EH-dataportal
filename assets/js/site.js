@@ -62,6 +62,61 @@
         });
     }
 
+    // An event sent on a click that navigates never reaches GA: gtag.js batches hits for a
+    // few seconds and the page unloads first (search_click, checked in Chrome 2026-12-01).
+    // Such events are stored for this tab and sent by the next page it loads.
+
+    const PENDING_EVENTS_KEY = "ehdp_pending_analytics_events";
+
+    // Stores an event for the next page; sends it now if storage is unavailable
+
+    function sendAnalyticsEventOnNextPage(eventName, params = {}) {
+
+        try {
+
+            const pending = JSON.parse(sessionStorage.getItem(PENDING_EVENTS_KEY) || "[]");
+
+            pending.push({ eventName, params });
+            sessionStorage.setItem(PENDING_EVENTS_KEY, JSON.stringify(pending));
+
+        } catch (error) {
+
+            if (canTrackAnalytics()) window.gtag("event", eventName, params);
+
+        }
+    }
+
+    // Sends what the previous page stored; removed before parsing so a bad entry cannot recur
+
+    function sendPendingAnalyticsEvents() {
+
+        let pending = [];
+
+        try {
+
+            const stored = sessionStorage.getItem(PENDING_EVENTS_KEY);
+
+            sessionStorage.removeItem(PENDING_EVENTS_KEY);
+            pending = JSON.parse(stored || "[]");
+
+        } catch (error) {
+
+            return;
+
+        }
+
+        if (!canTrackAnalytics()) return;
+
+        pending.forEach(({ eventName, params }) => window.gtag("event", eventName, params));
+
+    }
+
+    // The search modal's inline script stores its result-click and page-leave events here
+
+    window.sendAnalyticsEventOnNextPage = sendAnalyticsEventOnNextPage;
+
+    sendPendingAnalyticsEvents();
+
     // Delegate common CTA tracking in one place instead of scattering inline handlers.
 
     document.addEventListener("click", (event) => {
@@ -72,7 +127,10 @@
 
         if (clickTarget.classList.contains("pagefind-ui__result-link")) {
 
-            sendAnalyticsEvent("search_click", {
+            // The result link navigates, so this is sent from the result page
+
+            sendAnalyticsEventOnNextPage("search_click", {
+                page: window.location.pathname,
                 page_viewed: clickTarget.href,
                 result_label: getAnalyticsLabel(clickTarget),
             });
