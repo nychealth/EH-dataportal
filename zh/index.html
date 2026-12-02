@@ -44,11 +44,11 @@
 <title>NYC Environment and Health Data Portal</title>
 
 
-<meta name="build_datetime" content='2026年12月1日星期二, EST 下午6:55:51'>
+<meta name="build_datetime" content='2026年12月1日星期二, EST 下午7:43:46'>
 <meta name="build_environment" content='prod_prod'>
 <meta name="git_branch" content='production'>
-<meta name="git_last_hash" content='8ab810aba6'>
-<meta name="git_last_msg" content='Merge pull request #1594 from nychealth:content-pesticides'>
+<meta name="git_last_hash" content='8be863f487'>
+<meta name="git_last_msg" content='Merge pull request #1592 from nychealth:feature-search-term-analytics'>
 
 
         <link rel="alternate" hreflang="en" href="https://a816-dohbesp.nyc.gov/IndicatorPublic/" title="English">
@@ -1071,6 +1071,40 @@
                             return;
                         }
 
+                        
+                        
+                        
+                        
+
+                        let pendingSearchTerm = '';
+
+                        
+                        
+                        
+
+                        const sendSearchEvent = (outcome) => {
+
+                            if (!pendingSearchTerm) return;
+
+                            const params = {
+                                search_term: pendingSearchTerm,
+                                search_outcome: outcome
+                            };
+
+                            if (outcome === 'closed') {
+
+                                if (typeof gtag === 'function') gtag('event', 'search', params);
+
+                            } else if (typeof window.sendAnalyticsEventOnNextPage === 'function') {
+
+                                window.sendAnalyticsEventOnNextPage('search', params);
+
+                            }
+
+                            pendingSearchTerm = '';
+
+                        };
+
                         new PagefindUI({
 
                             element: '#search',
@@ -1081,11 +1115,7 @@
                             debounceTimeoutMs: 500,
                             processTerm: function (term) {
 
-                                if (typeof gtag === 'function') {
-                                    gtag('event', 'search', {
-                                        search_term: term
-                                    });
-                                }
+                                pendingSearchTerm = term.trim();
 
                                 return term;
 
@@ -1118,6 +1148,23 @@
                             search_input.select();
 
                         });
+
+                        
+
+                        search_root.addEventListener('click', (event) => {
+                            if (event.target.closest('.pagefind-ui__result-link')) {
+                                sendSearchEvent('result_click');
+                            }
+                        });
+
+                        
+
+                        $(search_modal).on('hidden.bs.modal', () => sendSearchEvent('closed'));
+
+                        
+
+                        window.addEventListener('pagehide', () => sendSearchEvent('left_page'));
+
                     });
                 </script>
             </div>
@@ -1355,8 +1402,8 @@
 
 <script
     type="text/javascript"
-    src="/IndicatorPublic/js/site.5059925e078263ff.js"
-    integrity="sha512-lx6l6X2f4LZTW6z7Uuht0oUdZKl6qI6CVWVHHakMNAhTGoMy4V525mqnSG3e7biz3oH3HbcyrpR/AARk9XsYQQ=="
+    src="/IndicatorPublic/js/site.fef927cec1fd7165.js"
+    integrity="sha512-zDEtMWjFcXn3M3XGBbQ03JvZzX1nY/f22Dp0mu6&#43;OCIBK9UZkVN&#43;q1&#43;&#43;9peWVyDLc2KKa1p3&#43;pg4EQlJm6kZRA=="
 ></script>
 
     <script type="text/javascript" src="/IndicatorPublic/js/accessible-autocomplete.min.20e7e606a030b0c1.js" integrity="sha512-oo28/kU49CzsZKQudUKfhzvYZkH&#43;oLMms6SAC1mRe5m4d9NxWwdAX/NpF&#43;2ePMCHP3tYplkF/1CM1C6MQnpfmg=="></script>

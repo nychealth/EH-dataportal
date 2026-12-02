@@ -1077,6 +1077,40 @@ function getUHFs(from, geo) {
                             return;
                         }
 
+                        
+                        
+                        
+                        
+
+                        let pendingSearchTerm = '';
+
+                        
+                        
+                        
+
+                        const sendSearchEvent = (outcome) => {
+
+                            if (!pendingSearchTerm) return;
+
+                            const params = {
+                                search_term: pendingSearchTerm,
+                                search_outcome: outcome
+                            };
+
+                            if (outcome === 'closed') {
+
+                                if (typeof gtag === 'function') gtag('event', 'search', params);
+
+                            } else if (typeof window.sendAnalyticsEventOnNextPage === 'function') {
+
+                                window.sendAnalyticsEventOnNextPage('search', params);
+
+                            }
+
+                            pendingSearchTerm = '';
+
+                        };
+
                         new PagefindUI({
 
                             element: '#search',
@@ -1087,11 +1121,7 @@ function getUHFs(from, geo) {
                             debounceTimeoutMs: 500,
                             processTerm: function (term) {
 
-                                if (typeof gtag === 'function') {
-                                    gtag('event', 'search', {
-                                        search_term: term
-                                    });
-                                }
+                                pendingSearchTerm = term.trim();
 
                                 return term;
 
@@ -1124,6 +1154,23 @@ function getUHFs(from, geo) {
                             search_input.select();
 
                         });
+
+                        
+
+                        search_root.addEventListener('click', (event) => {
+                            if (event.target.closest('.pagefind-ui__result-link')) {
+                                sendSearchEvent('result_click');
+                            }
+                        });
+
+                        
+
+                        $(search_modal).on('hidden.bs.modal', () => sendSearchEvent('closed'));
+
+                        
+
+                        window.addEventListener('pagehide', () => sendSearchEvent('left_page'));
+
                     });
                 </script>
             </div>
@@ -1361,8 +1408,8 @@ function getUHFs(from, geo) {
 
 <script
     type="text/javascript"
-    src="/IndicatorPublic/js/site.5059925e078263ff.js"
-    integrity="sha512-lx6l6X2f4LZTW6z7Uuht0oUdZKl6qI6CVWVHHakMNAhTGoMy4V525mqnSG3e7biz3oH3HbcyrpR/AARk9XsYQQ=="
+    src="/IndicatorPublic/js/site.fef927cec1fd7165.js"
+    integrity="sha512-zDEtMWjFcXn3M3XGBbQ03JvZzX1nY/f22Dp0mu6&#43;OCIBK9UZkVN&#43;q1&#43;&#43;9peWVyDLc2KKa1p3&#43;pg4EQlJm6kZRA=="
 ></script>
 
     
