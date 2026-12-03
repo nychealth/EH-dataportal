@@ -1286,6 +1286,61 @@ config = {
                     "Daytime_summer_surface_temperature"
                 ]
             }
+        },
+        {
+            "id": "Not-enough-shade-trees",
+            "title": "Not enough shade",
+            "themes": ["Heat, Public space"],
+            "content": "One day this past summer my sisters and I went to take a walk in the park and while walking I got very hot, thirsty and dizzy. My eyes went black and I could not see. So I sat down because I could not see to walk. I got very tired but I had a bottle of water. I sat and drank it and rested a while until my sight was recovered and got up and started walking again. Then I decided to have a slice of pizza at the a restaurant close to the park and I sat a while in a restaurant. I went home to lie down a bit with fan toward my body and that helped me feel better. I do not think we have enough trees to provide shade in the North Shore of Staten Island. <br><strong>-Theresa (she/her), 2026</strong>",
+            "marker": {
+                "lat": 40.61455542134453,
+                "lng": -74.07683583333352,
+            },
+            "mapState": {
+                "lat": 40.61455542134453,
+                "lng": -74.07683583333352,
+                "zoom": 12,
+                "layers": [ 
+                    "Daytime_summer_surface_temperature"
+                ]
+            }
+        },
+        {
+            "id": "COPD-and-heat",
+            "title": "Hot weather makes my COPD worse",
+            "themes": ["AC, Heat"],
+            "content": "I have COPD and the hot weather makes it worse and I suffer from challenges with my respiratory [system]. Due to the heat I had to visit the ER at Staten Island University Hospital about four times this past summer because of the heat. I use a fan to circulate the air from my AC because I have an old AC. We have a cooling center in the Y close to my apartment. <br><strong>-Tina (she/her), 2026</strong>",
+            "marker": {
+                "lat": 40.60311688584422,
+                "lng": -74.10267654650798,
+            },
+            "mapState": {
+                "lat": 40.60311688584422,
+                "lng": -74.10267654650798,
+                "zoom": 12,
+                "layers": [ 
+                    "Household_air_conditioning"
+                ]
+            }
+        },
+        {
+            "id": "Another-AC-is-too-expensive",
+            "title": "I have to sleep in the living room",
+            "themes": ["Sleep, AC, Heat"],
+            "content": "I suffer with diabetes and high blood pressure and when it gets hot I get sick often usually with dizziness and a lot of headaches and my daughter who I live with takes care of me. We have one AC at home in the living room and I have a fan in my bedroom but when it gets very hot I have to sleep in the living room which is very uncomfortable for me sometimes but we cannot afford another AC even though the one we have is old and don't work well. Our electric bill was very high because we used the AC a lot in June and July and August, even September. We paid some but not all because it cost a lot of money. We need help but I'm old and cannot work no more so everything falls on my daughter so its hard for us. <br><strong>-Mabel (she/her), 2026</strong>",
+            "marker": {
+                "lat":  40.61971913989212,
+                "lng": -74.09487781767089,
+            },
+            "mapState": {
+                "lat": 40.61971913989212,
+                "lng": -74.09487781767089,
+                "zoom": 12,
+                "layers": [ 
+                    "Daytime_summer_surface_temperature",
+                    "Household_air_conditioning"
+                ]
+            }
         } 
     ],
     "themes": [
