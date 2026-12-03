@@ -1311,12 +1311,12 @@ config = {
             "themes": ["AC, Heat"],
             "content": "I have COPD and the hot weather makes it worse and I suffer from challenges with my respiratory [system]. Due to the heat I had to visit the ER at Staten Island University Hospital about four times this past summer because of the heat. I use a fan to circulate the air from my AC because I have an old AC. We have a cooling center in the Y close to my apartment. <br><strong>-Tina (she/her), 2026</strong>",
             "marker": {
-                "lat": 40.60311688584422,
-                "lng": -74.10267654650798,
+                "lat": 40.63784527111844,
+                "lng": -74.0966952204729,
             },
             "mapState": {
-                "lat": 40.60311688584422,
-                "lng": -74.10267654650798,
+                "lat": 40.63784527111844,
+                "lng": -74.0966952204729,
                 "zoom": 12,
                 "layers": [ 
                     "Household_air_conditioning"
