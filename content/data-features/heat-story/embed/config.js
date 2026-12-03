@@ -1341,6 +1341,24 @@ config = {
                 ]
             }
         },
+        {
+            "id": "does-not-cool-down",
+            "title": "It doesn't cool down even if the outside temp drops",
+            "themes": ["Heat"],
+            "content": "Our old apartment didn't get a lot of direct sunlight, and it was noticeably cooler than the outside temperature well into the summer. <br>Last year we moved to a new apartment, on the top floor of the building. It has two exterior walls that get direct sunlight through the day, plus the roof. As a result, the apartment gets very hot early in the summer and stays hot, with those walls soaking up heat. It doesn't cool down even if the outside temp drops. The difference is really noticeable. <br><strong>-M, 2025</strong>",
+            "marker": {
+                "lat": 40.651356457056885,
+                "lng": -73.95899182208889,
+            },
+            "mapState": {
+                "lat": 40.651356457056885,
+                "lng": -73.95899182208889,
+                "zoom": 12,
+                "layers": [ 
+                    "Daytime_summer_surface_temperature"
+                ]
+            }
+        },
 /// Center for Hope stories
         {
             "id": "Hot-and-tired",
