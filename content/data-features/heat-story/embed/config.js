@@ -1267,7 +1267,61 @@ config = {
             }
         },
 /// Fountain house stories
-
+        {
+            "id": "prefer-to-go-out-at-night",
+            "title": "I prefer to go out at night or early morning",
+            "themes": ["Public space"],
+            "content": "My home is not too hot because I have one AC. I leave bedrooms doors open for the AC to cool those rooms and one room also uses a fan. My neighborhood provides a sprinkler in the park for children in the summer. Also the local library is a cooling center during heat waves and a good place to go when feeling hot. In hot weather I am the hottest on streets that don't have shade from trees especially during the day time so I prefer to go out at night or early morning. <br><strong>-Morris Park Resident (she/her), 2025</strong>",
+            "marker": {
+                "lat": 40.84669669335699,
+                "lng": -73.85989943558194,
+            },
+            "mapState": {
+                "lat": 40.84669669335699,
+                "lng": -73.85989943558194,
+                "zoom": 12,
+                "layers": [ 
+                    "nycHiEvening",
+                    "Vegetative_cover"
+                ]
+            }
+        },
+/*        {
+            "id": "difficult-to-sleep",
+            "title": "It is difficult to sleep when its hot",
+            "themes": ["Sleep"],
+            "content": "Sometimes it feels hotter in my home than it is outside. It is difficult to sleep when its hot. <br><strong> (she/her), 2025</strong>",
+            "marker": {
+                "lat": 40.845947233113925,
+                "lng": -73.93297858763457,
+            },
+            "mapState": {
+                "lat": 40.845947233113925,
+                "lng": -73.93297858763457,
+                "zoom": 12,
+                "layers": [ 
+                    "Heat_vulnerability_index"
+                ]
+            }
+        },*/
+        {
+            "id": "sometimes-sleep",
+            "title": "My daily activity isn't too affected—but sometimes my sleep is",
+            "themes": ["Public space, Sleep"],
+            "content": "My home isn't too hot. My daily activity isn't too affected by the heat but sometimes my sleep is. There's a lot of trees in the neighborhood that provide shade to keep cool under but other than that I do not know how else the neighborhood helps myself or others cool [off]. I feel hottest when I'm outside. My home is comfortably cool because I have AC. There isn't anything in particular in my neighborhood that makes too hot but the trees do help keep cool. <br><strong> Serafin (he/they), 2025</strong>",
+            "marker": {
+                "lat": 40.76882349134734,
+                "lng": -73.98958805960328,
+            },
+            "mapState": {
+                "lat": 40.76882349134734,
+                "lng": -73.98958805960328,
+                "zoom": 12,
+                "layers": [ 
+                    "Vegetative_cover"
+                ]
+            }
+        },
 /// Center for Hope stories
         {
             "id": "Hot-and-tired",
@@ -1293,12 +1347,12 @@ config = {
             "themes": ["Heat, Public space"],
             "content": "One day this past summer my sisters and I went to take a walk in the park and while walking I got very hot, thirsty and dizzy. My eyes went black and I could not see. So I sat down because I could not see to walk. I got very tired but I had a bottle of water. I sat and drank it and rested a while until my sight was recovered and got up and started walking again. Then I decided to have a slice of pizza at the a restaurant close to the park and I sat a while in a restaurant. I went home to lie down a bit with fan toward my body and that helped me feel better. I do not think we have enough trees to provide shade in the North Shore of Staten Island. <br><strong>-Theresa (she/her), 2026</strong>",
             "marker": {
-                "lat": 40.61455542134453,
-                "lng": -74.07683583333352,
+                "lat": 40.61984898288348,
+                "lng": -74.07712519068768,
             },
             "mapState": {
-                "lat": 40.61455542134453,
-                "lng": -74.07683583333352,
+                "lat": 40.61984898288348,
+                "lng": -74.07712519068768,
                 "zoom": 12,
                 "layers": [ 
                     "Daytime_summer_surface_temperature"
