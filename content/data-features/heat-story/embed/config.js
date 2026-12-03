@@ -43,6 +43,7 @@
  *     id: unique id of the story
  *     title: title to use to display the story
  *     content: html blob for the story
+ *     videoId: optional YouTube video ID to embed in the story popup
  *     mapState: map state to use for showing the story
  *         lat: latitude for the story
  *         lng: longitude for the story
@@ -804,6 +805,24 @@ config = {
         },
         */
 
+        
+/* EI videos, to be added after translation and editing. This one will need to be reuploaded with captions.
+                {
+            "id": "bill-stress",
+            "title": "Heat story video (EI_0533_1)",
+            "themes": ["Mental health"],
+            "content": "<p>Navigating stress and mental health</p>",
+            "videoId": "y3j6fgSu4oU", 
+            "mapState": {
+                "lat": 40.742017,
+                "lng": -74.008234, // note that these lat longs are made up - can change if interviewee shares info
+                "zoom": 12,
+                "layers": [
+                    "Heat_vulnerability_index"
+                ]
+            }
+        },
+*/
         {
             "id": "heat-traffic-pollution",
             "title": "Heat, traffic and odors are exhausting",
@@ -992,6 +1011,23 @@ config = {
             }
         },
 /*QDA published*/
+/* video submission, awaiting more details                
+{
+            "id": "heat-sensitivity",
+            "title": "Heat story video",
+            "themes": ["Heat"],
+            "content": "<p>Navigating heat sensitivity</p>",
+            "videoId": "FqqVJZUWirE", 
+            "mapState": {
+                "lat": 40.7032036,
+                "lng": -73.9191882,
+                "zoom": 12,
+                "layers": [
+                    "nycAfternoon",
+                    "Heat_vulnerability_index"
+                ]
+            }
+        },*/
         {
             "id": "debilitating-heat",
             "title": "Debilitating heat",
@@ -1029,10 +1065,11 @@ config = {
                     "heat_stress" 
                 ]
             }
-        },
+        },*/
         {
             "id": "Unbearable-heat",
             "title": "Unbearable without AC",
+            "themes": ["AC"],
             "content": "My building runs colder than other buildings I've lived in and visited in Washington Heights, but during the summer, it is STILL unbearable without AC. After my unit broke last August and with no budget to repair it, I had to avoid my kitchen and living room due to intense heat and humidity. I suffer from PCOS and other chronic medical conditions. The medications I take for these effect my hormones, and make me very heat-sensitive. My summer activities are often impaired by nausea, fatigue, muscle cramps and intense headaches. My apartment building, management and neighborhood, to my knowledge, have no resources to change the situation.<br><strong>-Washington Heights resident</strong>",
             "marker": {
                 "lat": 40.83448753023138,
@@ -1047,7 +1084,7 @@ config = {
                     "heat_stress" 
                 ]
             }
-        },*/
+        },
 /* SQWM stories */
         {
             "id": "Psychosocial-wellbeing",
@@ -1228,10 +1265,178 @@ config = {
                     "Daytime_summer_surface_temperature"
                 ]
             }
-        }
+        },
+/// Fountain house stories
+        {
+            "id": "prefer-to-go-out-at-night",
+            "title": "I prefer to go out at night or early morning",
+            "themes": ["Public space"],
+            "content": "My home is not too hot because I have one AC. I leave bedrooms doors open for the AC to cool those rooms and one room also uses a fan. My neighborhood provides a sprinkler in the park for children in the summer. Also the local library is a cooling center during heat waves and a good place to go when feeling hot. In hot weather I am the hottest on streets that don't have shade from trees especially during the day time so I prefer to go out at night or early morning. <br><strong>-Morris Park Resident (she/her), 2025</strong>",
+            "marker": {
+                "lat": 40.84669669335699,
+                "lng": -73.85989943558194,
+            },
+            "mapState": {
+                "lat": 40.84669669335699,
+                "lng": -73.85989943558194,
+                "zoom": 12,
+                "layers": [ 
+                    "nycHiEvening",
+                    "Vegetative_cover"
+                ]
+            }
+        },
+/* emailed and waiting for approval       {
+            "id": "difficult-to-sleep",
+            "title": "It is difficult to sleep when its hot",
+            "themes": ["Sleep"],
+            "content": "Sometimes it feels hotter in my home than it is outside. It is difficult to sleep when its hot. <br><strong> (she/her), 2025</strong>",
+            "marker": {
+                "lat": 40.845947233113925,
+                "lng": -73.93297858763457,
+            },
+            "mapState": {
+                "lat": 40.845947233113925,
+                "lng": -73.93297858763457,
+                "zoom": 12,
+                "layers": [ 
+                    "Heat_vulnerability_index"
+                ]
+            }
+        },*/
+        /* emailed and waiting for approval {
+            "id": "sometimes-sleep",
+            "title": "My daily activity isn't too affected—but sometimes my sleep is",
+            "themes": ["Public space, Sleep"],
+            "content": "My home isn't too hot. My daily activity isn't too affected by the heat but sometimes my sleep is. There's a lot of trees in the neighborhood that provide shade to keep cool under but other than that I do not know how else the neighborhood helps myself or others cool [off]. I feel hottest when I'm outside. My home is comfortably cool because I have AC. There isn't anything in particular in my neighborhood that makes too hot but the trees do help keep cool. <br><strong> Serafin (he/they), 2025</strong>",
+            "marker": {
+                "lat": 40.76882349134734,
+                "lng": -73.98958805960328,
+            },
+            "mapState": {
+                "lat": 40.76882349134734,
+                "lng": -73.98958805960328,
+                "zoom": 12,
+                "layers": [ 
+                    "Vegetative_cover"
+                ]
+            }
+        },*/
+/// Misc stories
+        {
+            "id": "extreme-heat-issue",
+            "title": "Afraid AC contributes to the extreme heat issue",
+            "themes": ["AC"],
+            "content": "During extreme heat, I feel suffocated both outdoors and in my home until I turn on my AC. My windows are not sealed properly because as soon as I turn off my AC my apartment is hot within minutes. This is stressful on my electric bill but I also am concerned that it contributes to the extreme heat issue. When I am outdoors, I stay cool but going to green spaces and near waterways like Randall's Island. <br><strong>-Danielle (she/her), Harlem resident, 2026</strong>",
+            "marker": {
+                "lat": 40.814531074216674,
+                "lng": -73.93472633608857,
+            },
+            "mapState": {
+                "lat": 40.814531074216674,
+                "lng": -73.93472633608857,
+                "zoom": 12,
+                "layers": [ 
+                    "Daytime_summer_surface_temperature"
+                ]
+            }
+        },
+        {
+            "id": "does-not-cool-down",
+            "title": "It doesn't cool down even if the outside temp drops",
+            "themes": ["Heat"],
+            "content": "Our old apartment didn't get a lot of direct sunlight, and it was noticeably cooler than the outside temperature well into the summer. <br>Last year we moved to a new apartment, on the top floor of the building. It has two exterior walls that get direct sunlight through the day, plus the roof. As a result, the apartment gets very hot early in the summer and stays hot, with those walls soaking up heat. It doesn't cool down even if the outside temp drops. The difference is really noticeable. <br><strong>-M, 2025</strong>",
+            "marker": {
+                "lat": 40.651356457056885,
+                "lng": -73.95899182208889,
+            },
+            "mapState": {
+                "lat": 40.651356457056885,
+                "lng": -73.95899182208889,
+                "zoom": 12,
+                "layers": [ 
+                    "Daytime_summer_surface_temperature"
+                ]
+            }
+        },
+/// Center for Hope stories
+        {
+            "id": "Hot-and-tired",
+            "title": "Hot and tired",
+            "themes": ["Sleep"],
+            "content": "When outside is extremely hot, I feel extremely hot and tired and finding myself wanting to drink more water. Even my foot swells when its hot outside. At night I sleep with two fans and my head toward the fans and my windows open. The only way I can sleep is when the fans are cooling off my head and I am able to sleep better that way. <br><strong>-Rebecca (she/her), 2026</strong>",
+            "marker": {
+                "lat": 40.61746073955568,
+                "lng": -74.07653407976258,
+            },
+            "mapState": {
+                "lat": 40.61746073955568,
+                "lng": -74.07653407976258,
+                "zoom": 12,
+                "layers": [ 
+                    "Daytime_summer_surface_temperature"
+                ]
+            }
+        },
+        {
+            "id": "Not-enough-shade-trees",
+            "title": "Not enough shade",
+            "themes": ["Heat, Public space"],
+            "content": "One day this past summer my sisters and I went to take a walk in the park and while walking I got very hot, thirsty and dizzy. My eyes went black and I could not see. So I sat down because I could not see to walk. I got very tired but I had a bottle of water. I sat and drank it and rested a while until my sight was recovered and got up and started walking again. Then I decided to have a slice of pizza at the a restaurant close to the park and I sat a while in a restaurant. I went home to lie down a bit with fan toward my body and that helped me feel better. I do not think we have enough trees to provide shade in the North Shore of Staten Island. <br><strong>-Theresa (she/her), 2026</strong>",
+            "marker": {
+                "lat": 40.61984898288348,
+                "lng": -74.07712519068768,
+            },
+            "mapState": {
+                "lat": 40.61984898288348,
+                "lng": -74.07712519068768,
+                "zoom": 12,
+                "layers": [ 
+                    "Daytime_summer_surface_temperature"
+                ]
+            }
+        },
+        {
+            "id": "COPD-and-heat",
+            "title": "Hot weather makes my COPD worse",
+            "themes": ["AC, Heat"],
+            "content": "I have COPD and the hot weather makes it worse and I suffer from challenges with my respiratory [system]. Due to the heat I had to visit the ER at Staten Island University Hospital about four times this past summer because of the heat. I use a fan to circulate the air from my AC because I have an old AC. We have a cooling center in the Y close to my apartment. <br><strong>-Tina (she/her), 2026</strong>",
+            "marker": {
+                "lat": 40.63784527111844,
+                "lng": -74.0966952204729,
+            },
+            "mapState": {
+                "lat": 40.63784527111844,
+                "lng": -74.0966952204729,
+                "zoom": 12,
+                "layers": [ 
+                    "Household_air_conditioning"
+                ]
+            }
+        },
+        {
+            "id": "Another-AC-is-too-expensive",
+            "title": "I have to sleep in the living room",
+            "themes": ["Sleep, AC, Heat"],
+            "content": "I suffer with diabetes and high blood pressure and when it gets hot I get sick often usually with dizziness and a lot of headaches and my daughter who I live with takes care of me. We have one AC at home in the living room and I have a fan in my bedroom but when it gets very hot I have to sleep in the living room which is very uncomfortable for me sometimes but we cannot afford another AC even though the one we have is old and don't work well. Our electric bill was very high because we used the AC a lot in June and July and August, even September. We paid some but not all because it cost a lot of money. We need help but I'm old and cannot work no more so everything falls on my daughter so its hard for us. <br><strong>-Mabel (she/her), 2026</strong>",
+            "marker": {
+                "lat":  40.61971913989212,
+                "lng": -74.09487781767089,
+            },
+            "mapState": {
+                "lat": 40.61971913989212,
+                "lng": -74.09487781767089,
+                "zoom": 12,
+                "layers": [ 
+                    "Daytime_summer_surface_temperature",
+                    "Household_air_conditioning"
+                ]
+            }
+        } 
     ],
     "themes": [
         "Finances",
+        "Heat",
         "AC",
         "Public space",
         "Caregiving",
