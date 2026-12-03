@@ -1286,7 +1286,7 @@ config = {
                 ]
             }
         },
-/*        {
+/* emailed and waiting for approval       {
             "id": "difficult-to-sleep",
             "title": "It is difficult to sleep when its hot",
             "themes": ["Sleep"],
@@ -1304,7 +1304,7 @@ config = {
                 ]
             }
         },*/
-        {
+        /* emailed and waiting for approval {
             "id": "sometimes-sleep",
             "title": "My daily activity isn't too affected—but sometimes my sleep is",
             "themes": ["Public space, Sleep"],
@@ -1319,6 +1319,25 @@ config = {
                 "zoom": 12,
                 "layers": [ 
                     "Vegetative_cover"
+                ]
+            }
+        },*/
+/// Misc stories
+        {
+            "id": "extreme-heat-issue",
+            "title": "Afraid AC contributes to the extreme heat issue",
+            "themes": ["AC"],
+            "content": "During extreme heat, I feel suffocated both outdoors and in my home until I turn on my AC. My windows are not sealed properly because as soon as I turn off my AC my apartment is hot within minutes. This is stressful on my electric bill but I also am concerned that it contributes to the extreme heat issue. When I am outdoors, I stay cool but going to green spaces and near waterways like Randall's Island. <br><strong>-Danielle (she/her), Harlem resident, 2026</strong>",
+            "marker": {
+                "lat": 40.814531074216674,
+                "lng": -73.93472633608857,
+            },
+            "mapState": {
+                "lat": 40.814531074216674,
+                "lng": -73.93472633608857,
+                "zoom": 12,
+                "layers": [ 
+                    "Daytime_summer_surface_temperature"
                 ]
             }
         },
