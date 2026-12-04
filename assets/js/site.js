@@ -117,6 +117,50 @@
 
     sendPendingAnalyticsEvents();
 
+    // True when the click loads another page of this site in this tab, which unloads this one.
+    // A new tab, a download or an in-page anchor leaves this page alive to send the event.
+    // Another site unloads it too, but its next page cannot send for us, so that is sent now.
+
+    function clickLoadsSitePage(event, element) {
+
+        if (element.tagName !== "A" || !element.href) return false;
+
+        const opensElsewhere =
+            event.defaultPrevented ||
+            event.ctrlKey || event.metaKey || event.shiftKey || event.altKey ||
+            element.hasAttribute("download") ||
+            (element.target && element.target !== "_self");
+
+        if (opensElsewhere) return false;
+
+        const destination = new URL(element.href);
+
+        // element.href keeps a bare "#", which URL.hash reports as empty
+
+        const isInPageAnchor =
+            destination.pathname === window.location.pathname &&
+            destination.search === window.location.search &&
+            element.href.includes("#");
+
+        return destination.origin === window.location.origin && !isInPageAnchor;
+
+    }
+
+    // Sends a click event from the next page when the click leaves this one, otherwise now
+
+    function sendClickAnalyticsEvent(event, element, eventName, params) {
+
+        if (clickLoadsSitePage(event, element)) {
+
+            sendAnalyticsEventOnNextPage(eventName, { page: window.location.pathname, ...params });
+
+        } else {
+
+            sendAnalyticsEvent(eventName, params);
+
+        }
+    }
+
     // Delegate common CTA tracking in one place instead of scattering inline handlers.
 
     document.addEventListener("click", (event) => {
@@ -181,7 +225,7 @@
 
             if (!clickLabel) return;
 
-            sendAnalyticsEvent("click_homepage_link", {
+            sendClickAnalyticsEvent(event, clickTarget, "click_homepage_link", {
                 homepage_section: homepageSection.dataset.homepageSection,
                 homepage_label: clickLabel,
                 click_url: getClickUrl(clickTarget),
@@ -192,7 +236,7 @@
 
         if (clickTarget.classList.contains("link-track")) {
 
-            sendAnalyticsEvent("click_topic_link", {
+            sendClickAnalyticsEvent(event, clickTarget, "click_topic_link", {
                 click_url: getClickUrl(clickTarget),
                 click_label: getAnalyticsLabel(clickTarget),
             });
@@ -214,7 +258,7 @@
 
             if (!clickLabel) return;
 
-            sendAnalyticsEvent("click_navigation", {
+            sendClickAnalyticsEvent(event, clickTarget, "click_navigation", {
                 navigation_region: navigationRoot.id === "global-header" ? "header" : "footer",
                 navigation_label: clickLabel,
                 click_url: clickUrl,
