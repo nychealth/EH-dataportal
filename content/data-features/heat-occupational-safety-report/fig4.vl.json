@@ -1,6 +1,6 @@
 {
     "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-    "description": "Table-style heatmap of the estimated increase in workplace injury and illness risk compared with a 70°F day, for 20 NYC industry sectors on 80°F, 90°F and 95°F days. Construction shows the largest increases (+13% at 80°F, +22% at 90°F and 95°F). Schools and education show no observed increase at any temperature, and four sectors have too few claims to estimate.",
+    "description": "Table-style heatmap of the estimated increase in workplace injury and illness risk compared with a 70°F day, for the 10 NYC industry sectors with the largest increase on a 95°F day, on 80°F, 90°F and 95°F days, ordered from largest to smallest. Construction shows the largest increases (+13% at 80°F, +22% at 90°F and 95°F), and retail trade the smallest of the ten (+6% at 95°F). Wholesale trade shows no observed increase at 80°F.",
     "width": "container",
     "height": {"step": 40},
     "params": [
@@ -19,6 +19,7 @@
         }
     },
     "transform": [
+        {"filter": "datum.exclude !== 'Yes'"},
         {"calculate": "datum.temperature_F + '°F'", "as": "temp_label"},
         {"calculate": "datum.figure_display === 'Increase'", "as": "is_increase"},
         {"calculate": "isValid(datum.percent_change) ? datum.percent_change : 0", "as": "fill_value"},

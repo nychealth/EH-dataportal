@@ -1,0 +1,398 @@
+{
+    "data-features/congestion-pricing-report/index.md": {
+        "lastmod": "2026-08-14",
+        "commit": "ba088aba37",
+        "landed": "3abda9289d",
+        "reason": "image changed"
+    },
+    "data-features/cooling-info/index.md": {
+        "lastmod": "2026-06-02",
+        "commit": "b74c981fd6",
+        "landed": "b73a26c7e6",
+        "reason": "override"
+    },
+    "data-features/find-your-uhf/index.md": {
+        "lastmod": "2026-05-08",
+        "commit": "ac1030745f",
+        "landed": "0116b1f716",
+        "reason": "link changed"
+    },
+    "data-features/heat-report-archive/2021.md": {
+        "lastmod": "2026-05-08",
+        "commit": "ac1030745f",
+        "landed": "0116b1f716",
+        "reason": "link changed"
+    },
+    "data-features/heat-report-archive/2022.md": {
+        "lastmod": "2026-05-08",
+        "commit": "ac1030745f",
+        "landed": "0116b1f716",
+        "reason": "link changed"
+    },
+    "data-features/heat-report-archive/2023.md": {
+        "lastmod": "2026-05-08",
+        "commit": "5414862024",
+        "landed": "0116b1f716",
+        "reason": "link changed"
+    },
+    "data-features/heat-report-archive/2024/index.md": {
+        "lastmod": "2026-05-08",
+        "commit": "5414862024",
+        "landed": "0116b1f716",
+        "reason": "link changed"
+    },
+    "data-features/heat-report-archive/2025/index.md": {
+        "lastmod": "2026-11-14",
+        "commit": "00d8daffa5",
+        "landed": "696aa455ae",
+        "reason": "link changed"
+    },
+    "data-features/heat-report/index.md": {
+        "lastmod": "2026-11-14",
+        "commit": "00d8daffa5",
+        "landed": "696aa455ae",
+        "reason": "link changed"
+    },
+    "data-features/heat-story/index.md": {
+        "lastmod": "2026-05-08",
+        "commit": "ac1030745f",
+        "landed": "0116b1f716",
+        "reason": "link changed"
+    },
+    "data-features/heat-syndrome/index.md": {
+        "lastmod": "2025-06-03",
+        "commit": "4ed03e3d52",
+        "landed": "0940fd0501",
+        "reason": "number changed"
+    },
+    "data-features/hvi/index.md": {
+        "lastmod": "2025-06-03",
+        "commit": "95b28d58d8",
+        "landed": "0940fd0501",
+        "reason": "text changed"
+    },
+    "data-features/leading-causes/index.md": {
+        "lastmod": "2026-11-19",
+        "commit": "92684a6a07",
+        "landed": "a12647f777",
+        "reason": "number changed"
+    },
+    "data-features/neighborhood-air-quality/index.md": {
+        "lastmod": "2026-10-30",
+        "commit": "0fefefeca1",
+        "landed": "a77f7d4991",
+        "reason": "override"
+    },
+    "data-features/nyccas/index.md": {
+        "lastmod": "2026-04-22",
+        "commit": "bc83684210",
+        "landed": "b160532624",
+        "reason": "data changed"
+    },
+    "data-features/pesticides-report/index.md": {
+        "lastmod": "2026-12-01",
+        "commit": "02ced71eb6",
+        "landed": "8ab810aba6",
+        "reason": "chart changed"
+    },
+    "data-features/proximity/index.md": {
+        "lastmod": "2026-10-06",
+        "commit": "105857624f",
+        "landed": "88be0ea280",
+        "reason": "link changed"
+    },
+    "data-features/rat-mitigation-zones/index.md": {
+        "lastmod": "2026-05-08",
+        "commit": "d04a8889ad",
+        "landed": "bce0226d6a",
+        "reason": "override"
+    },
+    "data-features/rat-report/index.md": {
+        "lastmod": "2025-12-02",
+        "commit": "80e3706195",
+        "landed": "128be5ba4f",
+        "reason": "chart changed"
+    },
+    "data-features/rats-in-your-neighborhood/index.md": {
+        "lastmod": "2026-10-23",
+        "commit": "c8ad18cb32",
+        "landed": "9079fffacf",
+        "reason": "data changed"
+    },
+    "data-features/realtime-air-quality/index.md": {
+        "lastmod": "2026-10-30",
+        "commit": "0fefefeca1",
+        "landed": "a77f7d4991",
+        "reason": "override"
+    },
+    "data-stories/adult-lead/index.md": {
+        "lastmod": "2025-12-11",
+        "commit": "80ed87cb90",
+        "landed": "45586056c5",
+        "reason": "notice changed"
+    },
+    "data-stories/air-quality-and-covid-part-2/index.md": {
+        "lastmod": "2026-10-14",
+        "commit": "0ddbafaa5a",
+        "landed": "93e207e783",
+        "reason": "chart changed"
+    },
+    "data-stories/air-quality-and-covid/index.md": {
+        "lastmod": "2025-04-16",
+        "commit": "aa6d33ecb2",
+        "landed": "469dc87aee",
+        "reason": "text changed"
+    },
+    "data-stories/air-quality-by-neighborhood/index.md": {
+        "lastmod": "2025-12-11",
+        "commit": "e19d1abfb1",
+        "landed": "45586056c5",
+        "reason": "notice changed"
+    },
+    "data-stories/air-quality-snapshots/index.md": {
+        "lastmod": "2025-12-11",
+        "commit": "25048b6841",
+        "landed": "45586056c5",
+        "reason": "notice changed"
+    },
+    "data-stories/assaults/index.md": {
+        "lastmod": "2025-12-11",
+        "commit": "e19d1abfb1",
+        "landed": "45586056c5",
+        "reason": "notice changed"
+    },
+    "data-stories/asthma-and-poverty/index.md": {
+        "lastmod": "2025-12-11",
+        "commit": "09227e1300",
+        "landed": "45586056c5",
+        "reason": "notice changed"
+    },
+    "data-stories/breatheeasy/index.md": {
+        "lastmod": "2025-12-11",
+        "commit": "09227e1300",
+        "landed": "45586056c5",
+        "reason": "notice changed"
+    },
+    "data-stories/car-free-zones/index.md": {
+        "lastmod": "2025-12-11",
+        "commit": "e19d1abfb1",
+        "landed": "45586056c5",
+        "reason": "notice changed"
+    },
+    "data-stories/cold/index.md": {
+        "lastmod": "2025-11-06",
+        "commit": "1a32a1ebef",
+        "landed": "ed0f605e77",
+        "reason": "link changed"
+    },
+    "data-stories/congestion-tolling-update/index.md": {
+        "lastmod": "2026-08-19",
+        "commit": "fea7f44062",
+        "landed": "781c15773d",
+        "reason": "link changed"
+    },
+    "data-stories/economic-stability/index.md": {
+        "lastmod": "2026-05-08",
+        "commit": "ac1030745f",
+        "landed": "0116b1f716",
+        "reason": "link changed"
+    },
+    "data-stories/energy-insecurity/index.md": {
+        "lastmod": "2026-01-15",
+        "commit": "4ec12c2dfd",
+        "landed": "23cb348914",
+        "reason": "link changed"
+    },
+    "data-stories/flooding-and-health/index.md": {
+        "lastmod": "2025-05-09",
+        "commit": "8a9df736df",
+        "landed": "3a2846d6bd",
+        "reason": "chart changed"
+    },
+    "data-stories/food/index.md": {
+        "lastmod": "2025-04-16",
+        "commit": "d0cc0950eb",
+        "landed": "469dc87aee",
+        "reason": "text changed"
+    },
+    "data-stories/geographies/index.es.md": {
+        "lastmod": "2023-11-30",
+        "commit": "a9d8f8bbe2",
+        "landed": "93d620e237",
+        "reason": "link changed"
+    },
+    "data-stories/geographies/index.md": {
+        "lastmod": "2026-01-29",
+        "commit": "5af2c1d11b",
+        "landed": "1885c87947",
+        "reason": "link changed"
+    },
+    "data-stories/geographies/index.zh.md": {
+        "lastmod": "2024-01-05",
+        "commit": "c0f36e19fe",
+        "landed": "50eb56e533",
+        "reason": "link changed"
+    },
+    "data-stories/heat/index.md": {
+        "lastmod": "2026-11-30",
+        "commit": "337c8cd55e",
+        "landed": "8ffd9be2b0",
+        "reason": "text changed"
+    },
+    "data-stories/hia/index.md": {
+        "lastmod": "2025-04-29",
+        "commit": "d5fdd985a8",
+        "landed": "26f8297319",
+        "reason": "image changed"
+    },
+    "data-stories/housing-creates-health/index.md": {
+        "lastmod": "2026-05-08",
+        "commit": "ac1030745f",
+        "landed": "0116b1f716",
+        "reason": "link changed"
+    },
+    "data-stories/housing/index.es.md": {
+        "lastmod": "2024-07-16",
+        "commit": "7e025bf3d2",
+        "landed": "44aacdda43",
+        "reason": "image changed"
+    },
+    "data-stories/housing/index.md": {
+        "lastmod": "2025-12-11",
+        "commit": "1838464ad2",
+        "landed": "45586056c5",
+        "reason": "notice changed"
+    },
+    "data-stories/housing/index.zh.md": {
+        "lastmod": "2026-11-14",
+        "commit": "00d8daffa5",
+        "landed": "696aa455ae",
+        "reason": "link changed"
+    },
+    "data-stories/injury-deaths/index.md": {
+        "lastmod": "2025-12-11",
+        "commit": "a44a2ff5a8",
+        "landed": "45586056c5",
+        "reason": "notice changed"
+    },
+    "data-stories/newlook/index.md": {
+        "lastmod": "2022-12-21",
+        "commit": "b0fdb1984d",
+        "landed": "b0fdb1984d",
+        "reason": "image changed"
+    },
+    "data-stories/poweroutages/index.md": {
+        "lastmod": "2025-12-11",
+        "commit": "1838464ad2",
+        "landed": "45586056c5",
+        "reason": "notice changed"
+    },
+    "data-stories/public-space-creates-health/index.md": {
+        "lastmod": "2025-12-11",
+        "commit": "8e4f30efba",
+        "landed": "45586056c5",
+        "reason": "notice changed"
+    },
+    "data-stories/public-transit-creates-health/index.md": {
+        "lastmod": "2024-12-11",
+        "commit": "81b137dea2",
+        "landed": "9620a983da",
+        "reason": "link changed"
+    },
+    "data-stories/racial-wealth-gap/index.md": {
+        "lastmod": "2023-10-23",
+        "commit": "c650fbacc7",
+        "landed": "bd3e662fd9",
+        "reason": "link changed"
+    },
+    "data-stories/rat-complaints/index.md": {
+        "lastmod": "2025-08-05",
+        "commit": "fcf240538c",
+        "landed": "dd6abd01f6",
+        "reason": "link changed"
+    },
+    "data-stories/rat-inspections/index.md": {
+        "lastmod": "2025-08-21",
+        "commit": "d6b7068034",
+        "landed": "87aeb405b6",
+        "reason": "number changed"
+    },
+    "data-stories/redesign/index.md": {
+        "lastmod": "2026-05-08",
+        "commit": "67aa202b84",
+        "landed": "8d7b0cf68d",
+        "reason": "link changed"
+    },
+    "data-stories/redlining/index.es.md": {
+        "lastmod": "2024-07-16",
+        "commit": "7e025bf3d2",
+        "landed": "44aacdda43",
+        "reason": "image changed"
+    },
+    "data-stories/redlining/index.md": {
+        "lastmod": "2025-12-11",
+        "commit": "1838464ad2",
+        "landed": "45586056c5",
+        "reason": "notice changed"
+    },
+    "data-stories/redlining/index.zh.md": {
+        "lastmod": "2024-07-16",
+        "commit": "7e025bf3d2",
+        "landed": "44aacdda43",
+        "reason": "image changed"
+    },
+    "data-stories/restaurants-and-air-quality/index.md": {
+        "lastmod": "2025-12-11",
+        "commit": "1838464ad2",
+        "landed": "45586056c5",
+        "reason": "notice changed"
+    },
+    "data-stories/sanitation/index.md": {
+        "lastmod": "2025-12-11",
+        "commit": "1838464ad2",
+        "landed": "45586056c5",
+        "reason": "notice changed"
+    },
+    "data-stories/streets/index.md": {
+        "lastmod": "2025-12-11",
+        "commit": "a44a2ff5a8",
+        "landed": "45586056c5",
+        "reason": "notice changed"
+    },
+    "data-stories/traffic-and-air-pollution/index.md": {
+        "lastmod": "2025-04-16",
+        "commit": "aba85a1045",
+        "landed": "469dc87aee",
+        "reason": "number changed"
+    },
+    "data-stories/urban-heat-island/index.md": {
+        "lastmod": "2025-12-11",
+        "commit": "1838464ad2",
+        "landed": "45586056c5",
+        "reason": "notice changed"
+    },
+    "data-stories/violence/index.es.md": {
+        "lastmod": "2026-10-30",
+        "commit": "47d7a1bea8",
+        "landed": "095ebc5010",
+        "reason": "chart changed"
+    },
+    "data-stories/violence/index.md": {
+        "lastmod": "2026-10-30",
+        "commit": "47d7a1bea8",
+        "landed": "095ebc5010",
+        "reason": "chart changed"
+    },
+    "data-stories/violence/index.zh.md": {
+        "lastmod": "2026-10-30",
+        "commit": "47d7a1bea8",
+        "landed": "095ebc5010",
+        "reason": "chart changed"
+    },
+    "data-stories/zappa/index.md": {
+        "lastmod": "2025-12-11",
+        "commit": "1838464ad2",
+        "landed": "45586056c5",
+        "reason": "notice changed"
+    }
+}
