@@ -623,7 +623,7 @@ const renderIndicatorAbout = (indicator) => {
         p.innerHTML = DOMPurify.sanitize(`<strong>${measure.MeasurementType}:</strong> ${measure.how_calculated}`);
         howCalculatedEl.appendChild(p);
 
-        if (measure.Sources) uniqueSources.add(linkifyMeasureSources(measure));
+        if (measure.Sources) uniqueSources.add(measure.Sources);
 
     });
 
@@ -631,7 +631,7 @@ const renderIndicatorAbout = (indicator) => {
 
     uniqueSources.forEach(source => {
         const p = document.createElement('p');
-        p.innerHTML = DOMPurify.sanitize(source, SOURCE_SANITIZE_OPTIONS);
+        p.textContent = source;
         dataSourcesEl.appendChild(p);
     });
 };
