@@ -25,7 +25,8 @@
         "characterize:site:sample": "node scripts/site-characterization-compare.mjs prod_prod sample",
         "characterize:site:env": "node scripts/site-characterization-compare.mjs",
         "a11y:nr": "node scripts/nr-a11y-audit.mjs",
-        "docs-check": "node scripts/docs-check.mjs"
+        "docs-check": "node scripts/docs-check.mjs",
+        "lastmod": "node scripts/content-lastmod.mjs"
     },
     "dependencies": {
         "@fortawesome/fontawesome-free": "^6.6.0",

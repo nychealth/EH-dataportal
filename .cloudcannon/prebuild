@@ -11,3 +11,7 @@ if [[ "$has_git" ]]; then
 fi
 
 export TZ=America/New_York
+
+# "Last updated" dates for data stories and data features (data/generated/content_lastmod.json).
+# Not --strict: on a shallow clone it warns and writes no dates rather than fail the preview.
+node scripts/content-lastmod.mjs || echo "content-lastmod failed; building without last-updated dates"

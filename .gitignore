@@ -128,3 +128,6 @@ documents/rat-report-2026-figures-to-confirm.html
 # In-repo worktree directories. A gitlink committed from one made every CI checkout run
 # git submodule foreach against a submodule with no .gitmodules entry (audit R8).
 /.worktrees/
+
+# generated before each build by scripts/content-lastmod.mjs
+data/generated/

@@ -1,0 +1,235 @@
+# Hand labels for scoring scripts/content-lastmod-classify.mjs: `content <hash>` for a commit a reader
+# would call an update to the page it touched, `maintenance <hash>` for one they would not.
+# Labelled 2026-12-08 by reading each commit's diff on the page whose date it decided; scored by
+# scripts/content-lastmod-evaluate.mjs.
+#
+# The definition widened the same day: adding, removing or changing a chart, an image or a link
+# target became an update. The 41 commits marked [relabelled] were maintenance before that and
+# each was checked by hand to change one of those. git log on this file shows the earlier labels.
+
+content 337c8cd55e25bd4372fbbb41bbc79a33110b31d2  # 2026-11-24 Change wording
+content 92684a6a075325085b39f6b3747f54704e486fac  # 2026-11-17 AMA style
+content 0fefefeca1278d2495c3ce767b292a35579097d9  # 2026-10-30 Fix R6's air-quality data rows and pin OpenLayers
+content c8ad18cb32319731cf770b130c9923d24dfc6678  # 2026-10-23 Update rat mitigation zone boundaries from Pest Control's shapefile
+content 528709f626746ae088190ad24b710e16e4da6365  # 2026-10-15 Update pesticides report copy from partner's revised draft
+content fea7f440621ea0fed249b528ff30b732e5080e52  # 2026-08-19 update the update note
+content 020d2ce4ba994839a7281c0b5072e6ab9e0afc26  # 2026-08-14 don't round down to 10%
+content 0b3bc2ff14efdaf3352e3f564e674c80267486b6  # 2026-07-22 clarify method
+content b74c981fd65c2212d5a7a5fbe44d10e72f340d0d  # 2026-05-18 Text edits
+content d04a8889ad809201be8962e6fb44c25bb033aaec  # 2026-05-08 Dec 2025 x-axis
+content 77bb377530345b7fc7570852fcd6a068143ba239  # 2026-05-05 Update fig 4
+content bc83684210ac5b9469b8a906eb5c25ee8af0a303  # 2026-03-23 swap out CSVs
+content b904ab771cec50ee3bcb24943f8d4c10970786d3  # 2026-01-20 Remove text
+content 4ec12c2dfdfa60f441e9c43b2f21ed18cd8ceec8  # 2026-01-07 Adding policy paper links
+content 4bea856ab7ccad84683afe276d5e8e43a95e6ce2  # 2025-12-30 adding nyckids 2023 geo
+content 80e370619599c04a741a8ff0e8293d5641173947  # 2025-11-12 table change
+content 1a32a1ebefd4519e4c653ad7d3f49f9cd14231c8  # 2025-11-06 tweak
+content 9a5c662e27f2e531eee0435f8a039852d7993928  # 2025-11-05 adding text and links
+content e19d1abfb1dc779f27436e9820d5732c15c6585e  # 2025-10-28 Updates
+content 8e4f30efba07a51877c45c5360ccd55fa1cff4e2  # 2025-10-28 More links
+content 1838464ad27ab25c7715411d9ac8948c0814d00c  # 2025-10-28 Add links
+content 09227e1300ae8bfeb80835c7a4ef10841dbac7ab  # 2025-10-27 Breathe easy updates
+content 80ed87cb905e501ac7e77f1c2fa840f0b64432e7  # 2025-10-23 shortcode basic and implementation #1354
+content a80fe497cae90fccc2426ba25308a27f529422be  # 2025-09-24 change to puma2020 for map
+content d6b7068034ca1eb94936aefd1ad8228464f11499  # 2025-08-21 2024 update
+content 4ed03e3d523ff464fcd2d5154f20811db06a02ee  # 2025-06-02 Heat syndrome solution
+content 95b28d58d84bcd40ac25982cf9c303b4abb7903d  # 2025-05-29 small hvi about edit
+content b4a3f091836b72fbba6135216ae8a00e684cb85c  # 2025-04-02 date updates
+content 4fbc1fb2f800d1ad1fdd25b4c03e63b8ce1fc61c  # 2025-03-12 Text rewriting
+content f3ddd636306a6686da0be44f0bc89a4d84a1015a  # 2025-03-06 FVI table add
+content aa6d33ecb2375631b7989c04edcd3c7bb110bcd0  # 2025-01-28 Aq and covid tables
+content 81b137dea24df8f9e74d79a0212106051a744e34  # 2024-12-10 Fares addition
+content 9103c37562cc9c2dbb21c691c1b9f474dedae3ed  # 2024-09-25 Wording and figure update
+content 23a9e25051f0b60551be793ab578fd05ca6b8834  # 2022-05-17 additional text, chinese
+maintenance 2b57783b6a3d900824b5a49ca87406c452dabf6e  # 2026-11-30 replacing dot navigation with relURL shortcode
+maintenance 50406d2dc82a854e6461553ff6e214c062398fbf  # 2026-11-18 change url
+maintenance 7179d2f1f1f642d1a6f43432a5a8158abf2bfa71  # 2026-11-18 Related
+maintenance 19ef5eec551d5e43575ac852bdeb64e36654418d  # 2026-11-16 Shrink five oversized story photos to 1600px
+maintenance f86de41d7e35c00246e552083fb0d61263ff91ac  # 2026-11-16 Convert six photos saved as PNG to WebP, and serve .webp from IIS
+maintenance 54242a5922146f17098510c8ca8ab81189c18873  # 2026-11-16 Convert seven more heavy images to WebP
+maintenance e99b0755d4d6e2743b0bce3a13e8d719c3f949ca  # 2026-11-16 Convert housing's three street photos to WebP
+content 00d8daffa5135f8af027f822d8d507dc78b8bfb9  # 2026-11-14 Fix the four sets of broken internal links in audit batch R21  [relabelled: link changed]
+maintenance 10827ac57e976e2e835615f4f0b8bec806c37686  # 2026-11-07 Put congestion-pricing and HVI in-sentence links inside paragraphs
+maintenance 28f5aafb91cabe320441b4123b4808aa24d1a584  # 2026-11-03 Give the data features' legend words a colour swatch; darken three badges
+maintenance b919421eed9f1dfa49d5d0090f72cab2153f388a  # 2026-11-02 Nest the rat report's Susceptibility metric inside item IV
+maintenance ebdaf79fa7801f8ad3aa0ea8bcd47808d805cfb1  # 2026-11-02 Build the 2023 and 2024 rat reports from their own archive bundle
+maintenance f6ff7194889552c17dc9ee9dac671a119a5e36ea  # 2026-10-30 Read EHDP-data's branch from data_branch on data-feature pages
+content 47d7a1bea8e8d8ec2cdf4c7e523c3d9f7a624b55  # 2026-10-30 Fix story and feature page accessibility (audit batch R4)  [relabelled: chart changed]
+content 7f897c39b505655f6095e6bb631aaf086cd25034  # 2026-10-30 Fix R6's links, deferred embeds and realtime and heat-syndrome scripts  [relabelled: link changed]
+maintenance 1c8280fd9650f8300ae1813f109085e1d60399a1  # 2026-10-28 Redirect the top 404s from Google Analytics
+maintenance 1908469128694b550d5fb580281e2db102b3efe4  # 2026-10-28 Keep update notices out of card summaries
+maintenance 1654d607883aba101749fb4dce70e6c350004c41  # 2026-10-27 Tidy markup and code alongside the hand re-indent
+maintenance f5ed8708e5cf9e8b940fbb30d4cb0f8dd8caf3e3  # 2026-10-27 Re-run the four formatting tools over production's merge
+maintenance 91aa287079142f2b24a9f30bdea88a113a6ff1f0  # 2026-10-27 Re-indent 33 mixed-width files to the 4-space grid
+maintenance fc6eee395dd33d194938812d42e38a329a45c12a  # 2026-10-27 Hand-fix indentation in 21 of the re-indented files
+maintenance 840ede967429a54a5138b6a472bbc33bbe4b7ade  # 2026-10-22 Run js-semicolons.mjs over the tree
+maintenance 2fd03fa51cabc322ef6091837ae50377d40313fb  # 2026-10-22 Restore table sorting and format large numbers in pesticides report
+maintenance e9288b7e86baffc5a98727bed604ee85a02ce92a  # 2026-10-22 Re-run js-brace-padding.mjs after the guard sweep
+maintenance 3f985a3b6ac177d3cbc0fd90f5af9b671e50790c  # 2026-10-22 Move AirNow AQI calls to the replacement endpoint
+maintenance d93df12820f52af44c202cf9b5e9b98e6ab9e0d6  # 2026-10-21 Run js-guard-braces.mjs over the tree at a 60-character cap
+maintenance d2d80dc7e2ce0aff7327cd3ad224ec66b81c3b19  # 2026-10-21 Run js-comment-spacing.py over the tree
+maintenance b7eba455927e43b3dbd496ebb5f4da6775c37950  # 2026-10-21 Run js-brace-padding.mjs over the tree
+maintenance 52121eb69b807adbbfb26039753deb7c20e26ac4  # 2026-10-20 Name the leaflet-easybutton reset buttons for screen readers
+content 02ced71eb619a24696df3937f62c1a26ef815a38  # 2026-10-15 Use recolored Datawrapper copies for pesticides line charts  [relabelled: chart changed]
+maintenance 49a923c7b36950aad790bd9432ea340fdf5bcecb  # 2026-10-14 Expose the AQ/COVID map button to screen readers
+content 0ddbafaa5aff037714a6c21a8caca462a2840329  # 2026-10-14 Draw the AQ/COVID change maps in-page instead of iframed R widgets  [relabelled: chart changed]
+content dddd0e5bf6acdbaae6a2f89da554fc511b7be34d  # 2026-10-06 Fix link to proximity indicators in index.md  [relabelled: link changed]
+content 105857624f066388d6c7f51ac558caf5a16052ff  # 2026-10-06 Fix link format for proximity indicators section  [relabelled: link changed]
+maintenance d4bdd7ebad115e818d944eb882753440b6ca9c02  # 2026-10-03 Guard cooling-info's weather.gov lookups and print whichever reading arrived
+maintenance 72a3b15af7eea367183c8a547013c14f90772de4  # 2026-10-03 Guard cooling-info's AirNow lookup against short, empty and failed responses
+maintenance 9217d8b03cd937e5adfcb3b564346f45cfa72e28  # 2026-09-09 Apply the comment-spacing convention across JS and template scripts
+maintenance 318345aef5f35b31a19f8f98714a78ceb7e596a0  # 2026-09-09 Align vega-lite $schema labels on all specs to v5
+maintenance 598fba0b19f47e7c633b64efda3942b4250a2cdd  # 2026-09-03 add newly required CARTO API key to maps
+maintenance 0194b1b8aaa27d76fd35a20f4bf0ae34061f4c25  # 2026-08-26 Give figure 3 its own document so it stops losing an argument
+maintenance e70327e9844c312e36f0a42576790eecefcebdaf  # 2026-08-21 give the flexdatalist search boxes a real combobox role
+maintenance b6da48da71672fa21e744e6260339a4c8cadf4b6  # 2026-08-14 rename banner image
+content ba088aba37d28e7d690a351fc6e6b15af5c2be02  # 2026-08-14 refining the banner image  [relabelled: image changed]
+maintenance af8594f79888a98a2eb880858fcd27a565a6aef8  # 2026-08-14 em dashes!
+maintenance df7f0fbb6eaacab82d7234680a2015178db540a6  # 2026-08-13 Normalize taxonomy keyword casing to lowercase
+maintenance 2c66e6a77d2d066ab1725c2a86f96c386462f419  # 2026-08-13 Fix formatting of some UHF42 names
+maintenance 52fde987406b2df5ac64ca48afcf61a1aec5e3f6  # 2026-08-11 Render Vega charts as SVG with responsive sizing
+maintenance 4a3185e056b626b61a03087ba6ab84138df75751  # 2026-08-03 replacing exotic unicode with regular unicode
+maintenance 900535800e46061216209739344c6513e2c3d4cb  # 2026-08-03 correcting more extraneous double spaces
+maintenance dd16987cad75fced14290ec9ddaf650dc74e932c  # 2026-08-03 correcting extraneous double spaces
+maintenance 47ffb33fde7964d4ea5ac4859568abb24fadb3b9  # 2026-07-16 Replace head.html blanket library loading with per-template gating
+maintenance a0ce013172d0e009f870b5af29e10ddf89ae3117  # 2026-07-16 Defer Datawrapper embeds in hidden tabs until their tab is shown
+maintenance 9a695d6916bd0583960be3a68d015eff974039ea  # 2026-07-15 Gate data-stories Vega/D3 behind a per-page front-matter flag
+maintenance 0d16312b0de2ea38413b4f01990a5f02a247cd79  # 2026-07-15 Gate data-stories Vega/D3 behind a per-page front-matter flag
+maintenance 2546bc93a5a111b0061943dba7a3d7d033a6e2c4  # 2026-06-29 hiding 2025 heat mortality report from climate key topic page
+maintenance dadc29b6114d1c1195d17f189658b436cd5eab8e  # 2026-06-15 using relURL for correct links
+maintenance 3d3be8be5b903363e1acbdf340fabfdcf8b3ae88  # 2026-06-15 date
+content 98ac66768299f520d2204abb478503836c105a9d  # 2026-06-15 Fix ref  [relabelled: link changed]
+maintenance df5373d036924658e3b50618e465be9aecd36edc  # 2026-06-15 Bold change
+maintenance 6efd4401ad60218b07f3548c884e631707339fec  # 2026-06-02 add related
+maintenance 1d50d878ede116037b53268a8e71665eec86995a  # 2026-06-02 Add to featured
+maintenance 3028fc3e1fc5efcb3a5c45812a2eabed35586896  # 2026-05-21 Edits
+content c19e020e42f399b646fec147ff007210654d1efb  # 2026-05-21 Corrections  [relabelled: link changed]
+maintenance e924570d286458e90ba2800136b8171fb2c177e7  # 2026-05-18 Label case except for hot ID
+maintenance 7526748fecf186bd7fd7285a2e99e731b64fd9f3  # 2026-05-15 Add related link
+content ac1030745fac484c95805a01e0a6049fbd910198  # 2026-05-08 use relURL shortcode in content markdown  [relabelled: link changed]
+maintenance 17d68ac0e39e102f75910f948f2f70b265d2c123  # 2026-05-08 rename baseurl shortcode to relURL
+content 54148620249f76f7dfd3352458af97c988c7ab11  # 2026-05-08 more relURL shortcode replacements  [relabelled: link changed]
+maintenance fad7575eeab5ba88b2aa6b92bc34a5e47d850813  # 2026-05-08 fix broken AQ data story
+maintenance af9fcbbceff0ea3fd9ab85a1944bf934760520c7  # 2026-05-08 change updateflag shortcode src syntax
+content 67aa202b84a6ec31078cac837d650e2d2d06314a  # 2026-05-07 Implement subscription modal functionality and update email sign-up links across the portal  [relabelled: link changed]
+maintenance 01906d156113b142520c040508b5b4460fb5f413  # 2026-03-11 removed extra YAML metadata
+maintenance a621d1aef9fd05f045c7bfc0e4c2bb3b17c39bb6  # 2026-03-11 remove extra newline
+maintenance c68ec34dbffcee0f8e23feb7a9d376ced619576c  # 2026-01-29 use baseurl shortcode
+content 5af2c1d11b8470d86b1e3614605725c852c21c34  # 2026-01-29 Fix link  [relabelled: link changed]
+maintenance 1006a071daba4fc069b2d5746f20dff22aea4ab9  # 2025-12-10 remove error
+content a44a2ff5a8b401b71257e90b9b61c0afe954acfd  # 2025-12-09 tweaks  [relabelled: notice changed]
+maintenance 0b95bbe38e2d0ec4fb9828a083cf60953f600e39  # 2025-12-04 pm typo
+maintenance d96ac19f9f9ddca8f0bc946e8057ce5a8dadf82c  # 2025-12-04 delete unnecessary frontmatter variables from markdown files
+maintenance 3a0ddc2c9572f5c781b265017ecd815d5a28b021  # 2025-12-02 Date update
+maintenance ced3fa445950c6e2dc3ac55822a473b233c3ee93  # 2025-11-06 Fix KT
+maintenance 7a395a9833bae6cb0ff4c610d2964e367cd3b1a5  # 2025-11-06 Add front matter
+content 25048b6841ebe784795b2b3fdc63819b23ac19af  # 2025-11-05 change  [relabelled: notice changed]
+maintenance 2fe87ae7efd1284c5d8581657ba92213857a21dd  # 2025-11-05 Fix divs
+maintenance 841edf5563299d05905ff06839166c160c01f1bb  # 2025-10-23 update updateflag shortcode to handle multiples
+maintenance 6a1b2dbebd919d1d4b6132b3a071c1300bcf9d8e  # 2025-10-23 Title update
+maintenance 945a985b0a782b93a2ae169e7b5caa365dc06954  # 2025-10-22 Title add and related
+maintenance 8c59d1182761b2a75cfccc39f34a860cc487a4e6  # 2025-10-21 tweak
+maintenance 7be2043e1991adfba19f03eb06c8fdfa9cc50044  # 2025-10-17 related
+maintenance 89c4d71583d12f5176cf4cbfeb55149397616b60  # 2025-09-24 add related
+content 26735871a0f560c7fb745134b4f1fa12e7f63635  # 2025-09-23 add image  [relabelled: image changed]
+maintenance 1cdd2529934fecbd1fc3b9a22d79a0f98a87a523  # 2025-09-22 unpublish translated geos stories
+maintenance 8fc5b46f142ba02cea48a8deb3d6be832379ba2f  # 2025-08-12 Add DF and DS to KT page
+content fcf240538c7f5c46aff8ac93cf91114910932a8a  # 2025-08-04 Change related and add link  [relabelled: link changed]
+maintenance 5f2c82772bbc401c3f0f84664aecfc8dd7014a0f  # 2025-07-28 Fix single quote in links
+maintenance 62404f51777e522bcd81480f1b4ff7e3c90ae6e1  # 2025-07-17 space
+maintenance 860b8bcd9a5686bb7ac47ba2420ec91fea2af950  # 2025-07-08 simplify HR links
+content 51f44ab81dfe37a175d3e83ef646e4f8d2423100  # 2025-07-07 Fixing links  [relabelled: link changed]
+maintenance 293e227828e3284a02ff7567c674e81daa4cd954  # 2025-07-03 add automatic assignment of colors via getMagmaColors
+maintenance 92ce192f1b329e50bf769daa16e5e2ed285995a9  # 2025-07-03 Plasma color scheme
+maintenance 67ef5279e463b5c6acce389eed4753f699c6e5d5  # 2025-07-03 Change colors to magma
+maintenance 6a324ecb16defce3537ba8f6d9320fdfb12faec8  # 2025-06-20 Add related
+maintenance d83a7d699e860e127385d5cede7e1da01678e64f  # 2025-06-16 front matter edits
+maintenance e948a6d1c9a36bc4646bb746828b6b6918c5ff32  # 2025-06-10 class assignment tweak and layout nudge
+maintenance 14a9b3617b3290c0ff85bbe95f840c2897247a0e  # 2025-06-05 standardizing titles and descriptions
+maintenance a922a2c78c954e350068f526490c8730e97864cc  # 2025-06-03 weight and typo
+maintenance ed73e109627e7a1a9b1b005ad7a52cf5cf780c35  # 2025-06-03 revise fvi to use df-front-block
+maintenance b177e6f04c9daa2b1f422471c27f1be98223030a  # 2025-05-29 Add to other related items
+content 8a9df736df0c3e2c71c58fd5f39dfcbfac926bd1  # 2025-05-09 Hide tables  [relabelled: chart changed]
+maintenance 7b54d8e35d9fa063e7001826349e20531b6d5ed7  # 2025-04-04 img changes
+maintenance 744ab9dfa90a8ee41b8426715c6f41c422bccd58  # 2025-04-02 bold change
+maintenance 05ccb29a323b5deec3e9ab2fabd6fa556fed10b3  # 2025-03-28 tweak aq-and-covid
+maintenance a17bf85a98e0af45d419e7790a35a2175e99de85  # 2025-03-28 field add
+content f348f32edba5c60ccac46503e3f015bbeabda826  # 2025-03-28 delete unnecessary p tag  [relabelled: chart changed]
+maintenance fd51b0b894f6785d834aa7821eba8cee483f34c3  # 2025-03-28 Portal blurb add
+maintenance 3c3cab06aa9c61689d21918a2b13e026be29c8b2  # 2025-03-19 revise priority data topics on KTs #1194
+maintenance 3401e08d75c1c798f288b956c24e551f32b17c40  # 2025-03-13 revise KTs: Transp to Active Design, and Social to Inequality
+maintenance 80bce96fbc20ee16d0b801ed869a15057ced11cf  # 2025-03-11 hia tweak
+maintenance 3fd80a9803bd3c951f244cf62bff5fa3c5f72e25  # 2025-03-10 blank commit
+maintenance 8e3f18fa08b56adb1bb88fece91ac2225574cefd  # 2025-03-07 weighting on data features  #1194
+maintenance 1c83b4e2c1d531a2a36abb879cf4bf549960a9b2  # 2025-02-28 HIA sr updates
+maintenance 7c739e7098627a3981890d61011315a1b4ad32d4  # 2025-02-26 racial-wealth-gap sr edits
+maintenance 8d3c7b538912624578b1f463ac5a6c1cd7618ec4  # 2025-02-25 streets sr updates
+maintenance b2b440142c08c83f06ee69670507de26519487be  # 2025-02-21 sr fix aq2
+maintenance 7a13cda67c8b6f5501b1bb11b1055550758d3bd7  # 2025-02-14 revise domain and extent
+content 94aa3337baf824a2a261ee9d8b8f17f9e47ead75  # 2025-02-13 Link fix  [relabelled: link changed]
+maintenance c59284d85bf841cbc60aaa7fa2ee26449121dd8c  # 2025-01-08 add violence kt page, and tag accordingly
+maintenance 63c9b5de6332ae87f03624544c2a236fa9fe4cb5  # 2024-12-11 code tweak
+maintenance cc19d5aebbd691689f288910fd83efbfb54379ab  # 2024-10-17 Related content fix
+maintenance a24427795dd1d88c5b418364d52a217e63a13a22  # 2024-10-10 Footer updates
+maintenance dfb3291e5ac73eb8dd9b0f46a2265fa9a93280ef  # 2024-09-25 fix
+content d5fdd985a8e0ebc1243c1f8a321d49fcf6a4eba5  # 2024-09-17 Merge branch 'production' into feature-heat-story  [relabelled: image changed]
+maintenance 9eea0bda7294fb8b144a8a072a9224f5468ab216  # 2024-09-11 standardizing photocredit frontmatter
+maintenance f1884c1327d452f971f0fb9f8471b6250ec2f17d  # 2024-09-03 Footer correction
+maintenance c9efcd5a2d706b1fc97ef86ab42c77b85d04cc98  # 2024-07-30 Second half data stories
+maintenance 72ce2357912c0352e42332c7acd60b1098bd33af  # 2024-07-30 Related content 1
+maintenance e9cab3f58209126272d69188db53525b85d1b9d0  # 2024-07-16 rename data story chart-wrapper class
+maintenance 9b03ee13a802575f9392aff0a90714c020428bb1  # 2024-07-12 adding more shorttitles
+maintenance 616eafd2a24cbe764b0810cdbb3797e9866d084e  # 2024-07-11 Title changes
+content 7e025bf3d285b670487bef8104901df967b8376b  # 2024-06-28 revise advanced and flexible templates per updates to DS > single.html  [relabelled: image changed]
+maintenance c2828dc467171a1c3fdafd1563c00144496f6b76  # 2024-06-07 implement design changes to data stories
+maintenance 1aeec09bd606cde40f83551c973d2147ffa88ae2  # 2024-05-13 move Heat Report to DFs
+maintenance a450b4091c6df889be3df3d4f908301fa43c6790  # 2024-05-07 improve data story path names
+maintenance f2344e9705c8c05a55670b44cdcd7a5200ac3cef  # 2024-04-02 fix HOLC maps on housing
+content 2b2922b18b5761ec18ca51be97396733aa01cb8f  # 2024-03-27 fix url error  [relabelled: link changed]
+maintenance 414ce869eb8b52c7b54691f4fcd7660b637cce8b  # 2024-03-08 hiding h tags to hid sub results also fixing some title and aria labels
+maintenance b415704884d1dfeb856c11568d0ab3359f2f0640  # 2024-03-01 fix redlining map embeds with baseurl shortcode
+maintenance d408d1661717aab0808f33f80062c858980380ee  # 2024-03-01 fix redlining map embeds
+maintenance df5927ed525455ddf95db0188b4f0b8ddc6cd952  # 2024-02-21 SEO changes - data stories
+maintenance 25595f189b75977e1fe356961e28f8bc539acfb4  # 2024-02-21 Changes to seo titles
+maintenance e4a5170c9913540ea747bae011478e61497ba0f0  # 2023-12-12 move HOLC-shootings map to de-dupe on translated content
+maintenance d975ef6e1649fd0af05f126ff98a6f4b231a3714  # 2023-12-06 switching strategy for path fixes plus other path things
+maintenance 76081d2c4f90457fd518b0844d92c64bbd837bd1  # 2023-12-06 remove unneeded menu from ds frontmatter
+content c0f36e19fe1e91651e3f17049cce82d987519068  # 2023-12-06 adding baseurl shortcode to relative links in content md  [relabelled: link changed]
+maintenance 386520170a30cf614866ee924877e7a645019fd4  # 2023-12-06 adding baseurl shortcode to relative links in content md
+content a9d8f8bbe2ebd239aba4bd5a30e6fffcf5d93c96  # 2023-11-30 remove CommunityDistricts tool link from geographies  [relabelled: link changed]
+content e197ce4e3ddbaa1b62794f0fc86f77667c802d2b  # 2023-11-13 Fix public space link  [relabelled: link changed]
+content c650fbacc76d4ab84f3c30b9dc06ef54f777bfd4  # 2023-10-23 fix old URLs  [relabelled: link changed]
+maintenance 60a21fe80227c0511d2e0d63354c99f52e61b42e  # 2023-07-11 tweak font sizes (RWG)
+maintenance 65e5bcaa8bf5083c365e70e3ad930f7454b8b487  # 2023-06-16 correct timestamp
+maintenance 715b622460b8064f609b78e73f343ddd995e7a3a  # 2023-06-16 Date change
+content 097c035f06fba7956bf5cb079b975e3e2e27e1d9  # 2023-05-31 fix link and vis.  [relabelled: chart changed]
+maintenance e13a03e55480225f65ff05ee5e397834ed503e01  # 2023-05-31 delete duplicates
+maintenance 1482ab651d0cd465c83bcfd1bc78ad798b6bbfe7  # 2023-05-24 fix links with target blank #711
+content f3532e399a9750993c84b79140b148d0bcc2c0c0  # 2023-05-24 email encoding  [relabelled: link changed]
+content 490a011c6e76bcebc24b2866238ce18422e666cc  # 2023-05-08 update email address  [relabelled: link changed]
+maintenance 8163b13e87c28e50c973ff34ce182e428192255e  # 2023-02-17 fix typos #502
+content af1b1055c8f221e58b6400aae9967dd14394a354  # 2023-02-15 path issues from google search console  [relabelled: link changed]
+maintenance d1f4543f1393637782c78990033582e9e56e33a6  # 2023-02-08 removing menu from frontmatter
+content b0fdb1984d33d046c51ba05cf04245f19933db6e  # 2022-12-21 update links in data stories  [relabelled: link changed]
+maintenance 54dea1745d029d369a75663becab2ec174122337  # 2022-12-21 make unique seo titles and descriptions
+maintenance 5e1c967079dd99aa1557b3c133498496b5d37b3c  # 2022-12-21 fix alt tags
+maintenance c73d92c500649f3233dacdce4d7817db6b0e2364  # 2022-12-21 convert .cn to .zh re #378
+maintenance 191354ee45274ca07314db1d7a93f3b7525aeb54  # 2022-12-21 add titles to maps
+maintenance 39b3a408d5b5450c302ad0e8d98ecddde5a2dd5b  # 2022-11-03 fixing double-slash in paths
+maintenance abf6b974bb67cb6a2226cd306a0c87f1f926ae22  # 2022-09-20 making lunr index better
+content 44fb0960574e6698e091a6d57d731e46f4c0690f  # 2022-09-16 using Hugo to resize images, re: #43  [relabelled: link changed]
+maintenance ed14c73ae4e14a6a754e3f16307ddc92b6749134  # 2022-09-16 removing period from seo_title
+maintenance d28bcc9b27274a5630966986985a6209c7cbd8ab  # 2022-08-17 set newlook to draft
+content 39168355c8ab21f61db23a40684fc06cfdee5bef  # 2022-08-17 revise URLs, geographies  [relabelled: link changed]
+content bb0ccd7bf2dfc98a8553b4e0ff455be9579a95fa  # 2022-08-17 fix URL, housing  [relabelled: link changed]
+maintenance a7dc3dbdb182b1fa178be8ab091fecaa68d9884c  # 2022-08-16 standardizing geo field names, re: #49
+maintenance 654461aef0e788286247ffe6057e4a56c6ac6054  # 2022-08-16 standardizing geo field names, re: #49
+maintenance 0eaec8d11cdba44913cfc00738ba3f01d4c7bc5f  # 2022-08-16 cleaning up some things, re: #36
+maintenance cc075b80fdb76870efb3b09f7ece89b82edf003d  # 2022-08-15 editing housing & redlining DS paths, re: #36
+content 3e18a899de8249a3025e3bf0f791072fbeae9f3e  # 2022-08-11 first pass, updating URLs and removing links to old site  [relabelled: link changed]
+content 153850d0d07c8f604e8f6526f77f24c488d918b3  # 2022-08-11 URL cleaning  [relabelled: link changed]
+maintenance 6c6c4633c0110ee6d72858d0d7f92f070d11ef84  # 2022-08-10 rewriting ds to work with pipeline, re: #36 parameterizing and removing vega shortcode
+maintenance 6ad3895f60e5b6ca22487e2d6d4e3ed845eeb8e7  # 2022-08-09 replace hardcode w/ data_branch site var, re: #36
+content c577ad12cd6c9b6b2681847350a81d0d2d87ac98  # 2022-06-07 CN - QA-QC  [relabelled: link changed]
+content 7ef4f5da749321435f9e9e74a4141882306ab910  # 2022-06-06 spanish QC  [relabelled: link changed]
+maintenance 3905b6d10234e703c313ec0efbd741ddcb800baa  # 2022-03-30 add photo attribution to content and templates

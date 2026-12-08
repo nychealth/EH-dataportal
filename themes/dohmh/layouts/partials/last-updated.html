@@ -1,0 +1,46 @@
+{{- /*
+    "Last updated" line for data stories and data features, rendered right after "Published on".
+
+    Called with a dict: "page" is the page, "class" the label's class, matching the
+    "Published on" label beside it.
+
+    The date is the page's front matter `lastmod` when it is a later day than `date` (an explicit
+    override), otherwise the day its last content change landed, read from
+    data/generated/content_lastmod.json. scripts/content-lastmod.mjs writes that file before the
+    build; it is gitignored, so a plain `hugo serve` has none and shows only front matter overrides.
+
+    Shown only when that day is later than the publish date, so a page whose front matter `date`
+    was moved forward on republishing does not read "updated" before it was published.
+*/ -}}
+
+{{- $page := .page -}}
+{{- $published := $page.Date.Format "2006-01-02" -}}
+{{- $lastmod := "" -}}
+
+{{- /* An explicit front matter lastmod wins. Not read from .Params.lastmod: Hugo fills that,
+       and .Lastmod, with `date` when the front matter has no lastmod, so only a later day
+       than `date` can be one the page actually set. */ -}}
+{{- if gt ($page.Lastmod.Format "2006-01-02") $published -}}
+    {{- $lastmod = $page.Lastmod.Format "2006-01-02" -}}
+
+{{- /* otherwise the generated lookup, keyed by content-relative path with forward slashes
+       (path.Clean converts Windows separators) */ -}}
+{{- else -}}
+    {{- with site.Data.generated -}}
+        {{- with .content_lastmod -}}
+            {{- $entries := . -}}
+            {{- with $page.File -}}
+                {{- with index $entries (path.Clean .Path) -}}
+                    {{- $lastmod = .lastmod -}}
+                {{- end -}}
+            {{- end -}}
+        {{- end -}}
+    {{- end -}}
+{{- end -}}
+
+{{- /* ISO dates compare correctly as strings */ -}}
+{{- if gt $lastmod $published }}
+<br><strong{{ with .class }} class="{{ . }}"{{ end }}>Last updated:</strong><br>
+{{- /* the .Format method, as "Published on" uses: time.Format would localize the month */ -}}
+{{- (time.AsTime $lastmod).Format "January 2, 2006" -}}
+{{- end -}}

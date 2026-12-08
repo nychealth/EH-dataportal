@@ -66,6 +66,7 @@
                 <div class="fs-sm">
                     <strong class="keywords">Published on:</strong><br>
                     {{- .Date.Format "January 2, 2006" -}}
+                    {{- partial "last-updated.html" (dict "page" . "class" "keywords") -}}
                 </div>
 
 

@@ -51,6 +51,10 @@ In data features, try to ingest data from indicator files whenever possible, so 
 
 Pay special attention to `categories`, which determines which Key Topic pages a piece of content appears on; `related` and `relatedData`. For these, use the most proximally-related items. If there aren’t proximally-related items, then use looser relationships. For example, on the HVI data feature, we’d want to have the HVI Indicator be the top item (most proximally-related).
 
+## Leave "Published on" alone when updating a story
+
+Keep `date` as the original publish date. When you change a story's text, data, charts, images or where its links go, its "Last updated" date appears automatically on the day the change goes into `production`. Typo fixes, formatting, alt text and accessibility fixes are recognized and don't change it. If the date is wrong for an edit, ask a developer to override it; to set it yourself, add `lastmod:` to the front matter. Details are in [readme-development.md](readme-development.md).
+
 ## Follow basic accessibility heuristics 
 
 The most important of these are: use properly structured/nested headers; use `aria-hidden=”true”` on inaccessible data visualizations; back up inaccessible visualizations with accessible tables; and use alt text on images.  

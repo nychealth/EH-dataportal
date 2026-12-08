@@ -1,0 +1,24 @@
+# Corrections to the "Last updated" classifier (scripts/content-lastmod-classify.mjs), for commits
+# already made. Read by scripts/content-lastmod.mjs. One per line: `skip <hash>` or `count <hash>`,
+# full or abbreviated; # starts a comment. Listing a merge commit applies to everything it landed.
+#
+# For a new commit, put [no-lastmod] or [lastmod] in its message, or in the PR title (which lands
+# in the merge message), instead of adding it here.
+#
+# Seeded 2026-12-08 from the classifier's disagreements with 226 hand-labelled commits
+# (scripts/content-lastmod-labels.txt), keeping only those where the classifier was clearly wrong. To find what decided a page's date, run
+# `node scripts/content-lastmod.mjs --report <file>` and read the page's entry in
+# data/generated/content_lastmod.json.
+
+# Read as updates, but nothing a reader would call new
+skip 1908469128  # 2026-10-28 hand-written update notice converted to the updateflag shortcode
+skip 1c83b4e2c1  # 2025-02-28 HIA screen-reader updates: visible text moved into accessible tables
+skip 7a13cda67c  # 2025-02-14 housing chart reads a local copy of its CSV; values unchanged on the page
+skip ed73e10962  # 2025-06-03 FVI moved to the df-front-block layout; an "About the data" heading moved
+
+# Real updates made in code or images, which the classifier does not read
+count 0fefefeca1  # 2026-10-30 air-quality data rows corrected (aqe.js, realtime.js)
+count 4bea856ab7  # 2025-12-30 heat story: NYC Kids 2023 geography added (leaflet script)
+count d04a8889ad  # 2026-05-08 rat mitigation zones: chart extended to Dec 2025 (rmz.js)
+count b74c981fd6  # 2026-05-18 cooling info: text edits (config.js)
+count 77bb377530  # 2026-05-05 heat report: figure 4 replaced (image)

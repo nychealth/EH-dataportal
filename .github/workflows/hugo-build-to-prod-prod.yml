@@ -60,9 +60,11 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: 
           ref: production
-          # fetch-depth 1: the only git command here is `git log -1`, and enableGitInfo is
-          # off (config/_default/config.toml). Turning it on would need full history again.
-          fetch-depth: 1
+          # Full history, with file contents: scripts/content-lastmod.mjs compares old and new
+          # versions of every changed story file to date each story's last update. A blob:none
+          # clone would have to download those ~5,000 old versions on demand mid-build, and a shallow clone
+          # makes that step fail outright (--strict).
+          fetch-depth: 0
           # Nothing in this job pushes with the checkout's credentials: the publish step
           # passes its own token. So the token is not left in .git/config during npm ci.
           persist-credentials: false
@@ -120,6 +122,13 @@ jobs:
         with:
           hugo-version: "0.147.3"
           extended: true
+
+      # date each data story's and data feature's last content update from git history, into
+      # data/generated/content_lastmod.json for the last-updated.html partial. --strict fails
+      # the build rather than ship pages that silently lost their dates.
+
+      - name: Compute last-updated dates
+        run: node scripts/content-lastmod.mjs --strict
 
       # build site with Hugo
 
