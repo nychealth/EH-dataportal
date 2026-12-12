@@ -427,9 +427,11 @@ JS files under `assets/js/` are fingerprinted and served with Subresource Integr
 
 #### Library loading
 
-`head.html` loads only what every page needs: jQuery, Font Awesome (CSS webfont), and DOMPurify. Everything else is a **`lib-*` partial that the template including it opts into** — seven of them, each wrapping one library's `resources.Get` calls, fingerprinting and SRI:
+`head.html` loads only what every page needs: jQuery and Font Awesome (CSS webfont). Everything else is a **`lib-*` partial that the template including it opts into** — nine of them, each wrapping one library's `resources.Get` calls, fingerprinting and SRI:
 
-`lib-leaflet` · `lib-easybutton-coloricon` · `lib-uhflist` · `lib-vega` · `lib-arquero` · `lib-d3` · `lib-datatables`
+`lib-leaflet` · `lib-easybutton-coloricon` · `lib-uhflist` · `lib-vega` · `lib-arquero` · `lib-d3` · `lib-datatables` · `lib-topojson` · `lib-dompurify`
+
+- **`lib-dompurify` left `head.html` on 2026-12-12 (audit N-089)** and is included at the top of `main` by the eight templates whose scripts call `DOMPurify`. A new caller needs the include too, and smoke sees a missing one only if the call runs at load. The check that covers every call is over a build: each page whose inline or local scripts mention `DOMPurify` loads `purify.min.*.js` before the first of them `[2026-12-12: 297 of 892 pages, the same set before and after]`.
 
 - **`lib-easybutton-coloricon` must follow `lib-leaflet`** — both extend the global `L`.
 - **`lib-uhflist` emits the global `neighborhoods`**, generated at build time from `data/globals/uhflist.json` via `resources.FromString` into a fingerprinted `uhflist-data` script. The old hand-maintained `uhflist.js` source under `assets/js/` is gone; a comment naming it is stale.

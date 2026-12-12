@@ -331,8 +331,10 @@
 {{ define "js_bot" }}
 
 
-{{- $aa_js := resources.Get "js/accessible-autocomplete.min.js" | partial "short-fingerprint.html" -}}
-<script type="text/javascript" src="{{ $aa_js.RelPermalink }}" integrity="{{ $aa_js.Data.Integrity }}"></script>
+{{- /*
+    An accessible-autocomplete tag sat here too, and nothing on the home pages called it (audit
+    N-092). Pages that use the library load it from their own templates.
+*/ -}}
 
 {{- /*
     A uhflist tag used to sit here. Nothing on this page reads the `neighborhoods` global it
