@@ -346,9 +346,10 @@ const visit = async (browser, baseURL, path, userAgent) => {
     };
     const siteHost = new URL(baseURL).host;
 
-    // Chrome follows a 404'd script's response with a requestfailed
-    // (`ERR_ABORTED`) for the same request, so one missing file would be
-    // reported twice; a request already reported by status is skipped there.
+    // Chrome followed a 404'd script's response with a requestfailed
+    // (`ERR_ABORTED`) for the same request, so one missing file was reported
+    // twice; a request already reported by status is skipped there. Seen with
+    // a Playwright `route.fulfill` 404, not yet with a server's own 404.
     const reportedByStatus = new Set();
     page.on("request", (r) => onData(r, +1));
     page.on("requestfinished", (r) => onData(r, -1));
