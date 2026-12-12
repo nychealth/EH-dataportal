@@ -77,7 +77,6 @@ const PAGES = [
     // url -- a branch nothing else in this list executes.
     "data-features/rat-report/",                    // report layout -- Datawrapper embeds, zone switchers
     "data-features/neighborhood-air-quality/",      // aqe layout
-    "data-features/asthma-syndrome/",               // asthma-syndrome layout
     "data-features/hvi/",                           // hvi layout
     "data-features/leading-causes/",                // leading-causes layout
     "data-features/minimum-wage/",                  // minimum-wage-with-maps layout — Vega, D3
@@ -134,8 +133,10 @@ const KNOWN_NOISE = [
     // Generic dev-server resource noise: favicons and 404s of that kind say
     // nothing about the page.
     // CAUTION: the broad `Failed to load resource` entry also hides the *cause*
-    // of a blocked script, leaving only a downstream "X is not defined". When
-    // diagnosing one of those, re-run with this entry commented out.
+    // of a blocked script, leaving only a downstream "X is not defined". A
+    // script or stylesheet from this site's own host is now failed by URL
+    // (siteAssetError, below), so this applies to third-party scripts only.
+    // When diagnosing one of those, re-run with this entry commented out.
     { page: null, error: /favicon|Failed to load resource|net::ERR/i },
 ];
 
@@ -284,6 +285,23 @@ const DATA_HOST = "raw.githubusercontent.com";
 const dataHostError = (response) =>
     `EHDP-data responded ${response.status()}: ${response.url()}`;
 
+// The same blind spot for the site's own scripts and stylesheets: a missing one
+// logs only that unnamed `Failed to load resource` line, so the page failed on
+// the downstream `X is not defined` when one followed, and passed when none did
+// (audit A-062). One served from this site's own host is always this site's bug,
+// so it fails the page by URL. Third-party hosts are left to the console, where
+// a flaky CDN would otherwise fail pages for reasons outside this repo. Still
+// routed through matchNoise, so Pagefind's conditional entry applies to its own
+// files when the index is absent. Chrome's failure text (`net::ERR_FAILED`) is
+// written without its `net::` prefix, because the broad entry matches `net::ERR`
+// and swallowed every aborted stylesheet until it was dropped `[2026-12-12: 3 of
+// 3 aborted site stylesheets suppressed, 0 reported]`.
+const isSiteAsset = (request, siteHost) =>
+    ["script", "stylesheet"].includes(request.resourceType()) && new URL(request.url()).host === siteHost;
+const siteAssetError = (request, outcome) =>
+    `Site ${request.resourceType()} ${outcome}: ${request.url()}`;
+const failureText = (request) => (request.failure()?.errorText ?? "unknown").replace(/^net::/, "");
+
 // Explorer pages with ?id= fetch their indicator data after `load`, so an error
 // in that data, or in the rendering it drives, can fire after the fixed settle
 // below `[measured 2026-10-02: a data file delayed 6 s logged nothing by 2 s
@@ -326,12 +344,29 @@ const visit = async (browser, baseURL, path, userAgent) => {
         inFlight += delta;
         lastDataActivity = Date.now();
     };
+    const siteHost = new URL(baseURL).host;
+
+    // Chrome followed a 404'd script's response with a requestfailed
+    // (`ERR_ABORTED`) for the same request, so one missing file was reported
+    // twice; a request already reported by status is skipped there. Seen with
+    // a Playwright `route.fulfill` 404, not yet with a server's own 404.
+    const reportedByStatus = new Set();
     page.on("request", (r) => onData(r, +1));
     page.on("requestfinished", (r) => onData(r, -1));
-    page.on("requestfailed", (r) => onData(r, -1));
+    page.on("requestfailed", (r) => {
+        onData(r, -1);
+        if (isSiteAsset(r, siteHost) && !reportedByStatus.has(r)) {
+            capture(siteAssetError(r, `failed (${failureText(r)})`));
+        }
+    });
     page.on("response", (response) => {
-        if (response.status() < 400 || !isData(response.request())) return;
-        capture(dataHostError(response));
+        if (response.status() < 400) return;
+        const request = response.request();
+        if (isData(request)) capture(dataHostError(response));
+        else if (isSiteAsset(request, siteHost)) {
+            reportedByStatus.add(request);
+            capture(siteAssetError(request, `responded ${response.status()}`));
+        }
     });
 
     // Registered before navigating, so the very first request is covered.
@@ -347,7 +382,14 @@ const visit = async (browser, baseURL, path, userAgent) => {
         // iframes that poll continuously (Datawrapper, the AirNow widget)
         // never reach networkidle and would time out. The settle delay
         // lets deferred scripts surface errors that fire after load.
-        await page.goto(baseURL + path, { waitUntil: "load", timeout: 30000 });
+        const response = await page.goto(baseURL + path, { waitUntil: "load", timeout: 30000 });
+
+        // A missing page renders the site's 404 template, which loads the shared
+        // JS and passes on its own: a draft page sat in PAGES that way, checking
+        // the 404 page under its name (audit N-001).
+        if (response && response.status() >= 400) {
+            errors.push(`page responded ${response.status()}`);
+        }
 
         if (isExplorerIndicator(path)) {
             const start = Date.now();

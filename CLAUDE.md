@@ -66,11 +66,11 @@ surface none of the others reaches.
 ### Smoke
 
 ```bash
-npm run smoke                                          # 44 pages, one per template kind
+npm run smoke                                          # 43 pages, one per template kind
 npm run smoke:all                                      # every page the site serves
 npm run smoke:prod_prod                                # every page, on an isolated prod_prod server
 npm run smoke:env local_prod                           # every page, on any environment in config/
-npm run smoke:env local_prod sample                    # the curated 44 instead, same isolated server
+npm run smoke:env local_prod sample                    # the curated 43 instead, same isolated server
 DE_BASE_URL="http://localhost:1313/dev-prod/" npm run smoke   # against a server you already have
 ```
 
@@ -180,7 +180,7 @@ Eleven things to know before trusting a result:
 - **The harness sends a de-headlessed user agent.** forecast7.com (Cloudflare) answers 403 to a `HeadlessChrome` UA and 200 with an `Access-Control-Allow-Origin` header to a normal Chrome one, so the weatherwidget.io embed on `/data-features/heat-syndrome/` reported a CORS block and rendered at 0px under the sweep while working for visitors `[verified 2026-08-22: same run, same server — default UA 3 errors / 0px, de-headlessed 0 errors / 211px]`. A console error naming a third-party host can be the harness being fingerprinted; check what a real UA gets before allowlisting one.
 - **A CORS error from `airnowapi.org` on `(home)` is external — re-run before diagnosing it.** `themes/dohmh/layouts/partials/temp-popup.html` fetches that API at page load, and the AirNow `KNOWN_NOISE` entry is scoped to `realtime-air-quality` and different hostnames, so it does not cover this one `[verified 2026-08-17: one failure between two passes, on a tree where that file was unchanged from the pre-merge tip]`.
 - **Only the `--all` sweep renders Data Explorer indicators, and in one view each.** Sitemap URLs carry no `?id=`, and a topic page without one opens the indicator chooser and stops (the "open chooser" guard in `assets/js/data-explorer/topic-indicator-selector.js`) `[verified 2026-10-02: 4 topic pages, no IndicatorID, 0 map paths]`. What renders indicators is the per-indicator list `--all` appends (above), which CI's PR sweep runs. The curated `PAGES` render three (2380, 26, 2427), so a `workflow_dispatch` sample run says little about the explorer; `scripts/de-characterization.mjs` renders 2380, 2414 and 2023.
-- **The broad `Failed to load resource` allowlist entry hides the *cause* of a blocked script**, leaving only the downstream `X is not defined` — the entry in `scripts/smoke-pages.mjs` is `{ page: null, error: /favicon|Failed to load resource|net::ERR/i }`, and the file carries its own CAUTION comment about it. Diagnose those failures with a separate unfiltered probe rather than from the sweep's output.
+- **The broad `Failed to load resource` allowlist entry hides the *cause* of a blocked third-party script**, leaving only the downstream `X is not defined` — the entry in `scripts/smoke-pages.mjs` is `{ page: null, error: /favicon|Failed to load resource|net::ERR/i }`, and the file carries its own CAUTION comment about it. Diagnose those failures with a separate unfiltered probe rather than from the sweep's output. A script or stylesheet from the site's own host is not hidden: it fails the page as `Site <type> responded <status>: <url>` or `Site <type> failed (<error>): <url>`, and a page whose own navigation answers 4xx/5xx fails as `page responded <status>` `[2026-12-12, audit A-062 and N-001: a 404'd jQuery, three aborted stylesheets and a draft page each failed by name on a dev_stage server]`. A new message smoke emits passes through `matchNoise` too, so it must contain none of the broad entry's terms (`net::ERR`, `Failed to load resource`, `favicon`): run a control that makes it fire before trusting it.
 - **A cache-cold first run has been seen to fail spuriously** — `documents/site-wide-audit-2026-06-27.md` §5j.
 
 `scripts/dev-server.mjs` resolves the server. It reuses one that is already answering on :8080, :8081 or :1313, starts one (`--environment dev_stage`, so **staging data**) when nothing is running, and never stops a server it didn't start. If a `hugo` process exists but answers on no prefix it knows, it aborts rather than start a second builder — set `DE_BASE_URL` in that case.
