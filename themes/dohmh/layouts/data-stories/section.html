@@ -17,8 +17,7 @@
             <div class="card-content data-stories">
                 <a href="{{ .RelPermalink}}" aria-label="{{ .Title | plainify }}">
                     {{ $src := .Resources.GetMatch .Params.image }}
-                    {{ $image := $src.Resize "740x"}}
-                    <div style="width:100%; height:250px; background-image: URL({{ $image.RelPermalink }}); background-size: cover"></div>
+                    {{ partial "card-image.html" (dict "src" $src "height" 250) }}
                 </a>
 
                 <div class="card-body">
@@ -80,8 +79,7 @@
                             <div class="card-content data-stories">
                                 <a href="{{ .RelPermalink}}" aria-label="{{ .Title | plainify }}">
                                     {{ $src := .Resources.GetMatch .Params.image }}
-                                    {{ $image := $src.Resize "740x"}}
-                                    <div style="width:100%; height:250px; background-image: URL({{ $image.RelPermalink }}); background-size: cover"></div>
+                                    {{ partial "card-image.html" (dict "src" $src "height" 250) }}
                                 </a>
 
                                 <div class="card-body">
@@ -104,8 +102,7 @@
                             <div class="card-content data-stories">
                                 <a href="{{ .RelPermalink}}" aria-label="{{ .Title | plainify }}">
                                     {{ $src := .Resources.GetMatch .Params.image }}
-                                    {{ $image := $src.Resize "740x"}}
-                                    <div style="width:100%; height:250px; background-image: URL({{ $image.RelPermalink }}); background-size: cover"></div>
+                                    {{ partial "card-image.html" (dict "src" $src "height" 250) }}
                                 </a>
 
                                 <div class="card-body">
@@ -128,8 +125,7 @@
                             <div class="card-content data-stories">
                                 <a href="{{ .RelPermalink}}" aria-label="{{ .Title | plainify }}">
                                     {{ $src := .Resources.GetMatch .Params.image }}
-                                    {{ $image := $src.Resize "740x"}}
-                                    <div style="width:100%; height:250px; background-image: URL({{ $image.RelPermalink }}); background-size: cover"></div>
+                                    {{ partial "card-image.html" (dict "src" $src "height" 250) }}
                                 </a>
 
                                 <div class="card-body">
@@ -152,8 +148,7 @@
                             <div class="card-content data-stories">
                                 <a href="{{ .RelPermalink}}" aria-label="{{ .Title | plainify }}">
                                     {{ $src := .Resources.GetMatch .Params.image }}
-                                    {{ $image := $src.Resize "740x"}}
-                                    <div style="width:100%; height:250px; background-image: URL({{ $image.RelPermalink }}); background-size: cover"></div>
+                                    {{ partial "card-image.html" (dict "src" $src "height" 250) }}
                                 </a>
 
                                 <div class="card-body">
@@ -176,8 +171,7 @@
                             <div class="card-content data-stories">
                                 <a href="{{ .RelPermalink}}" aria-label="{{ .Title | plainify }}">
                                     {{ $src := .Resources.GetMatch .Params.image }}
-                                    {{ $image := $src.Resize "740x"}}
-                                    <div style="width:100%; height:250px; background-image: URL({{ $image.RelPermalink }}); background-size: cover"></div>
+                                    {{ partial "card-image.html" (dict "src" $src "height" 250) }}
                                 </a>
 
                                 <div class="card-body">
@@ -200,8 +194,7 @@
                             <div class="card-content data-stories">
                                 <a href="{{ .RelPermalink}}" aria-label="{{ .Title | plainify }}">
                                     {{ $src := .Resources.GetMatch .Params.image }}
-                                    {{ $image := $src.Resize "740x"}}
-                                    <div style="width:100%; height:250px; background-image: URL({{ $image.RelPermalink }}); background-size: cover"></div>
+                                    {{ partial "card-image.html" (dict "src" $src "height" 250) }}
                                 </a>
 
                                 <div class="card-body">
@@ -224,8 +217,7 @@
                             <div class="card-content data-stories">
                                 <a href="{{ .RelPermalink}}" aria-label="{{ .Title | plainify }}">
                                     {{ $src := .Resources.GetMatch .Params.image }}
-                                    {{ $image := $src.Resize "740x"}}
-                                    <div style="width:100%; height:250px; background-image: URL({{ $image.RelPermalink }}); background-size: cover"></div>
+                                    {{ partial "card-image.html" (dict "src" $src "height" 250) }}
                                 </a>
 
                                 <div class="card-body">
@@ -248,8 +240,7 @@
                             <div class="card-content data-stories">
                                 <a href="{{ .RelPermalink}}" aria-label="{{ .Title | plainify }}">
                                     {{ $src := .Resources.GetMatch .Params.image }}
-                                    {{ $image := $src.Resize "740x"}}
-                                    <div style="width:100%; height:250px; background-image: URL({{ $image.RelPermalink }}); background-size: cover"></div>
+                                    {{ partial "card-image.html" (dict "src" $src "height" 250) }}
                                 </a>
 
                                 <div class="card-body">
