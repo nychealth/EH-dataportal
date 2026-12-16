@@ -381,12 +381,13 @@ const renderIndicatorList = async (indList, destination) => {
     const data = await ensureIndicatorsLoaded('indicator selection modal');
     // console.log("Indicators ready to print to indicator selection modal!", data);
 
-    // Hugo exposes the curated updated-ID list on the shared indicator shell.
-    // Reuse it here so modal decorations match the main indicator header.
+    // Hugo writes the curated updated-ID list into a data-recently-updated-ids attribute
+    // on both the topic page and the chooser page (de-recently-updated-ids.html), so
+    // the modal badges the same indicators from either one.
 
-    const indicatorInfoRoot = document.querySelector('.de-main-details');
+    const recentlyUpdatedSource = document.querySelector('[data-recently-updated-ids]');
     const recentlyUpdatedIndicatorIds = JSON.parse(
-        indicatorInfoRoot?.dataset.recentlyUpdatedIds ?? '[]'
+        recentlyUpdatedSource?.dataset.recentlyUpdatedIds ?? '[]'
     ).map(Number);
 
     // ----- clear existing content ----- //
@@ -432,9 +433,9 @@ const renderIndicatorList = async (indList, destination) => {
             // keep working without inline handlers.
 
             return `
-                <div class="indicator-card border-bottom border-gray-300 pb-1 mb-1">
+                <div class="indicator-card de-chooser-card">
                     <div class="d-flex flex-wrap align-items-start">
-                        <button type="button" class="h6 font-weight-bold border-0 text-primary bg-transparent hover-underline p-0 text-left de-select-indicator-button" data-indicator-id="${indicator.IndicatorID}">${indicator.IndicatorName}</button>
+                        <button type="button" class="h6 font-weight-bold border-0 text-primary bg-transparent hover-underline p-0 text-left de-select-indicator-button stretched-link" data-indicator-id="${indicator.IndicatorID}">${indicator.IndicatorName}</button>
                         ${recentlyUpdatedBadge}
                     </div>
                     <p class="mb-0" style="font-size: 14px;">${indicator.IndicatorDescription}</p>
@@ -452,7 +453,9 @@ const renderIndicatorList = async (indList, destination) => {
             </div>
         `;
 
-        indicatorDestination.innerHTML += sectionHtml;
+        // Indicator names and descriptions are EHDP-data text, published without review (audit N-120).
+
+        indicatorDestination.innerHTML += DOMPurify.sanitize(sectionHtml);
 
     });
 };
@@ -540,9 +543,9 @@ const renderIndicatorInfo = async (IndicatorID) => {
     // Hugo writes the curated "recently updated" indicator IDs into the shell.
     // Read them here so the indicator title can reflect updated datasets.
 
-    const indicatorInfoRoot = document.querySelector('.de-main-details');
+    const recentlyUpdatedSource = document.querySelector('[data-recently-updated-ids]');
     const recentlyUpdatedIndicatorIds = JSON.parse(
-        indicatorInfoRoot?.dataset.recentlyUpdatedIds ?? '[]'
+        recentlyUpdatedSource?.dataset.recentlyUpdatedIds ?? '[]'
     ).map(Number);
     const showRecentlyUpdatedIcon = recentlyUpdatedIndicatorIds.includes(normalizedIndicatorId);
 

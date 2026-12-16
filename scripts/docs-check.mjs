@@ -39,6 +39,11 @@ const SOURCE_EXTENSIONS = new Set([".js", ".mjs", ".html", ".scss", ".css", ".js
 // Directories never worth walking.
 const SKIP_DIRS = new Set(["node_modules", ".git", "docs", "resources", ".playwright-mcp"]);
 
+// Build output. A path under these exists only after a Hugo build has run, so checking it
+// tests whether this tree was built, not whether the doc is stale: an unbuilt worktree
+// failed on CLAUDE.md's `docs/` and `resources/_gen/` (audit N-021).
+const GENERATED_ROOTS = ["docs/", "resources/_gen/"];
+
 // Reads every file under a root and returns the set of identifier-ish tokens in it.
 const collectIdentifiers = (root) => {
     const found = new Set();
@@ -111,6 +116,10 @@ const collectPathClaims = (text, docPath) => {
 
         // Globs and angle-bracket placeholders are patterns, not claims about one file.
         if (token.includes("*") || token.includes("<")) {
+            continue;
+        }
+
+        if (GENERATED_ROOTS.some(root => token.startsWith(root))) {
             continue;
         }
 

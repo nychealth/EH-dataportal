@@ -1,4 +1,5 @@
 {{- define "main" -}}
+{{- partial "lib-dompurify.html" . }}
 
 {{- partial "lib-d3.html" . }}
 {{- partial "lib-datatables.html" . }}
@@ -19,12 +20,10 @@
 
         <div class="row position-relative" style="z-index: 2;">
 
+            {{/*  Order is load-bearing below 720px, where these stack in DOM order instead of floating over
+                  the map (the phone layout in _de-custom.scss): card, map, legend, views. On wider screens
+                  they are absolutely positioned, so the order changes nothing visible.  */}}
             {{- partial "de-indicator-info" . -}}
-
-            {{- partial "de-tabs" . -}}
-
-            {{/*  Announces the measure, boundary and time after each change; filled by announceSelection (menu.js).  */}}
-            <div id="selectionStatus" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
 
             {{/*  Leaflet has no built-in accessible representation: the choropleth conveys data through color and
                   hover only, and vector features aren't in the tab order. The map is a labelled region rather than
@@ -39,6 +38,13 @@
                 <!-- map -->
             </div>
 
+            {{- partial "de-legend" . -}}
+
+            {{- partial "de-tabs" . -}}
+
+            {{/*  Announces the measure, boundary and time after each change; filled by announceSelection (menu.js).  */}}
+            <div id="selectionStatus" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
             {{/*  Load-failure card, filled by showLoadError (app.js) when a fetch fails. Positioned over the map
                   and tab panes rather than taking a row, so the layout does not move; empty, it renders nothing.  */}}
             <div id="loadErrorOverlay" class="de-load-error-overlay"></div>
@@ -51,6 +57,7 @@
 
 
 {{- partial "de-print-chart-modal" . -}}
+{{- partial "de-help-modals" . -}}
 
 
 <!-- Populate indicator selection modal for this page -->
@@ -120,6 +127,7 @@
 {{- $disparities := resources.Get "js/data-explorer/disparities.js" -}}
 {{- $printMap  := resources.Get "js/data-explorer/print-map.js" -}}
 {{- $print     := resources.Get "js/data-explorer/print.js" -}}
+{{- $hoverHints := resources.Get "js/data-explorer/hover-hints.js" -}}
 
 
 {{- $global_secure    := $global | partial "short-fingerprint.html" -}}
@@ -137,6 +145,7 @@
 {{- $disparities_secure := $disparities | partial "short-fingerprint.html" -}}
 {{- $printMap_secure  := $printMap | partial "short-fingerprint.html" -}}
 {{- $print_secure     := $print | partial "short-fingerprint.html" -}}
+{{- $hoverHints_secure := $hoverHints | partial "short-fingerprint.html" -}}
 
 
 <script type="text/javascript" src="{{ $global_secure.RelPermalink }}" integrity="{{ $global_secure.Data.Integrity }}"></script>
@@ -158,6 +167,12 @@
 
 <script type="text/javascript" src="{{ $printMap_secure.RelPermalink }}" integrity="{{ $printMap_secure.Data.Integrity }}"></script>
 <script type="text/javascript" src="{{ $print_secure.RelPermalink }}" integrity="{{ $print_secure.Data.Integrity }}"></script>
+
+{{- /*  hover-hints.js: a short hint on the buttons that open a modal (topic list, Change
+        dataset, Learn More, Save). Registers listeners only and reads no SPA state, so it
+        does not depend on its place in this list.  */}}
+
+<script type="text/javascript" src="{{ $hoverHints_secure.RelPermalink }}" integrity="{{ $hoverHints_secure.Data.Integrity }}"></script>
 
 
 <script>

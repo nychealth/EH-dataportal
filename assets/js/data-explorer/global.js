@@ -109,7 +109,21 @@ const DE = {
         // unmapped state. Gates both halves of that hint — the message popup and the outline on the
         // visualization bar — so they share one lifetime. Without it, every measure/geo/time
         // re-render would re-apply a hint the user had already dismissed by clicking the bar.
-        unmappedHintPending: false
+        unmappedHintPending: false,
+
+        // The visitor's map-layer settings from the map's own controls (map.js, addMapControls):
+        // a multiplier on the data layer's default fill (map.js, fillOpacityFor), where 0 is
+        // the layer hidden and 1 the default; and the
+        // level the eye button restores after hiding it. Kept here so a measure, boundary or
+        // time change redraws with them; the saved map (print-map.js) deliberately ignores both.
+        fillScale: 1,
+        fillRestore: 1,
+
+        // The geography the visitor selected by clicking it on the map or the bar chart, as
+        // { geoID, geoType }, or null (map.js, toggleMapSelection). geoType is the boundary it was
+        // picked on: a GeoID names a different place under another boundary, so a boundary change
+        // drops it, while a measure, time-period or view change keeps it.
+        selection: null
     },
 
     // Print/export state: the current view's Vega spec, caption fields, and chart
@@ -530,6 +544,16 @@ const assignGeoRank = (GeoType) => GEO_RANK_BY_PRETTY_TYPE[prettifyGeoType(GeoTy
 // two lists can't drift apart (JS guarantees string-key insertion order)
 
 const geoTypes = Object.keys(GEO_RANK_BY_PRETTY_TYPE);
+
+// The table follows the map's geography, with Citywide and Borough always shown alongside it for
+// context (Chris, 2026-11-12; site-wide audit A-032). On a Citywide or Borough map that is just those
+// two. Returns the subset of availableGeos to check, in availableGeos's order, so pass it in geoTypes
+// order to keep the rows coarsest-first.
+
+const TABLE_CONTEXT_GEOS = ['Citywide', 'Borough'];
+
+const pickSyncedTableGeos = (availableGeos, mapGeo) =>
+    availableGeos.filter(geo => TABLE_CONTEXT_GEOS.includes(geo) || geo === mapGeo);
 
 // Shared-geo helpers keep links and disparities limited to measures that can join.
 

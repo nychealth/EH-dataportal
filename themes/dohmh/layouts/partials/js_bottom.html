@@ -19,12 +19,19 @@
 ></script>
 
 <!-- Google Translate -->
+{{- /* The widget is told the language the page is written in (audit N-081). Hugo's zh
+       is Simplified Chinese, which the widget calls zh-CN: the footer's own button for it
+       already passes data-lang="zh-CN" to the widget's language select. */}}
+{{- $pageLanguage := "en" -}}
+{{- with . -}}
+    {{- $pageLanguage = cond (eq .Language.Lang "zh") "zh-CN" .Language.Lang -}}
+{{- end }}
 <script>
     function googleTranslateElementInit() {
 
         new google.translate.TranslateElement(
         {
-            pageLanguage: "en",
+            pageLanguage: "{{ $pageLanguage }}",
         },
         "google_translate_element"
         );
@@ -38,7 +45,10 @@
     }
 </script>
 
-<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+{{- /* async: Google serves this no-store, so a sync tag stalled every page on its fetch
+       (audit N-086). Nothing reads the widget at load; main.js touches .goog-te-combo only in
+       handlers, and the loader calls back googleTranslateElementInit, declared above. */}}
+<script async src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
 {{- /* NYC template JS (RTL, search and language toggle, back to top) */}} 
 

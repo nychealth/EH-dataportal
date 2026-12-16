@@ -12,12 +12,13 @@
 name: "CodeQL"
 
 on:
-  pull_request_target: # analyze the base branch (aka production or development) of the closed PR
-    branches: 
+  # Analyze production/development after a merge: a merged PR is a push to its base branch.
+  # This used pull_request_target (closed) until GitHub began blocking that event by default
+  # in public repos (enforced 2026-12-02; docs.github.com, "Securely using pull_request_target").
+  push:
+    branches:
       - production
       - development
-    types:
-      - closed
   schedule:
     - cron: '27 6 * * 3'
   workflow_dispatch:
@@ -25,8 +26,6 @@ on:
 jobs:
   analyze:
     name: Analyze
-    # only run the action if it's a push or the PR was merged
-    if: github.event_name == 'push' || github.event.pull_request.merged == true
     runs-on: ubuntu-latest
     permissions:
       actions: read

@@ -17,7 +17,7 @@
     "bar": {
         "present": true,
         "ariaLabel": "Bar chart of Adults with asthma: Adults with asthma, Percent",
-        "markCount": 68
+        "markCount": 204
     },
     "trend": {
         "present": false,
@@ -35,10 +35,10 @@
     "disparities": null,
     "table": {
         "present": true,
-        "rowCount": 34,
+        "rowCount": 40,
         "totalRowCount": 40,
         "columnCount": 12,
-        "filterSummary": "All time periods | UHF34 | Synced"
+        "filterSummary": "All time periods | All geographies | Synced"
     },
     "consoleErrors": []
 }

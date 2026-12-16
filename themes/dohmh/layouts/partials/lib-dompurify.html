@@ -1,0 +1,6 @@
+{{- /*  DOMPurify, for templates whose scripts sanitize HTML strings. It used to load in
+        head.html on every page, where two thirds of pages never called it (audit N-089).
+        Include it at the top of "main", ahead of every consumer.  */}}
+
+{{- $dompurify := resources.Get "node_modules/dompurify/dist/purify.min.js" | partial "short-fingerprint.html" }}
+<script src="{{ $dompurify.RelPermalink }}" integrity="{{ $dompurify.Data.Integrity }}"></script>
