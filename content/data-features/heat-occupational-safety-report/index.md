@@ -1,6 +1,6 @@
 ---
 _schema: default
-title: NYC Occupational Heat Safety Report
+title: Heat Raises the Risk of Injury and Illness for New York City Workers
 aliases:
   - /key-topics/climatehealth/occupational-heat-report/
 draft: false
@@ -28,7 +28,7 @@ related:
   - title: "Your heat story"
     url: "data-features/heat-story/"
 weight: 25
-blurb: Annual analysis of heat related deaths, contributing factors,  and neighborhood impacts.
+blurb: Report analyzing risk to workers of heat-related injury and illness in the workplace.
 ---
 
 TK TK TK
