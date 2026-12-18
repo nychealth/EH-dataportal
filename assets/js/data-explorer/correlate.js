@@ -351,7 +351,10 @@ const renderCorrelate = (
     }
 
     linksChart.classList.remove('d-flex', 'align-items-center', 'justify-content-center');
-    linksChart.innerHTML = '';
+
+    // #links is not cleared here: embedChart below either keeps the chart already drawn from this
+    // same spec (audit N-114) or calls vegaEmbed, which clears its target itself (vega-embed's
+    // embed(), `element.innerHTML = ''`). Clearing here deleted the chart embedChart would reuse.
 
     setCorrelateActionState(true);
 
@@ -726,7 +729,7 @@ const renderCorrelate = (
 
     // ----- render, bookkeeping & CSV export ----- //
 
-    vegaEmbed('#links', correlateSpec, {
+    embedChart('#links', correlateSpec, {
         renderer: "svg",
 
         actions: false
