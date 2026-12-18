@@ -117,7 +117,7 @@ But 34% of energy-insecure New Yorkers reduced or did not use air conditioning d
 <div class="col-md-12 col-sm-12">
     <div class="card card-left-border shadow-sm mb-2">
       <div class="card-body">
-      <p class="card-text">“Sometimes I can't afford to pay the rent, and I have to pay more, so it's a matter of not putting the air on, or being hot. Especially last year, because it was very hot…I had [a] heat stroke, and I almost fainted in the street.” <br><br><strong><em>-Queens resident
+      <p class="card-text">“Sometimes I can't afford to pay the rent, and I have to pay more, so it's a matter of not putting the air on, or being hot. Especially last year, because it was very hot…I had [a] heat stroke, and I almost fainted in the street.” <br><br><strong><em>- Queens resident
       </em></strong></p>
       </div>
     </div>
