@@ -4,8 +4,8 @@ Batch R20 of `documents/site-wide-audit-2026-10.md` (Roadmap): one P2 row, N-114
 `feature-audit-r20-chart-reuse`, cut from the local `production` at `c6a37c6269`. This document is
 the plan and the ledger. N-114 is closed in the audit only once its proof has run.
 
-**Status as of 2026-12-18: steps 1-3 done on `feature-audit-r20-chart-reuse`; steps 4-5 not
-started (step 4 needs step 2's commit hash).**
+**Status as of 2026-12-18: steps 1-4 done on `feature-audit-r20-chart-reuse` (fix
+`832b2d444b`); step 5, the PR, not started.**
 
 ## The row
 
@@ -85,19 +85,19 @@ Chris, 2026-12-18: diagnose first, then fix all three views (not bar alone, not 
 | # | Step | Commit | Status | Proof that ran |
 |---|---|---|---|---|
 | 1 | Do reopened specs equal the drawn ones? | *no commit*: probe runs | **DONE 2026-12-18** | Bar yes, trend and correlate no; see Findings |
-| 2 | Measurement fix in `getChartContainerWidth`; `embedChart`; four renderers routed through it; correlate's clear removed | | **DONE 2026-12-18** | step 3 |
+| 2 | Measurement fix in `getChartContainerWidth`; `embedChart`; four renderers routed through it; correlate's clear removed | `832b2d444b` | **DONE 2026-12-18** | step 3 |
 | 3 | Verify: reopen skips; any changed input re-embeds; lint, smoke, de-characterization | *no commit*: checks of step 2 | **DONE 2026-12-18** | Measurement fix alone: open and reopen specs byte-identical for bar (28,748), trend (46,428), correlate (37,344), all width 385 (`width-state-2a.out`). `verify-reuse.mjs` at 1280px: 0 embeds on reopen for all three, a time change while closed (334 -> 298) re-embeds bar once, a resize while closed re-embeds trend at 287px, 3 bar hovers on a reused chart call the map highlight 3 times, no page errors (`verify-fixed.out`); `HEAD`'s five files as control: 1 embed on every reopen (`verify-control.out`). At 375px with CPU 6x, reopen-only, fixed / control / fixed: frames painted in the second after a reopen 44-51 / 21-37 / 47-51, longest frame gap 170-298 / 313-523 / 175-243ms (`throttle-*.out`). **Not reproduced in either arm:** an empty chart area. The empty-frame test counts axes as drawn, and `distinctSvgs` read 1 in the control though it re-embedded, so neither settles it. `npm run lint` exit 0; `de-characterization --check` PASSED (staging). Smoke curated: 1 then 4 failures fixed, 8 with `HEAD`'s files; no failing page loads a changed file (0 references each, 5 on the asthma page); the 5 explorer pages passed in all three runs (`smoke*.out`). Disparities (Chris asked, 2026-12-18), `verify-disparities.mjs` on 2380 (2 correlates, 1 disparity), fixed / `HEAD` control: reopen from closed 0 / 1 new embeds; correlate -> disparities -> correlate +1, +1 / +2, +1 (`HEAD` renders correlate twice on that switch, not traced); exactly 1 svg in `#links` after every switch in both; time change while closed (334 -> 298) then reopen 0 / 1, the disparities spec being independent of the time dropdown (its periods come from its rows, `disparities.js` `TimePeriod_1`/`_2`); no page errors (`disparities-fixed.out`, `disparities-control.out`) |
-| 4 | Close N-114 and R20 in the audit | | Not started | |
+| 4 | Close N-114 and R20 in the audit | the audit commit after `832b2d444b`: `git log --oneline 832b2d444b.. -- documents/site-wide-audit-2026-10.md` | **DONE 2026-12-18** | This branch's copy (without R22's closure, #1606 unmerged) recounted to its own table first (OPEN 0/27/139/5 = 171, FIXED 324, 540 rows), then OPEN 0/26/139/5 = 170, FIXED 325 on the edit; batch check 26 ids equal to the OPEN P1/P2 set, R20 0/0 at the foot. `git diff --numstat` 7/7. **Whichever of #1606 and this PR merges second conflicts on the count table, the Summary paragraph, the Roadmap total and the closed-batch rows: resolve by recounting the merged file (expected OPEN P2 25, FIXED 326)** |
 | 5 | PR into `production` | | Not started | |
 
 Output files go under the git-ignored `scripts/.sc-rebaseline/r20-chart-reuse/`.
 
 ## Next command
 
-Commit step 2 (`assets/js/data-explorer/global.js`, `bar.js`, `trend.js`, `correlate.js`,
-`disparities.js`) and this document, then fill step 2's Commit cell and do step 4: N-114's row
-(Status FIXED, Fixed by <hash>, Tree, Priority —), the Summary's count table (OPEN P2 26 -> 25,
-FIXED 325 -> 326 if R22's closure has merged first; recount to be sure) and its closing paragraph,
-the Roadmap's P1+P2 total, and R20's batch row. Recount every `A-`/`N-` row's Status and Priority
-on the parent tree first and reproduce its table (method: the `project-audit-recount-method`
-memory).
+```bash
+git push -u origin feature-audit-r20-chart-reuse
+gh pr create --base production --head feature-audit-r20-chart-reuse
+```
+
+Then watch the PR's runs: `gh run list --commit $(git rev-parse HEAD)` and `gh run watch <id>
+--exit-status` for each.
