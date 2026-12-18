@@ -66,7 +66,7 @@
                                 <div class="card-content primary">
                     
                                     {{ $src := resources.GetMatch ( path.Join "**" .Params.featured_image )}}
-                                    {{ $image := $src.Resize "x1600 jpg q75"}}
+                                    {{ $image := $src.Resize "1400x webp q75"}}
                                     <div class="position-relative"
                                         style='height: 330px; width: 100%; background-image: url({{ relURL $image.RelPermalink }}); background-position: center; background-size: cover;'>
                     
@@ -111,7 +111,7 @@
                     <a href="{{ .RelPermalink }}" class="row no-gutters border-bottom py-3" data-homepage-label="{{ .Title }}">
                         <div class="col-4">
                             {{ $src := .Resources.GetMatch .Params.image }}
-                            {{ $image := $src.Resize "740x"}}
+                            {{ $image := $src.Resize "400x webp q75"}}
                             <img src="{{ $image.RelPermalink }}" alt="">
                         </div>
 
@@ -188,7 +188,7 @@
                 <div class="card-content data-stories mb-4">
                     <div class="tab-data-stories h-100 w-100 position-absolute"></div>
                     {{ $src := resources.GetMatch ( path.Join "**/image_tab_data_stories.jpg" )}}
-                    {{ $image := $src.Resize "x1200 jpg q75"}}
+                    {{ $image := $src.Resize "800x webp q75"}}
                     <img class="card-img-top" src="{{ relURL $image.RelPermalink }}" alt="">
                     <div class="card-body">
                         <h3 class="card-title">Data stories</h3>
@@ -206,7 +206,7 @@
                 <div class="card-content data-features mb-4">
                     <div class="tab-data-features h-100 w-100 position-absolute"></div>
                     {{ $src := resources.GetMatch ( path.Join "**/image_tab_data_features.jpg" )}}
-                    {{ $image := $src.Resize "x1200 jpg q75"}}
+                    {{ $image := $src.Resize "800x webp q75"}}
                     <img class="card-img-top" src="{{ relURL $image.RelPermalink }}" alt="">
               
                     <div class="card-body">
@@ -225,7 +225,7 @@
                 <div class="card-content n-reports mb-4">
                     <div class="tab-neighborhood-reports h-100 w-100 position-absolute"></div>
                     {{ $src := resources.GetMatch ( path.Join "**/image_tab_neighborhood_reports.jpg" )}}
-                    {{ $image := $src.Resize "x1200 jpg q75"}}
+                    {{ $image := $src.Resize "800x webp q75"}}
                     <img class="card-img-top" src="{{ relURL $image.RelPermalink }}" alt="">
            
                     <div class="card-body">
@@ -246,7 +246,7 @@
                 <div class="card-content data-explorer mb-4">
                     <div class="tab-data-explorer h-100 w-100 position-absolute"></div>
                     {{ $src := resources.GetMatch ( path.Join "**/image_tab_data_explorer.jpg" )}}
-                    {{ $image := $src.Resize "x1200 jpg q75"}}
+                    {{ $image := $src.Resize "800x webp q75"}}
                     <img class="card-img-top" src="{{ relURL $image.RelPermalink }}" alt="">
               
                     <div class="card-body">
