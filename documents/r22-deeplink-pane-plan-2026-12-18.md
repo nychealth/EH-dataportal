@@ -4,8 +4,8 @@ Batch R22 of `documents/site-wide-audit-2026-10.md` (Roadmap): one P2 row, N-123
 `feature-audit-r22-deeplink-pane`, cut from the local `production` at `65d417cec7`. This document
 is the plan and the ledger. N-123 is closed in the audit only once its proof has run.
 
-**Status as of 2026-12-18: steps 1-3 done on `feature-audit-r22-deeplink-pane`; steps 4-5 not
-started (step 4 needs step 2's commit hash).**
+**Status as of 2026-12-18: steps 1-4 done on `feature-audit-r22-deeplink-pane` (fix
+`451a03a347`); step 5, the PR, not started.**
 
 ## Cause
 
@@ -50,18 +50,19 @@ delayed per arm, `data-explorer/asthma/?id=2380`.
 | # | Step | Commit | Status | Proof that ran |
 |---|---|---|---|---|
 | 1 | Reproduce on this tree, with click-recovery arms | *no commit*: a probe run | **DONE 2026-12-18** | `probe.mjs` on a `dev_stage` server of `65d417cec7`, `measures.ec066977f9813893.js`. Bootstrap delayed 10s: `bar`, `map`, `table`, `trend` each ended 2px high, no active pane, `drawn: 0`, URL never filled past `?id=2380&overlay=…`, console `TypeError: $(...).tab is not a function at showOverlayTab`; also `trend` at 3s. Controls and the delayed no-overlay arm normal. Clicking the tab afterwards opens the pane, but `bar` then shows 645px and `drawn: 0` against the control's 702px and 1. **Correction to the prescribed probe:** at the audit's 3s delay only `trend` failed on this server (1 of 4 arms), too weak a reproduction to prove a fix, so the delay is 10s. `before.out` |
-| 2 | Hand-activate tab and pane in `showOverlayTab` | | **DONE 2026-12-18** | below |
+| 2 | Hand-activate tab and pane in `showOverlayTab` | `451a03a347` | **DONE 2026-12-18** | step 3 |
 | 3 | Probe after the fix; lint; curated smoke; `de-characterization --check`; Back/Forward | *no commit*: checks of step 2 | **DONE 2026-12-18** | `measures.afdde05e1636477b.js` served. `probe.mjs`: every delayed overlay arm matches its control (702/772/771px, matching tab `aria-selected=true`, `drawn` 1 or 74, full URL), no `tab` error; a second click leaves one active pane (`after.out`). `npm run lint` exit 0. Smoke curated, run fixed / unfixed / fixed: 4 of 43 failed (`Failed to fetch` x3, `cold` `$ is not defined`), then 43/43 with `measures.js` at `HEAD`, then 43/43 fixed; none of the four pages references `data-explorer/measures.` (`smoke.out`, `smoke-control.out`, `smoke-2.out`). `de-characterization.mjs --check` PASSED against the staging baseline (`de-char.out`). `popstate.mjs`: bar → trend → table, Back, Back, Forward each end on the one expected pane, drawn (`popstate.out`) |
-| 4 | Close N-123 and R22 in the audit (five places, per its Summary) | | Not started | |
+| 4 | Close N-123 and R22 in the audit (five places, per its Summary) | the audit commit after `451a03a347`: `git log --oneline 451a03a347.. -- documents/site-wide-audit-2026-10.md` | **DONE 2026-12-18** | Recount of every `A-`/`N-` row's Status and Priority reproduced `HEAD`'s table first (OPEN 0/27/139/5 = 171, FIXED 324, 540 rows), then read OPEN 0/26/139/5 = 170, FIXED 325, 540 rows on the edit; the Roadmap batch check: 26 ids, unique, equal to the OPEN P1/P2 set, R22 0/0 at the foot, order holds. `git diff --numstat`: 7/7 lines |
 | 5 | PR into `production` | | Not started | |
 
 Output files are under the git-ignored `scripts/.sc-rebaseline/r22-deeplink-pane/`.
 
 ## Next command
 
-Commit step 2 (`assets/js/data-explorer/measures.js`) and this document, then fill step 2's Commit
-cell and do step 4: N-123's row (Status FIXED, Fixed by <hash>, Tree, Priority —), the Summary's
-count table (OPEN P2 27 → 26, FIXED 324 → 325) and its closing paragraph, the Roadmap's P1+P2
-total, and R22's batch row. Recount every `A-`/`N-` row's Status and Priority first, on the parent
-tree, and reproduce the current table before editing it (method: the `project-audit-recount-method`
-memory).
+```bash
+git push -u origin feature-audit-r22-deeplink-pane
+gh pr create --base production --head feature-audit-r22-deeplink-pane
+```
+
+Then watch the PR's runs: `gh run list --commit $(git rev-parse HEAD)` and `gh run watch <id>
+--exit-status` for each.
