@@ -28,7 +28,7 @@ related:
     url: "data-stories/urban-heat-island/"
 ---
 
-<em>We’ve updated this story with some interviews that the NYC Health Department and Columbia University, with the assistance of Bronx Independent Living Services, South Bronx Unite, Indo-Caribbean Alliance, and Make the Road New York, held with Bronx and Queens residents in summer 2025 about how energy insecurity has impacted their lives. You can read the full report here.</em>
+<em>We’ve updated this story in December 2026 with some interviews that the NYC Health Department and Columbia University, with the assistance of Bronx Independent Living Services, South Bronx Unite, Indo-Caribbean Alliance, and Make the Road New York, held with Bronx and Queens residents in summer 2025 about how energy insecurity has impacted their lives. <a href="https://www.nyc.gov/site/doh/health/health-topics/energy-insecurity.page">Read the full impact report and get other energy insecurity resources.</a></em>
 
 Whether it’s electricity powering air conditioning in the summer, gas or oil heating in the winter, or the other forms that energy can take, people need energy to stay healthy and safe. Energy also powers life-sustaining medical equipment, keeps refrigerators running at safe temperatures for food and medicines, and lets us charge phones needed to call for help and get information during an emergency. But not every New Yorker can afford the energy they need. While conserving energy is good for the environment, being forced to go without energy when it’s needed due to cost is dangerous to health. When people can’t afford to pay their energy bill or to purchase or maintain a heating or cooling system, it’s a form of energy insecurity. Due to rising outdoor temperatures, the demand for energy to keep us safe goes up, and so do the costs.
 
@@ -37,10 +37,10 @@ Whether it’s electricity powering air conditioning in the summer, gas or oil h
 Higher energy use makes people’s energy bills higher. These costs, in turn, force people to make choices about using the energy they may need every day, and during extreme weather. This can result in a “heat or eat” dilemma, where people concerned about paying their energy bills can forgo food, or even medicine because electricity is unaffordable.
 
   <div class="col-md-12 col-sm-12">
-    <div class="card card-left-border shadow-sm mb-2 fs-sm">
+    <div class="card card-left-border shadow-sm mb-2">
       <div class="card-body">
-      <p class="card-text"><strong> “I've lived in the city all my life. Bills have gone from manageable to you need to take [out] a loan to pay them.”
-- Older adult from the Bronx</strong></p>
+      <p class="card-text">“I've lived in the city all my life. Bills have gone from manageable to you need to take [out] a loan to pay them.”<br><br>
+<strong><em>- Older adult from the Bronx</em></strong></p>
       </div>
     </div>
   </div>
@@ -48,9 +48,9 @@ Higher energy use makes people’s energy bills higher. These costs, in turn, fo
 This can result in chronic stress and other health risks that can take a toll on mental and physical health.
 
 <div class="col-md-12 col-sm-12">
-    <div class="card card-left-border shadow-sm mb-2 fs-sm">
+    <div class="card card-left-border shadow-sm mb-2">
       <div class="card-body">
-      <p class="card-text"><strong> “When I cook, [I think about] how much I’m using and how much it’s going to cost. I cook for me and my son…to save a little, it is only to heat up a little bit -  fast - and it’s done.” - woman, 44, the Bronx </strong></p>
+      <p class="card-text"> “When I cook, [I think about] how much I’m using and how much it’s going to cost. I cook for me and my son…to save a little, it is only to heat up a little bit -  fast - and it’s done.” <br><br><strong><em>- Woman, 44, the Bronx </em></strong></p>
       </div>
     </div>
 </div>
@@ -58,10 +58,10 @@ This can result in chronic stress and other health risks that can take a toll on
 Almost 3 in 10 of New Yorkers — 28% — experience three or more forms of energy insecurity, like receiving a disconnection notice due to inability to pay, being too hot or cold at home, and using less energy because of cost. Over a third of New Yorkers are using less energy, because they can’t afford it.
 
  <div class="col-md-12 col-sm-12">
-    <div class="card card-left-border shadow-sm mb-2 fs-sm">
+    <div class="card card-left-border shadow-sm mb-2">
       <div class="card-body">
-      <p class="card-text"><strong> “The highest [bill] I've gotten is $570. With that and my rent, that's pretty much where my income goes….I take off [in] the summer and go somewhere else, so I don't pay as much.”
-      - Woman from the Bronx in her 30s </strong></p>
+      <p class="card-text"> “The highest [bill] I've gotten is $570. With that and my rent, that's pretty much where my income goes….I take off [in] the summer and go somewhere else, so I don't pay as much.”<br><br>
+      <strong><em>- Woman from the Bronx in her 30</em></strong></p>
       </div>
     </div>
 </div>
@@ -69,10 +69,10 @@ Almost 3 in 10 of New Yorkers — 28% — experience three or more forms of ener
 [More than a fifth of New Yorkers (21%) have trouble paying utility bills](https://pubmed.ncbi.nlm.nih.gov/38315917/), and many New Yorkers are in debt to utility companies.
 
 <div class="col-md-12 col-sm-12">
-    <div class="card card-left-border shadow-sm mb-2 fs-sm">
+    <div class="card card-left-border shadow-sm mb-2">
       <div class="card-body">
-      <p class="card-text"><strong> “[The air conditioner] doesn't cool my living room because it's so much open space. And so when I turn it on, my bill usually jumps…$400. So it's better for me to use fans in multiple rooms.” 
-      - Woman from the Bronx in her 40s”
+      <p class="card-text">“[The air conditioner] doesn't cool my living room because it's so much open space. And so when I turn it on, my bill usually jumps…$400. So it's better for me to use fans in multiple rooms.”<br><br>
+      <strong><em>- Woman from the Bronx in her 40s</em>
       </strong></p>
       </div>
     </div>
@@ -83,10 +83,9 @@ Almost 3 in 10 of New Yorkers — 28% — experience three or more forms of ener
 [About one in three New Yorkers reported that their homes were too hot or too cold](https://pubmed.ncbi.nlm.nih.gov/38315917/) to be comfortable and safe. This can cause or trigger health issues , like asthma, heart problems, and mental health conditions.
 
 <div class="col-md-12 col-sm-12">
-    <div class="card card-left-border shadow-sm mb-2 fs-sm">
+    <div class="card card-left-border shadow-sm mb-2">
       <div class="card-body">
-      <p class="card-text"><strong> “In winter, I don't turn on the heating at all. To warm up, I put on two or three pants, and I wrap myself well so as not to use it because the [bill] is very high." - Queens resident
-      </strong></p>
+      <p class="card-text">“In winter, I don't turn on the heating at all. To warm up, I put on two or three pants, and I wrap myself well so as not to use it because the [bill] is very high." <br><br><strong><em>- Queens resident</em></strong></p>
       </div>
     </div>
 </div>
@@ -94,9 +93,9 @@ Almost 3 in 10 of New Yorkers — 28% — experience three or more forms of ener
 Heat-exacerbated deaths, which can happen when being too hot makes a chronic condition worse, have been increasing in the last decade. This is due to climate change increasing the number of hot days and heat waves, both of which are dangerous.
 
 <div class="col-md-12 col-sm-12">
-    <div class="card card-left-border shadow-sm mb-2 fs-sm">
+    <div class="card card-left-border shadow-sm mb-2">
       <div class="card-body">
-      <p class="card-text"><strong> “If you’re someone with COPD or certain type[s] of conditions, air conditioners [are] crucial towards survival. I don’t think our system looks at it on that level.”- woman, 62, the Bronx
+      <p class="card-text">“If you’re someone with COPD or certain type[s] of conditions, air conditioners [are] crucial towards survival. I don’t think our system looks at it on that level.”<br><br><strong><em>- Woman, 62, the Bronx</em></strong>
       </strong></p>
       </div>
     </div>
@@ -116,10 +115,10 @@ Heat-exacerbated deaths, which can happen when being too hot makes a chronic con
 But 34% of energy-insecure New Yorkers reduced or did not use air conditioning during hot weather because of energy cost concerns.
 
 <div class="col-md-12 col-sm-12">
-    <div class="card card-left-border shadow-sm mb-2 fs-sm">
+    <div class="card card-left-border shadow-sm mb-2">
       <div class="card-body">
-      <p class="card-text"><strong> “Sometimes I can't afford to pay the rent, and I have to pay more, so it's a matter of not putting the air on, or being hot. Especially last year, because it was very hot…I had [a] heat stroke, and I almost fainted in the street.” -Queens resident
-      </strong></p>
+      <p class="card-text">“Sometimes I can't afford to pay the rent, and I have to pay more, so it's a matter of not putting the air on, or being hot. Especially last year, because it was very hot…I had [a] heat stroke, and I almost fainted in the street.” <br><br><strong><em>-Queens resident
+      </em></strong></p>
       </div>
     </div>
 </div>
@@ -145,11 +144,11 @@ Rented units with cracks, gaps, or holes in need of maintenance are also more ex
 New Yorkers who have trouble paying utility bills are more likely to be renters and live in properties with housing problems that threaten health. In [some lower-income neighborhoods, more than half of renter-occupied homes need maintenance to address mold, pests, lead paint hazards]({{< relURL >}}data-stories/housing-creates-health/), or other issues that affect health. [Neighborhood poverty levels]({{< relURL >}}data-explorer/economic-conditions/?id=103#display=summary) are determined by the percentage of people in a neighborhood with an income below the federal poverty line.
 
 <div class="col-md-12 col-sm-12">
-    <div class="card card-left-border shadow-sm mb-2 fs-sm">
+    <div class="card card-left-border shadow-sm mb-2">
       <div class="card-body">
-      <p class="card-text"><strong> “[A woman has] one of those slum landlords, and we’re trying to help her. We're trying to get the tenants together to kind of see what can be resolved…her building doesn't have much electricity, period. And you got all those people there, literally speaking, living in the dark. You turn up the switch, you don't even get light...It's illegal.”
-- 62-year-old woman from the Bronx
-      </strong></p>
+      <p class="card-text">“[A woman has] one of those slum landlords, and we’re trying to help her. We're trying to get the tenants together to kind of see what can be resolved…her building doesn't have much electricity, period. And you got all those people there, literally speaking, living in the dark. You turn up the switch, you don't even get light...It's illegal.”
+<br><br><strong><em>- 62-year-old woman from the Bronx</em></strong>
+    </p>
       </div>
     </div>
 </div>
