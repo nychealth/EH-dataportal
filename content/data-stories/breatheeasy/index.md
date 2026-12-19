@@ -47,7 +47,7 @@ Fortunately, New York City has made great strides in recent years to improve air
 </div>
 
 <div class="sr-only">
-<div style="min-height:713px" id="datawrapper-vis-840ts"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/840ts/embed.js" charset="utf-8" data-target="#datawrapper-vis-840ts"></script><noscript><img src="https://datawrapper.dwcdn.net/840ts/full.png" alt="" /></noscript></div>
+<div style="min-height:713px" id="datawrapper-vis-840ts" data-lazy-embed-src="https://datawrapper.dwcdn.net/840ts/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/840ts/full.png" alt="" /></noscript></div>
 </div>
 
 <div class="narrow">
@@ -66,7 +66,7 @@ Since the winter of 2008/2009, the Health Department has been measuring air qual
 </div>
 
 <div class="sr-only">
-  <div style="min-height:873px" id="datawrapper-vis-dB6XN"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/dB6XN/embed.js" charset="utf-8" data-target="#datawrapper-vis-dB6XN"></script><noscript><img src="https://datawrapper.dwcdn.net/dB6XN/full.png" alt="" /></noscript></div>
+  <div style="min-height:873px" id="datawrapper-vis-dB6XN" data-lazy-embed-src="https://datawrapper.dwcdn.net/dB6XN/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/dB6XN/full.png" alt="" /></noscript></div>
 </div>
 
 Because of NYCCAS, we’ve been able to measure improvements in air quality that are, in part, due to City regulations and policies. For example:

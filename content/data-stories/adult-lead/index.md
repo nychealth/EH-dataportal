@@ -53,7 +53,7 @@ For example, New York State law requires that health care providers check pregna
 </div>
 
 <div class="sr-only">
-  <div style="min-height:750px" id="datawrapper-vis-c7jtG"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/c7jtG/embed.js" charset="utf-8" data-target="#datawrapper-vis-c7jtG"></script><noscript><img src="https://datawrapper.dwcdn.net/c7jtG/full.png" alt="Between 2001-2003 and 2016-2018, annual average lead poisoning rates among adult New Yorkers had fallen from 7.1 per 100,000 workers to 2.1 per 100,000 workers. Staten Island had the highest current annual average at 5.5 and Manhattan had the lowest at 0.7 in 2016-2018." /></noscript></div>
+  <div style="min-height:750px" id="datawrapper-vis-c7jtG" data-lazy-embed-src="https://datawrapper.dwcdn.net/c7jtG/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/c7jtG/full.png" alt="Between 2001-2003 and 2016-2018, annual average lead poisoning rates among adult New Yorkers had fallen from 7.1 per 100,000 workers to 2.1 per 100,000 workers. Staten Island had the highest current annual average at 5.5 and Manhattan had the lowest at 0.7 in 2016-2018." /></noscript></div>
 </div>
 
 <div class="narrow">
