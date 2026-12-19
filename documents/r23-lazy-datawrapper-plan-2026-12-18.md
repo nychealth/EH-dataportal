@@ -5,8 +5,7 @@ charts block the main thread at load (lab, 4x CPU: heat-report 16346ms total blo
 housing-creates-health 4586ms, rat-report 3189ms). Branch `feature-audit-r23-lazy-datawrapper`,
 cut from the local `production` at `02737f253f`. This document is the plan and the ledger.
 
-**Status as of 2026-12-19: steps 1-5 done on `feature-audit-r23-lazy-datawrapper`, not committed;
-print before scrolling accepted (Decisions); step 6 not started.**
+**Status as of 2026-12-19: steps 1-6 done on `feature-audit-r23-lazy-datawrapper` (`4e8886cde1`..`e43d055884`, then the audit closure); the PR is next.**
 
 ## What is on this tree
 
@@ -69,16 +68,21 @@ Chris, 2026-12-19:
 |---|---|---|---|---|
 | 1 | Read both `embed.js` forms; decide the loader's contract | *no commit*: a reading | **DONE 2026-12-18** | The paragraph above |
 | 2 | Baseline blocking time with `production`'s files | *no commit*: measured together with step 5 | **DONE 2026-12-19** | Interleaved in step 5's A/B instead of a separate before-run, so cache warmth and network drift cannot favour one tree |
-| 3 | Loader: rename, IntersectionObserver beside the tab handler, `data-target` guard, include from `js_bottom.html`; shortcode iframe `loading="lazy"` | | **DONE 2026-12-19** | Saved as `code.patch`. Served page carries `lazy-embeds.<hash>.js`; base does not |
-| 4a | Sweep script embeds (`sweep.py`) | | **DONE 2026-12-19** | 174 URLs, 172 swapped, 0 script tags left; 44 files, +172 -172. Each file reversed to `HEAD`'s bytes, 44 of 44; control, one extra byte in rat-report, read 43 of 44. Saved as `content.patch` |
-| 4b | Sweep raw iframes (`iframe_sweep.py`), skipping `sr-only` | | **DONE 2026-12-19** | 218 tags: 67 sr-only, 26 data-lazy-src, 125 swept, 38 files. Reversal against a snapshot taken before it (`pre-iframe/`): 385 of 385 identical; control, one extra byte in housing-creates-health, read 1 differing. The sr-only set comes from a div-stack scan (`sronly_scan.py`) that matched the browser's `.closest(".sr-only")` on all 52 changed pages, 67 = 67, 0 mismatches; a first text pattern caught 65 and missed 4 (housing 3, redlining 1), found by the browser. Content total now 72 files, +297 -297 by `git diff --numstat` (172 + 125; an earlier +299 here was misread), byte-identical to `content-both.patch` |
+| 3 | Loader: rename, IntersectionObserver beside the tab handler, `data-target` guard, include from `js_bottom.html`; shortcode iframe `loading="lazy"` | `4e8886cde1` | **DONE 2026-12-19** | Saved as `code.patch`. Served page carries `lazy-embeds.<hash>.js`; base does not |
+| 4a | Sweep script embeds (`sweep.py`) | `230eb1f858` | **DONE 2026-12-19** | 174 URLs, 172 swapped, 0 script tags left; 44 files, +172 -172. Each file reversed to `HEAD`'s bytes, 44 of 44; control, one extra byte in rat-report, read 43 of 44. Saved as `content.patch` |
+| 4b | Sweep raw iframes (`iframe_sweep.py`), skipping `sr-only` | `e43d055884` | **DONE 2026-12-19** | 218 tags: 67 sr-only, 26 data-lazy-src, 125 swept, 38 files. Reversal against a snapshot taken before it (`pre-iframe/`): 385 of 385 identical; control, one extra byte in housing-creates-health, read 1 differing. The sr-only set comes from a div-stack scan (`sronly_scan.py`) that matched the browser's `.closest(".sr-only")` on all 52 changed pages, 67 = 67, 0 mismatches; a first text pattern caught 65 and missed 4 (housing 3, redlining 1), found by the browser. Content total now 72 files, +297 -297 by `git diff --numstat` (172 + 125; an earlier +299 here was misread), byte-identical to `content-both.patch` |
 | 5 | Verify | *no commit*: checks | **DONE 2026-12-19** (print: accepted, Decisions) | **Blocking time** (`r23-probe.mjs`, 412x823, 4x CPU, 6s after load, base `sc-base` worktree at `02737f253f` on :8091 against this tree on :8080, both `dev_stage`, interleaved twice; `probe-final.out`): heat-report 17666/17414 → 158/126ms; rat-report 2731/4146 → 129/146; housing-creates-health 4213/4362 → 2673/2696; violence 7377/7714 → 6646/6525. **After a full scroll**, head renders the same number of script charts as base on every page measured (8, 9, 2, 5). **Every changed page** (`site-probe.mjs`, 52 pages, all 200): nothing unloaded except behind a `display:none` toggle (6 iframes, 58 placeholders) or a closed tab (2) (`site-head-2.out`). **Reveal** by the page's own control (`reveal-probe.mjs`, `iframe-reveal.mjs`): rat-report table, housing-creates-health borough (an old `?v=3` embed), heat-report second map and vectorborne's tab render on head in 279-347ms; housing's income-level iframes load in 145-163ms; no console errors. **Smoke** curated 43/43 against :8080 (`smoke.out`). **docs-check** passed. Not run: site characterization (CI runs it on the PR) |
-| 6 | Close N-125 in the audit; PR into `production` | | Not started | |
+| 6 | Close N-125 in the audit; PR into `production` | the commit after `e43d055884` | **DONE 2026-12-19** for the audit; PR not opened at the time of writing (`gh pr list --head feature-audit-r23-lazy-datawrapper`) | Recount of the parent tree (`02737f253f`) reproduced its table first: OPEN 0/26/139/5 = 170, FIXED 325, 540 rows. After: OPEN 0/25/139/5 = 169, FIXED 326, 540. Batch check: R23 0/2 OK, 25 open P1/P2 ids, none missing or extra, order kept (`close_n125.py`). Staged sweeps re-checked before committing: the embed commit byte-identical to `content.patch`; the iframe commit's 125 removed and 125 added lines identical once `loading="lazy"` is removed, with a one-byte control |
 
 Output files go under the git-ignored `scripts/.sc-rebaseline/r23-lazy-datawrapper/`.
 
 ## Next command
 
-With Chris's approval: commit in three (`code.patch`; the embed sweep,
-`content.patch`; the iframe sweep, the rest of `content-both.patch`), then close N-125 in the audit,
-recounting on the parent tree first.
+Push and open a PR into `production`, with Chris's approval:
+
+```
+git push -u origin feature-audit-r23-lazy-datawrapper
+gh pr create --base production --head feature-audit-r23-lazy-datawrapper
+```
+
+The PR notes the accepted print behaviour (Decisions). Then watch both CI runs and stop the :8080 dev server this work started.
