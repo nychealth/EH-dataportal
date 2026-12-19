@@ -320,22 +320,22 @@ href="https://www.worstevictorsnyc.org/evictors-list/">纽约市律师权利联�
 
 
 <div id="ifElow" style="display:block">
-    <iframe title="Extremely low - Chinese" aria-label="Split Bars" id="datawrapper-chart-L3vvv" src="https://datawrapper.dwcdn.net/L3vvv/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="233"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(e){if(void 0!==e.data["datawrapper-height"]){var t=document.querySelectorAll("iframe");for(var a in e.data["datawrapper-height"])for(var r=0;r<t.length;r++){if(t[r].contentWindow===e.source)t[r].style.height=e.data["datawrapper-height"][a]+"px"}}}))}();
+    <iframe loading="lazy" title="Extremely low - Chinese" aria-label="Split Bars" id="datawrapper-chart-L3vvv" src="https://datawrapper.dwcdn.net/L3vvv/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="233"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(e){if(void 0!==e.data["datawrapper-height"]){var t=document.querySelectorAll("iframe");for(var a in e.data["datawrapper-height"])for(var r=0;r<t.length;r++){if(t[r].contentWindow===e.source)t[r].style.height=e.data["datawrapper-height"][a]+"px"}}}))}();
     </script>
 </div>
 
 <div id="ifVlow" style="display:none">
-    <iframe title="Very low - Chinese" aria-label="Split Bars" id="datawrapper-chart-I2WVT" src="https://datawrapper.dwcdn.net/I2WVT/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="233"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(e){if(void 0!==e.data["datawrapper-height"]){var t=document.querySelectorAll("iframe");for(var a in e.data["datawrapper-height"])for(var r=0;r<t.length;r++){if(t[r].contentWindow===e.source)t[r].style.height=e.data["datawrapper-height"][a]+"px"}}}))}();
+    <iframe loading="lazy" title="Very low - Chinese" aria-label="Split Bars" id="datawrapper-chart-I2WVT" src="https://datawrapper.dwcdn.net/I2WVT/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="233"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(e){if(void 0!==e.data["datawrapper-height"]){var t=document.querySelectorAll("iframe");for(var a in e.data["datawrapper-height"])for(var r=0;r<t.length;r++){if(t[r].contentWindow===e.source)t[r].style.height=e.data["datawrapper-height"][a]+"px"}}}))}();
     </script>
 </div>
 
 <div id="ifLow" style="display:none">
-    <iframe title="Low - Chinese" aria-label="Split Bars" id="datawrapper-chart-94kNi" src="https://datawrapper.dwcdn.net/94kNi/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="233"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(e){if(void 0!==e.data["datawrapper-height"]){var t=document.querySelectorAll("iframe");for(var a in e.data["datawrapper-height"])for(var r=0;r<t.length;r++){if(t[r].contentWindow===e.source)t[r].style.height=e.data["datawrapper-height"][a]+"px"}}}))}();
+    <iframe loading="lazy" title="Low - Chinese" aria-label="Split Bars" id="datawrapper-chart-94kNi" src="https://datawrapper.dwcdn.net/94kNi/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="233"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(e){if(void 0!==e.data["datawrapper-height"]){var t=document.querySelectorAll("iframe");for(var a in e.data["datawrapper-height"])for(var r=0;r<t.length;r++){if(t[r].contentWindow===e.source)t[r].style.height=e.data["datawrapper-height"][a]+"px"}}}))}();
     </script>
 </div>
 
 <div id="ifMod" style="display:none">
-    <iframe title="Moderate or higher - Chinese" aria-label="Split Bars" id="datawrapper-chart-Zo65O" src="https://datawrapper.dwcdn.net/Zo65O/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="233"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(e){if(void 0!==e.data["datawrapper-height"]){var t=document.querySelectorAll("iframe");for(var a in e.data["datawrapper-height"])for(var r=0;r<t.length;r++){if(t[r].contentWindow===e.source)t[r].style.height=e.data["datawrapper-height"][a]+"px"}}}))}();
+    <iframe loading="lazy" title="Moderate or higher - Chinese" aria-label="Split Bars" id="datawrapper-chart-Zo65O" src="https://datawrapper.dwcdn.net/Zo65O/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="233"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(e){if(void 0!==e.data["datawrapper-height"]){var t=document.querySelectorAll("iframe");for(var a in e.data["datawrapper-height"])for(var r=0;r<t.length;r++){if(t[r].contentWindow===e.source)t[r].style.height=e.data["datawrapper-height"][a]+"px"}}}))}();
 </script>
 </div>
 </div>
@@ -400,7 +400,7 @@ href="https://www.worstevictorsnyc.org/evictors-list/">纽约市律师权利联�
 <div class="tab-content" id="myTabContent" class="mb-4">
     <div class="tab-pane fade show active mb-4" id="home" role="tabpanel"
         aria-labelledby="home-tab">
-            <iframe title="All neighborhoods - Chinese" aria-label="Table" id="datawrapper-chart-YRJDi" src="https://datawrapper.dwcdn.net/YRJDi/2/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="1101"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(e){if(void 0!==e.data["datawrapper-height"]){var t=document.querySelectorAll("iframe");for(var a in e.data["datawrapper-height"])for(var r=0;r<t.length;r++){if(t[r].contentWindow===e.source)t[r].style.height=e.data["datawrapper-height"][a]+"px"}}}))}();
+            <iframe loading="lazy" title="All neighborhoods - Chinese" aria-label="Table" id="datawrapper-chart-YRJDi" src="https://datawrapper.dwcdn.net/YRJDi/2/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="1101"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(e){if(void 0!==e.data["datawrapper-height"]){var t=document.querySelectorAll("iframe");for(var a in e.data["datawrapper-height"])for(var r=0;r<t.length;r++){if(t[r].contentWindow===e.source)t[r].style.height=e.data["datawrapper-height"][a]+"px"}}}))}();
             </script>
     </div>
     <div class="tab-pane fade mb-4" id="profile" role="tabpanel"

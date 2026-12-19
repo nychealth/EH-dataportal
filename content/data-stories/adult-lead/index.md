@@ -49,7 +49,7 @@ For example, New York State law requires that health care providers check pregna
 </div>
 
 <div class="wide my-4" aria-hidden="true">
-  <iframe title="Lead poisoning in NYC adults" aria-label="Interactive line chart" id="datawrapper-chart-i7Bgo" src="https://datawrapper.dwcdn.net/i7Bgo/4/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="485" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();</script>
+  <iframe loading="lazy" title="Lead poisoning in NYC adults" aria-label="Interactive line chart" id="datawrapper-chart-i7Bgo" src="https://datawrapper.dwcdn.net/i7Bgo/4/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="485" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();</script>
 </div>
 
 <div class="sr-only">
@@ -64,7 +64,7 @@ Between 2016 and 2018, about 1,750 New Yorkers age 16 or older (a rate of 15 peo
 
 </div>
 
-<iframe title="Elevated blood lead levels in NYC adults" class="wide my-4" aria-label="Table" id="datawrapper-chart-Wxnny" src="https://datawrapper.dwcdn.net/Wxnny/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="357" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();</script>
+<iframe loading="lazy" title="Elevated blood lead levels in NYC adults" class="wide my-4" aria-label="Table" id="datawrapper-chart-Wxnny" src="https://datawrapper.dwcdn.net/Wxnny/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="357" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();</script>
 
 <div class="narrow">
 
@@ -121,7 +121,7 @@ Spices purchased abroad are more than three times as likely to exceed the permis
 
 </div>
 
-<iframe title="Lead Concentration in Spices by Country of Purchase" class="wide my-4" aria-label="Table" id="datawrapper-chart-8fc1p" src="https://datawrapper.dwcdn.net/8fc1p/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="631" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();</script>
+<iframe loading="lazy" title="Lead Concentration in Spices by Country of Purchase" class="wide my-4" aria-label="Table" id="datawrapper-chart-8fc1p" src="https://datawrapper.dwcdn.net/8fc1p/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="631" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();</script>
 
 <div class="narrow">
 

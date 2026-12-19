@@ -124,7 +124,7 @@ Did this location see an increase in traffic that would explain this increase in
 
 </div>
 <div class="wide my-4" aria-hidden="true">
-<iframe title="Traffic counts at Hamilton Bridge" aria-label="Multiple Columns" id="datawrapper-chart-A09XN" src="https://datawrapper.dwcdn.net/A09XN/2/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="590" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r,i=0;r=e[i];i++)if(r.contentWindow===a.source){var d=a.data["datawrapper-height"][t]+"px";r.style.height=d}}}))}();
+<iframe loading="lazy" title="Traffic counts at Hamilton Bridge" aria-label="Multiple Columns" id="datawrapper-chart-A09XN" src="https://datawrapper.dwcdn.net/A09XN/2/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="590" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r,i=0;r=e[i];i++)if(r.contentWindow===a.source){var d=a.data["datawrapper-height"][t]+"px";r.style.height=d}}}))}();
 </script>
 </div>
 <div class="sr-only">
