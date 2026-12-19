@@ -785,17 +785,38 @@ const getChartContainerWidth = (selector) => {
     // Lay the pane out without showing it. Kept in normal flow (no position change) so the
     // container resolves against the same parent width it will have once revealed, and
     // restored in the same task, so the browser never paints this state.
+    //
+    // Opened from the state where every pane is closed, the pane is not the only thing hidden:
+    // #v-pills-tabContent is display:none, and at 960px and wider the tab shell is 72px wide
+    // until de-tab-content.js's observer adds .has-open-panel, after this click handler. Measured
+    // in that layout the container read 0, so the spec fell back to "container", the title went
+    // unwrapped, and the spec differed from the same chart opened beside another pane (audit
+    // N-114). So every hidden ancestor is revealed and the shell given its open class too.
 
-    const priorDisplay = pane.style.display;
-    const priorVisibility = pane.style.visibility;
+    const shell = container.closest('.de-tabs');
+    const addedOpenClass = shell && !shell.classList.contains('has-open-panel');
 
-    pane.style.display = 'block';
-    pane.style.visibility = 'hidden';
+    const hidden = [];
+
+    for (let el = pane; el && el !== document.body; el = el.parentElement) {
+        if (getComputedStyle(el).display === 'none') hidden.push([el, el.style.display, el.style.visibility]);
+    }
+
+    if (addedOpenClass) shell.classList.add('has-open-panel');
+
+    hidden.forEach(([el]) => {
+        el.style.display = 'block';
+        el.style.visibility = 'hidden';
+    });
 
     const width = container.offsetWidth;
 
-    pane.style.display = priorDisplay;
-    pane.style.visibility = priorVisibility;
+    hidden.forEach(([el, priorDisplay, priorVisibility]) => {
+        el.style.display = priorDisplay;
+        el.style.visibility = priorVisibility;
+    });
+
+    if (addedOpenClass) shell.classList.remove('has-open-panel');
 
     return width;
 
@@ -828,6 +849,56 @@ const wrapChartTitle = (title, width) => {
     if (typeof title.subtitle === 'string') {
         title.subtitle = wrap(title.subtitle, title.subtitleFontSize || 12, title.subtitleFontWeight);
     }
+
+};
+
+
+// ----------------------------------------------------------------------- //
+// chart reuse
+// ----------------------------------------------------------------------- //
+
+// The chart each holder shows, keyed by its selector: the spec it was drawn from, serialized,
+// the vegaEmbed result, and the <svg> that embed put in the holder.
+
+const drawnCharts = new Map();
+const chartEmbedCount = new Map();
+
+// vegaEmbed, except that when the holder still shows a chart drawn from an identical spec it
+// resolves with that chart and draws nothing (audit N-114): every tab click re-renders the
+// active view, and a new embed left the reopened pane's chart area empty until Vega finished.
+//
+// Keyed on the spec rather than on the selection, because anything the chart shows is in its
+// spec (data rows inline, measured width, title), so no list of selection-changing paths can go
+// stale. The result carries `reused: true`, so callers skip per-embed setup such as listeners.
+
+const embedChart = (selector, spec, options) => {
+
+    const json = JSON.stringify(spec);
+    const holder = document.querySelector(selector);
+    const drawn = drawnCharts.get(selector);
+
+    if (drawn && drawn.json === json && holder?.contains(drawn.svg)) {
+        return Promise.resolve({ ...drawn.result, reused: true });
+    }
+
+    drawnCharts.delete(selector);
+
+    // Only the latest embed in a holder may record itself, in case an earlier one resolves last.
+
+    const count = (chartEmbedCount.get(selector) || 0) + 1;
+    chartEmbedCount.set(selector, count);
+
+    return vegaEmbed(selector, spec, options).then(result => {
+
+        const svg = holder?.querySelector('svg');
+
+        if (chartEmbedCount.get(selector) === count && svg) {
+            drawnCharts.set(selector, { json, result, svg });
+        }
+
+        return result;
+
+    });
 
 };
 
