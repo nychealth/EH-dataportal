@@ -126,11 +126,13 @@
             
         </article>
         
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/proj4js/2.4.4/proj4.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/proj4js/2.4.4/proj4.js" integrity="sha384-pU4pDPdqMsHkAy7/JQNJwTeNXagKwH2SWnbWDC8xjhh7ZFlKOt3bVv5KPr22+h7B" crossorigin="anonymous"></script>
         <!-- OpenLayers 5.3.0 for nyc-ol-lib, pinned to an openlayers.github.io commit: the cdn.rawgit.com
              URL this replaced only redirected to jsDelivr's floating @master; same bytes -->
-        <script src="https://cdn.jsdelivr.net/gh/openlayers/openlayers.github.io@4eccf2cf93856a69c7c982df04ae8b91b43aac52/en/v5.3.0/build/ol.js"></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/4.4.0/papaparse.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/gh/openlayers/openlayers.github.io@4eccf2cf93856a69c7c982df04ae8b91b43aac52/en/v5.3.0/build/ol.js" integrity="sha384-iQkGyyH4ioz3m+maM3s9MX1Oq67mACa4B9Z3ovUv3Sv37LJ96fx3WnZfLoiC3Wfl" crossorigin="anonymous"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/4.4.0/papaparse.min.js" integrity="sha384-RGP80LVvPC9pg6sVpV5wqKnxvhc3euVxCFq0F7OLL7ilnhCqHooJL9mG1euBUtRq" crossorigin="anonymous"></script>
+        <!-- No integrity on the maps.nyc.gov files: that host sends no Access-Control-Allow-Origin,
+             so the browser would refuse an integrity-checked copy (audit N-128) -->
         <script src="https://maps.nyc.gov/nyc-lib/v1.4.78/js/babel-polyfill.js"></script>
         <script src="https://maps.nyc.gov/nyc-lib/v1.4.78/js/nyc-ol-lib.js"></script>
         
