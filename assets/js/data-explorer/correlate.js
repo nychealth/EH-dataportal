@@ -290,7 +290,9 @@ const renderNoCorrelatesMessage = (measureLabel) => {
     if (correlateHolder && linksChart) {
         correlateHolder.classList.remove('hide');
         linksChart.classList.add('d-flex', 'align-items-center', 'justify-content-center');
-        linksChart.innerHTML = `<div class="alert alert-warning mb-0 w-100" role="alert">${getNoCorrelatesMessage(measureLabel)}</div>`;
+        // The message names the measure, from EHDP-data metadata (audit A-076).
+
+        linksChart.innerHTML = DOMPurify.sanitize(`<div class="alert alert-warning mb-0 w-100" role="alert">${getNoCorrelatesMessage(measureLabel)}</div>`);
     }
 
     if (viewDescription) viewDescription.innerHTML = '';
