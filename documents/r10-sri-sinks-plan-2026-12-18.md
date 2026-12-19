@@ -5,8 +5,8 @@ Two rows of batch R10 of `documents/site-wide-audit-2026-10.md`: N-128 (external
 `feature-audit-r10-sri-sinks`, cut from the local `production` at `02737f253f`. This document is
 the plan and the ledger. Each row is closed in the audit only once its proof has run.
 
-**Status as of 2026-12-18: steps 1-4 done on `feature-audit-r10-sri-sinks`; step 5 not started
-(it needs the commit hash).**
+**Status as of 2026-12-18: steps 1-4 done at `0b3913fc7f`; the audit rows closed (step 5); the PR
+not yet opened.**
 
 ## N-128: what is left on this tree
 
@@ -68,19 +68,15 @@ with DOMPurify, as N-120 did, rather than escaping.
 
 | # | Step | Commit | Status | Proof that ran |
 |---|---|---|---|---|
-| 1 | Compute sha384 for each CORS-enabled URL; add `integrity` and `crossorigin` | | **DONE 2026-12-18** | Each URL fetched twice, identical bytes; proj4's and PapaParse's sha512 equal cdnjs's published SRI (`api.cdnjs.com`). 8 tags: rats page 4, email-electeds 3, HOLC map 1; the two nyc-lib blocks got a comment saying why they have none. No CR introduced |
+| 1 | Compute sha384 for each CORS-enabled URL; add `integrity` and `crossorigin` | `0b3913fc7f` | **DONE 2026-12-18** | Each URL fetched twice, identical bytes; proj4's and PapaParse's sha512 equal cdnjs's published SRI (`api.cdnjs.com`). 8 tags: rats page 4, email-electeds 3, HOLC map 1; the two nyc-lib blocks got a comment saying why they have none. No CR introduced |
 | 2 | Verify N-128: over a built site, every external script and stylesheet has `integrity` or is on the recorded exempt list; the rats page, email-electeds and the HOLC map load and render with no integrity error; a wrong hash is refused (control) | *no commit*: checks of step 1 | **DONE 2026-12-18** | Isolated `prod_prod` build, 1287 HTML files parsed with `html.parser` (multi-line tags counted): 185 external URLs, 0 non-exempt with a copy lacking `integrity`; exempt: Datawrapper `embed.js`, Google Translate, Google Tag Manager, the 3 nyc-lib files (`external-tags.out`). On a `dev_stage` server: rats page defines `proj4`, `ol`, `Papa`, `L.Polygon.prototype.contains`; email-electeds `proj4`, `ol`, `Papa`; HOLC map's Font Awesome sheet readable (1432 rules); no integrity error. Control, proj4's body + one byte: both pages log `Failed to find a valid digest in the 'integrity' attribute` and `proj4` stays undefined (`sri-runtime.out`) |
 | 3 | A-076: enumerate every `innerHTML`/`outerHTML`/`insertAdjacentHTML`/jQuery `.html()` sink in `assets/js/data-explorer/`, and classify each by what reaches it | *no commit*: a classification | **DONE 2026-12-18** | The A-076 table above |
-| 4 | Fix or file any A-076 sink that untrusted text reaches | | **DONE 2026-12-18** | `DOMPurify.sanitize` at the five sinks. `sink-probe.mjs` on a `dev_stage` server, fixed / `HEAD`'s five files: each sink called with an `<img onerror>`+`<svg onload>` payload, executions 0 / 1-2 per sink, handler attributes left 0 / 2, payload text kept on both; payload injected into every `Note` of 2380's and its correlates' data (3690 values for 2380), table and trend views 0 / 1 and 0 / 3 executions; 2380's real trend note keeps its `<strong style="color: red;">` on both (`sink-fixed.out`, `sink-control.out`). `npm run lint` exit 0; `de-characterization --check` PASSED (staging); smoke curated 43/43 (`smoke.out`) |
-| 5 | Close the rows in the audit; PR into `production` | | Not started | |
+| 4 | Fix or file any A-076 sink that untrusted text reaches | `0b3913fc7f` | **DONE 2026-12-18** | `DOMPurify.sanitize` at the five sinks. `sink-probe.mjs` on a `dev_stage` server, fixed / `HEAD`'s five files: each sink called with an `<img onerror>`+`<svg onload>` payload, executions 0 / 1-2 per sink, handler attributes left 0 / 2, payload text kept on both; payload injected into every `Note` of 2380's and its correlates' data (3690 values for 2380), table and trend views 0 / 1 and 0 / 3 executions; 2380's real trend note keeps its `<strong style="color: red;">` on both (`sink-fixed.out`, `sink-control.out`). `npm run lint` exit 0; `de-characterization --check` PASSED (staging); smoke curated 43/43 (`smoke.out`) |
+| 5 | Close the rows in the audit; PR into `production` | rows: the commit after `0b3913fc7f` that edits `documents/site-wide-audit-2026-10.md` | Rows **DONE 2026-12-18**; PR not started | Recount reproduced the parent table first (OPEN 0/26/139/5 = 170, FIXED 325, 540 rows), then read OPEN 0/24/139/5 = 168, FIXED 327, 540; `batchcheck.py`: 24 open P1/P2 ids, equal to the Roadmap total, none missing or extra, order kept |
 
 Output files go under the git-ignored `scripts/.sc-rebaseline/r10-sri-sinks/`.
 
 ## Next command
 
-Commit step 1 and step 4 (`themes/dohmh/layouts/data-features/rats-in-your-neighborhood.html`,
-`themes/dohmh/layouts/take-action/email-electeds.html`, `static/maps/HOLC-shootings/map.html`, and
-`global.js`, `trend.js`, `map.js`, `bar.js`, `correlate.js` under `assets/js/data-explorer/`) and
-this document; then close N-128 and A-076 in the audit (two rows: Status FIXED, Fixed by, Tree,
-Priority; count table OPEN P2 -2, FIXED +2; Summary paragraph; Roadmap total; R10's batch row keeps
-A-014, A-015, A-018, A-020 open), recounting on the parent tree first.
+`git push -u origin feature-audit-r10-sri-sinks`, then `gh pr create --base production`; then
+watch the run ids from `gh run list --commit <full head hash>`.
