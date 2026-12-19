@@ -17,6 +17,11 @@
 //
 // Loaded on every page from partials/js_bottom.html, after the page's content,
 // so the placeholders already exist when it runs.
+//
+// Leave a chart inside an `.sr-only` block (a screen-reader table) eager: no
+// `data-lazy-embed-src`, no `loading="lazy"`. Its clipped 1px box never comes
+// near the viewport, so neither trigger nor the browser's own lazy loading ever
+// loads it.
 
 (() => {
 
