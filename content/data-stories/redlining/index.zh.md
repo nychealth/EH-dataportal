@@ -104,7 +104,7 @@ image: ds-redlining.jpeg
     <div class="tab-pane fade show active" id="manhattan" role="tabpanel"
         aria-labelledby="manhattan-tab">
         <br>
-        <iframe title="Manhattan - Cn" aria-label="Stacked Bars" id="datawrapper-chart-PkSCB" src="https://datawrapper.dwcdn.net/PkSCB/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="349"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(e){if(void 0!==e.data["datawrapper-height"]){var t=document.querySelectorAll("iframe");for(var a in e.data["datawrapper-height"])for(var r=0;r<t.length;r++){if(t[r].contentWindow===e.source)t[r].style.height=e.data["datawrapper-height"][a]+"px"}}}))}();</script>
+        <iframe loading="lazy" title="Manhattan - Cn" aria-label="Stacked Bars" id="datawrapper-chart-PkSCB" src="https://datawrapper.dwcdn.net/PkSCB/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="349"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(e){if(void 0!==e.data["datawrapper-height"]){var t=document.querySelectorAll("iframe");for(var a in e.data["datawrapper-height"])for(var r=0;r<t.length;r++){if(t[r].contentWindow===e.source)t[r].style.height=e.data["datawrapper-height"][a]+"px"}}}))}();</script>
         <br><br>
         <p>Manhattan的大部分地区都被划为红线圈定区。然而，最近几十年的再投资导致了房地产价值的上升和一些曾经的居民流离失所。曾经被红线圈定的社区现在拥有一些该市最昂贵的房地产。</p>
     </div>

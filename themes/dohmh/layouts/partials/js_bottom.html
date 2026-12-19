@@ -67,3 +67,14 @@
     src="{{ $site.RelPermalink }}"
     integrity="{{ $site.Data.Integrity }}"
 ></script>
+
+{{- /*  Loads Datawrapper embeds and tab-hidden iframes only when they near the viewport or their
+      tab opens (audit N-125, N-053). On every page because content anywhere can carry the
+      data-lazy-embed-src placeholders; it must come after the content, which it scans once.  */}}
+{{- $lazyEmbeds := resources.Get "js/lazy-embeds.js" | partial "short-fingerprint.html" }}
+
+<script
+    type="text/javascript"
+    src="{{ $lazyEmbeds.RelPermalink }}"
+    integrity="{{ $lazyEmbeds.Data.Integrity }}"
+></script>

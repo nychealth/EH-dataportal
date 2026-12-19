@@ -73,7 +73,7 @@ Across New York, half of all households are rent-burdened, meaning that more tha
 
 <div class="chart-wrapper-ds">
 <div aria-hidden="true">
-<iframe class="" title="Percent of households that are rent-burdened by neighborhood (NTA)" aria-label="Map" id="datawrapper-chart-L4j3j" src="https://datawrapper.dwcdn.net/L4j3j/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="756" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();</script>
+<iframe loading="lazy" class="" title="Percent of households that are rent-burdened by neighborhood (NTA)" aria-label="Map" id="datawrapper-chart-L4j3j" src="https://datawrapper.dwcdn.net/L4j3j/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="756" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();</script>
 </div>
 <div class="sr-only">
 <iframe title="Across New York City, half of all households are rent-burdened" aria-label="Table" id="datawrapper-chart-yWecX" src="https://datawrapper.dwcdn.net/yWecX/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="943" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();
@@ -107,22 +107,22 @@ A person who has a high rent burden is often confronting other housing challenge
 </div>
 
 <div class="borocontainer" id="container1">
-    <div style="min-height:302px"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/hNcnT/embed.js?v=3" charset="utf-8"></script><noscript><img src="https://datawrapper.dwcdn.net/hNcnT/full.png" alt="" /></noscript></div>
+    <div style="min-height:302px" data-lazy-embed-src="https://datawrapper.dwcdn.net/hNcnT/embed.js?v=3"><noscript><img src="https://datawrapper.dwcdn.net/hNcnT/full.png" alt="" /></noscript></div>
 </div>
 <div class="hide borocontainer" id="container2">
-    <div style="min-height:494px"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/EB4Rc/embed.js?v=3" charset="utf-8"></script><noscript><img src="https://datawrapper.dwcdn.net/EB4Rc/full.png" alt="" /></noscript>
+    <div style="min-height:494px" data-lazy-embed-src="https://datawrapper.dwcdn.net/EB4Rc/embed.js?v=3"><noscript><img src="https://datawrapper.dwcdn.net/EB4Rc/full.png" alt="" /></noscript>
     </div>
 </div>
 <div class="hide borocontainer" id="container3">
-    <div style="min-height:302px"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/GtWMG/embed.js?v=3" charset="utf-8"></script><noscript><img src="https://datawrapper.dwcdn.net/GtWMG/full.png" alt="" /></noscript>
+    <div style="min-height:302px" data-lazy-embed-src="https://datawrapper.dwcdn.net/GtWMG/embed.js?v=3"><noscript><img src="https://datawrapper.dwcdn.net/GtWMG/full.png" alt="" /></noscript>
     </div>
 </div>
 <div class="hide borocontainer" id="container4">
-    <div style="min-height:398px"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/LTFad/embed.js?v=3" charset="utf-8"></script><noscript><img src="https://datawrapper.dwcdn.net/LTFad/full.png" alt="" /></noscript>
+    <div style="min-height:398px" data-lazy-embed-src="https://datawrapper.dwcdn.net/LTFad/embed.js?v=3"><noscript><img src="https://datawrapper.dwcdn.net/LTFad/full.png" alt="" /></noscript>
     </div>
 </div>
 <div class="hide borocontainer" id="container5">
-    <div style="min-height:120px"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/oiSDa/embed.js?v=3" charset="utf-8"></script><noscript><img src="https://datawrapper.dwcdn.net/oiSDa/full.png" alt="" /></noscript></div>
+    <div style="min-height:120px" data-lazy-embed-src="https://datawrapper.dwcdn.net/oiSDa/embed.js?v=3"><noscript><img src="https://datawrapper.dwcdn.net/oiSDa/full.png" alt="" /></noscript></div>
 </div>
 </div>
 </div>
@@ -199,19 +199,19 @@ Homes that are not properly maintained can undermine health, including because t
 </div>
 
 <div class="borocontainer2" id="2container1">
-    <div style="min-height:302px"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/UtnMr/embed.js?v=3" charset="utf-8"></script><noscript><img src="https://datawrapper.dwcdn.net/UtnMr/full.png" alt="" /></noscript></div>
+    <div style="min-height:302px" data-lazy-embed-src="https://datawrapper.dwcdn.net/UtnMr/embed.js?v=3"><noscript><img src="https://datawrapper.dwcdn.net/UtnMr/full.png" alt="" /></noscript></div>
 </div>
 <div class="hide borocontainer2" id="2container2">
-    <div style="min-height:494px"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/zU4KL/embed.js?v=3" charset="utf-8"></script><noscript><img src="https://datawrapper.dwcdn.net/zU4KL/full.png" alt="" /></noscript></div>
+    <div style="min-height:494px" data-lazy-embed-src="https://datawrapper.dwcdn.net/zU4KL/embed.js?v=3"><noscript><img src="https://datawrapper.dwcdn.net/zU4KL/full.png" alt="" /></noscript></div>
 </div>
 <div class="hide borocontainer2" id="2container3">
-    <div style="min-height:302px"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/eaT6b/embed.js?v=3" charset="utf-8"></script><noscript><img src="https://datawrapper.dwcdn.net/eaT6b/full.png" alt="" /></noscript></div>
+    <div style="min-height:302px" data-lazy-embed-src="https://datawrapper.dwcdn.net/eaT6b/embed.js?v=3"><noscript><img src="https://datawrapper.dwcdn.net/eaT6b/full.png" alt="" /></noscript></div>
 </div>
 <div class="hide borocontainer2" id="2container4">
-    <div style="min-height:398px"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/CKbAJ/embed.js?v=3" charset="utf-8"></script><noscript><img src="https://datawrapper.dwcdn.net/CKbAJ/full.png" alt="" /></noscript></div>
+    <div style="min-height:398px" data-lazy-embed-src="https://datawrapper.dwcdn.net/CKbAJ/embed.js?v=3"><noscript><img src="https://datawrapper.dwcdn.net/CKbAJ/full.png" alt="" /></noscript></div>
 </div>
 <div class="hide borocontainer2" id="2container5">
-    <div style="min-height:120px"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/ZPS6h/embed.js?v=3" charset="utf-8"></script><noscript><img src="https://datawrapper.dwcdn.net/ZPS6h/full.png" alt="" /></noscript></div>
+    <div style="min-height:120px" data-lazy-embed-src="https://datawrapper.dwcdn.net/ZPS6h/embed.js?v=3"><noscript><img src="https://datawrapper.dwcdn.net/ZPS6h/full.png" alt="" /></noscript></div>
 </div>
 </div>
 </div>
@@ -249,7 +249,7 @@ A lack of affordable housing often leads to housing instability. Most evictions 
 
 <div class="chart-wrapper-ds">
 <div aria-hidden="true">
-<iframe title="Evictions are more common in higher poverty neighborhoods" class="" aria-label="Scatter Plot" id="datawrapper-chart-DEEg2" src="https://datawrapper.dwcdn.net/DEEg2/3/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="550" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();</script>
+<iframe loading="lazy" title="Evictions are more common in higher poverty neighborhoods" class="" aria-label="Scatter Plot" id="datawrapper-chart-DEEg2" src="https://datawrapper.dwcdn.net/DEEg2/3/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="550" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();</script>
 </div>
 </div>
 <div class="sr-only">
@@ -275,7 +275,7 @@ When COVID-19 hit, New York City paused evictions, recognizing the twin threats 
 
 <div class="chart-wrapper-ds">
 <div aria-hidden="true">
-<iframe title="Evictions plummeted in 2020" class="" aria-label="Interactive line chart" id="datawrapper-chart-xy1ku" src="https://datawrapper.dwcdn.net/xy1ku/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="423" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();</script>
+<iframe loading="lazy" title="Evictions plummeted in 2020" class="" aria-label="Interactive line chart" id="datawrapper-chart-xy1ku" src="https://datawrapper.dwcdn.net/xy1ku/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="423" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();</script>
 </div>
 </div>
 <div class="sr-only">

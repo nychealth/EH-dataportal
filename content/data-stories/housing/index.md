@@ -148,7 +148,7 @@ The government denied loans to Black and Latino people trying to buy homes in re
 
 The map below shows how New York City's neighborhoods were categorized.
 
-<iframe title="Redlining in NYC" aria-label="Locator map" id="datawrapper-chart-dpI3S" src="https://datawrapper.dwcdn.net/dpI3S/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="691" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r,i=0;r=e[i];i++)if(r.contentWindow===a.source){var d=a.data["datawrapper-height"][t]+"px";r.style.height=d}}}))}();
+<iframe loading="lazy" title="Redlining in NYC" aria-label="Locator map" id="datawrapper-chart-dpI3S" src="https://datawrapper.dwcdn.net/dpI3S/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="691" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r,i=0;r=e[i];i++)if(r.contentWindow===a.source){var d=a.data["datawrapper-height"][t]+"px";r.style.height=d}}}))}();
 </script>
 
 ### This was redlining
@@ -470,7 +470,7 @@ As a result of the segregation and disinvestment caused by redlining, Black and 
 </div>
 <div class="wide my-4" aria-hidden="true">
 
-<iframe title="" aria-label="Split Bars" id="datawrapper-chart-PTyc4" src="https://datawrapper.dwcdn.net/PTyc4/2/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="231" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r,i=0;r=e[i];i++)if(r.contentWindow===a.source){var d=a.data["datawrapper-height"][t]+"px";r.style.height=d}}}))}();
+<iframe loading="lazy" title="" aria-label="Split Bars" id="datawrapper-chart-PTyc4" src="https://datawrapper.dwcdn.net/PTyc4/2/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="231" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r,i=0;r=e[i];i++)if(r.contentWindow===a.source){var d=a.data["datawrapper-height"][t]+"px";r.style.height=d}}}))}();
 </script>
 
 </div>
@@ -503,7 +503,7 @@ Black and Latino people with higher incomes are also more likely to live in buil
 </div>
 
 <div id="ifElow" style="display:block">
-    <iframe title="" aria-label="Split Bars" id="datawrapper-chart-gOFSx"
+    <iframe loading="lazy" title="" aria-label="Split Bars" id="datawrapper-chart-gOFSx"
         src="https://datawrapper.dwcdn.net/gOFSx/1/" scrolling="no" frameborder="0"
         style="width: 0; min-width: 100% !important; border: none;"
         height="231"></iframe>
@@ -512,7 +512,7 @@ Black and Latino people with higher incomes are also more likely to live in buil
 </div>
 
 <div id="ifVlow" style="display:none">
-    <iframe title="" aria-label="Split Bars" id="datawrapper-chart-pbMFA"
+    <iframe loading="lazy" title="" aria-label="Split Bars" id="datawrapper-chart-pbMFA"
         src="https://datawrapper.dwcdn.net/pbMFA/1/" scrolling="no" frameborder="0"
         style="width: 0; min-width: 100% !important; border: none;"
         height="231"></iframe>
@@ -521,7 +521,7 @@ Black and Latino people with higher incomes are also more likely to live in buil
 </div>
 
 <div id="ifLow" style="display:none">
-    <iframe title="" aria-label="Split Bars" id="datawrapper-chart-yon1f"
+    <iframe loading="lazy" title="" aria-label="Split Bars" id="datawrapper-chart-yon1f"
         src="https://datawrapper.dwcdn.net/yon1f/1/" scrolling="no" frameborder="0"
         style="width: 0; min-width: 100% !important; border: none;"
         height="231"></iframe>
@@ -530,7 +530,7 @@ Black and Latino people with higher incomes are also more likely to live in buil
 </div>
 
 <div id="ifMod" style="display:none">
-    <iframe title="" aria-label="Split Bars" id="datawrapper-chart-rMOZd"
+    <iframe loading="lazy" title="" aria-label="Split Bars" id="datawrapper-chart-rMOZd"
         src="https://datawrapper.dwcdn.net/rMOZd/1/" scrolling="no" frameborder="0"
         style="width: 0; min-width: 100% !important; border: none;"
         height="231"></iframe>
@@ -613,7 +613,7 @@ As a result, the highest rates of asthma emergency department visits for childre
 <div class="tab-content" id="myTabContent" class="mb-4">
     <div class="tab-pane fade show active mb-4" id="home" role="tabpanel"
         aria-labelledby="home-tab">
-        <iframe title="" aria-label="Table" id="datawrapper-chart-LeCdQ"
+        <iframe loading="lazy" title="" aria-label="Table" id="datawrapper-chart-LeCdQ"
             src="//datawrapper.dwcdn.net/LeCdQ/3/" scrolling="no" frameborder="0"
             style="width: 0; min-width: 100% !important; border: none;"
             height="795"></iframe>

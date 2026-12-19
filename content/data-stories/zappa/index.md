@@ -97,7 +97,7 @@ Midtown has some of the worst air quality in all of NYC, while the South Bronx h
 </div>
 <div class="wide my-4">
 
-<iframe title="ZAPPA Car-free scenario models" aria-label="Table" id="datawrapper-chart-F4ifN" src="https://datawrapper.dwcdn.net/F4ifN/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="208" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(e){if(void 0!==e.data["datawrapper-height"]){var t=document.querySelectorAll("iframe");for(var a in e.data["datawrapper-height"])for(var r=0;r<t.length;r++){if(t[r].contentWindow===e.source)t[r].style.height=e.data["datawrapper-height"][a]+"px"}}}))}();
+<iframe loading="lazy" title="ZAPPA Car-free scenario models" aria-label="Table" id="datawrapper-chart-F4ifN" src="https://datawrapper.dwcdn.net/F4ifN/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="208" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(e){if(void 0!==e.data["datawrapper-height"]){var t=document.querySelectorAll("iframe");for(var a in e.data["datawrapper-height"])for(var r=0;r<t.length;r++){if(t[r].contentWindow===e.source)t[r].style.height=e.data["datawrapper-height"][a]+"px"}}}))}();
 </script>
 
 </div>
@@ -113,7 +113,7 @@ Using ZAPPA, we learn that neighborhoods with higher air pollution see greater r
 
  </div>
  <div class="wide my-4" aria-hidden="true">
-<iframe title="Greater PM2.5 reductions in Midtown..." aria-label="Arrow Plot" id="datawrapper-chart-kKZ8g" src="https://datawrapper.dwcdn.net/kKZ8g/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="132"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(e){if(void 0!==e.data["datawrapper-height"]){var t=document.querySelectorAll("iframe");for(var a in e.data["datawrapper-height"])for(var r=0;r<t.length;r++){if(t[r].contentWindow===e.source)t[r].style.height=e.data["datawrapper-height"][a]+"px"}}}))}();
+<iframe loading="lazy" title="Greater PM2.5 reductions in Midtown..." aria-label="Arrow Plot" id="datawrapper-chart-kKZ8g" src="https://datawrapper.dwcdn.net/kKZ8g/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="132"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(e){if(void 0!==e.data["datawrapper-height"]){var t=document.querySelectorAll("iframe");for(var a in e.data["datawrapper-height"])for(var r=0;r<t.length;r++){if(t[r].contentWindow===e.source)t[r].style.height=e.data["datawrapper-height"][a]+"px"}}}))}();
 </script>
 <br><br>
 
@@ -123,7 +123,7 @@ Using ZAPPA, we learn that neighborhoods with higher air pollution see greater r
 </div>
 
 <div aria-hidden="true">
-<iframe title="" aria-label="Arrow Plot" id="datawrapper-chart-W9qln" src="https://datawrapper.dwcdn.net/W9qln/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="101"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(e){if(void 0!==e.data["datawrapper-height"]){var t=document.querySelectorAll("iframe");for(var a in e.data["datawrapper-height"])for(var r=0;r<t.length;r++){if(t[r].contentWindow===e.source)t[r].style.height=e.data["datawrapper-height"][a]+"px"}}}))}();
+<iframe loading="lazy" title="" aria-label="Arrow Plot" id="datawrapper-chart-W9qln" src="https://datawrapper.dwcdn.net/W9qln/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="101"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(e){if(void 0!==e.data["datawrapper-height"]){var t=document.querySelectorAll("iframe");for(var a in e.data["datawrapper-height"])for(var r=0;r<t.length;r++){if(t[r].contentWindow===e.source)t[r].style.height=e.data["datawrapper-height"][a]+"px"}}}))}();
 </script>
 </div>
 
