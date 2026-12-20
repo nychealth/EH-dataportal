@@ -33,6 +33,8 @@
 
     function loadEmbed(container) {
 
+        holdHeight(container);
+
         const script = document.createElement("script");
 
         script.src = container.dataset.lazyEmbedSrc;
@@ -40,6 +42,47 @@
         if (container.id) script.dataset.target = `#${container.id}`;
         container.removeAttribute("data-lazy-embed-src");
         container.appendChild(script);
+
+    }
+
+    // Keep the placeholder's height for a second while a chart draws. Datawrapper's
+    // script replaces its container's whole style attribute, the min-height with it,
+    // and for a few frames the container is about 60px tall: everything below jumps
+    // up and back. That shows when the chart is in view as it loads: after a click
+    // reveals it, as with the rat report's table buttons, or after a fast scroll.
+    // A MutationObserver callback runs before the next paint, so putting the height
+    // back there means the short frame is never drawn. Datawrapper's new style is
+    // `all: initial`, which makes the container inline, and min-height does nothing
+    // on an inline box: the hold sets display: block beside it.
+
+    function holdHeight(container) {
+
+        const height = container.offsetHeight;
+
+        if (!height) return;
+
+        // Clearing min-height and display at the end leaves the style as Datawrapper
+        // set it: `all: initial` from the current form, and an empty style from the
+        // older `embed.js?v=N` form, which removes the page's min-height itself once
+        // its chart has drawn. If Datawrapper never touches the style, neither does this.
+
+        const minHeight = `${height}px`;
+        let restored = false;
+        const observer = new MutationObserver(() => {
+            if (container.style.minHeight === minHeight && container.style.display === "block") return;
+            container.style.display = "block";
+            container.style.minHeight = minHeight;
+            restored = true;
+        });
+
+        observer.observe(container, { attributes: true, attributeFilter: ["style"] });
+
+        setTimeout(() => {
+            observer.disconnect();
+            if (!restored) return;
+            container.style.minHeight = "";
+            container.style.display = "";
+        }, 1000);
 
     }
 

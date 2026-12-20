@@ -122,7 +122,7 @@ A person who has a high rent burden is often confronting other housing challenge
     </div>
 </div>
 <div class="hide borocontainer" id="container5">
-    <div style="min-height:120px" data-lazy-embed-src="https://datawrapper.dwcdn.net/oiSDa/embed.js?v=3"><noscript><img src="https://datawrapper.dwcdn.net/oiSDa/full.png" alt="" /></noscript></div>
+    <div style="min-height:133px" data-lazy-embed-src="https://datawrapper.dwcdn.net/oiSDa/embed.js?v=3"><noscript><img src="https://datawrapper.dwcdn.net/oiSDa/full.png" alt="" /></noscript></div>
 </div>
 </div>
 </div>
@@ -205,13 +205,13 @@ Homes that are not properly maintained can undermine health, including because t
     <div style="min-height:494px" data-lazy-embed-src="https://datawrapper.dwcdn.net/zU4KL/embed.js?v=3"><noscript><img src="https://datawrapper.dwcdn.net/zU4KL/full.png" alt="" /></noscript></div>
 </div>
 <div class="hide borocontainer2" id="2container3">
-    <div style="min-height:302px" data-lazy-embed-src="https://datawrapper.dwcdn.net/eaT6b/embed.js?v=3"><noscript><img src="https://datawrapper.dwcdn.net/eaT6b/full.png" alt="" /></noscript></div>
+    <div style="min-height:315px" data-lazy-embed-src="https://datawrapper.dwcdn.net/eaT6b/embed.js?v=3"><noscript><img src="https://datawrapper.dwcdn.net/eaT6b/full.png" alt="" /></noscript></div>
 </div>
 <div class="hide borocontainer2" id="2container4">
     <div style="min-height:398px" data-lazy-embed-src="https://datawrapper.dwcdn.net/CKbAJ/embed.js?v=3"><noscript><img src="https://datawrapper.dwcdn.net/CKbAJ/full.png" alt="" /></noscript></div>
 </div>
 <div class="hide borocontainer2" id="2container5">
-    <div style="min-height:120px" data-lazy-embed-src="https://datawrapper.dwcdn.net/ZPS6h/embed.js?v=3"><noscript><img src="https://datawrapper.dwcdn.net/ZPS6h/full.png" alt="" /></noscript></div>
+    <div style="min-height:147px" data-lazy-embed-src="https://datawrapper.dwcdn.net/ZPS6h/embed.js?v=3"><noscript><img src="https://datawrapper.dwcdn.net/ZPS6h/full.png" alt="" /></noscript></div>
 </div>
 </div>
 </div>
