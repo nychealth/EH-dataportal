@@ -11,7 +11,7 @@ draft: false
 </div>
 
 <div id="map2" class="hide">
-<div style="min-height:717px" id="datawrapper-vis-bB99w" data-lazy-embed-src="https://datawrapper.dwcdn.net/bB99w/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/bB99w/full.png" alt="Map of heat stress deaths for 2025 by neighborhood tabulation areas in New York City" /></noscript></div>
+<div style="min-height:613px" id="datawrapper-vis-bB99w" data-lazy-embed-src="https://datawrapper.dwcdn.net/bB99w/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/bB99w/full.png" alt="Map of heat stress deaths for 2025 by neighborhood tabulation areas in New York City" /></noscript></div>
 </div>
 
 <script>

@@ -235,7 +235,7 @@ The “apparent” decline in solid insecticide products in <span class="reporti
 
 **Figure 1: Pesticides Applied by NYC Agencies by Weight**
 <div class="mb-4">
-<div style="min-height:422px" id="datawrapper-vis-XtwJm" data-lazy-embed-src="https://datawrapper.dwcdn.net/XtwJm/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/XtwJm/full.png" alt="Figure 1: Pesticides applied by City agencies (Line chart)" /></noscript></div>
+<div style="min-height:391px" id="datawrapper-vis-XtwJm" data-lazy-embed-src="https://datawrapper.dwcdn.net/XtwJm/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/XtwJm/full.png" alt="Figure 1: Pesticides applied by City agencies (Line chart)" /></noscript></div>
 </div>
 
 

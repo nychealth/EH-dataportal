@@ -80,7 +80,7 @@ People can get West Nile virus when mosquitoes are active, usually between July 
 <div class="tab-content" id="tabs-02-content">
     <div class="tab-pane fade show active" id="tab-02-a" aria-labelledby="tab-btn-02-a"
         role="tabpanel">
-    <div style="min-height:491px" id="datawrapper-vis-FhfVN" data-lazy-embed-src="https://datawrapper.dwcdn.net/FhfVN/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/FhfVN/full.png" alt="A line chart showing anaplasmosis cases have been increasing in NYC since 2000, with the most dramatic increase in Manhattan over other boroughs." /></noscript></div>
+    <div style="min-height:292px" id="datawrapper-vis-FhfVN" data-lazy-embed-src="https://datawrapper.dwcdn.net/FhfVN/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/FhfVN/full.png" alt="A line chart showing anaplasmosis cases have been increasing in NYC since 2000, with the most dramatic increase in Manhattan over other boroughs." /></noscript></div>
     </div>
     <div class="tab-pane fade" id="tab-02-b" aria-labelledby="tab-btn-02-b" role="tabpanel">
     <div style="min-height:291px" id="datawrapper-vis-TYamB" data-lazy-embed-src="https://datawrapper.dwcdn.net/TYamB/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/TYamB/full.png" alt="A line chart showing babesiosis cases have been increasing in NYC since 2000, with the most dramatic increase in Manhattan over other boroughs." /></noscript></div>
@@ -92,13 +92,13 @@ People can get West Nile virus when mosquitoes are active, usually between July 
 </div>
 
 <div class="sr-only">
-<div style="min-height:930px" id="datawrapper-vis-mPZdX" data-lazy-embed-src="https://datawrapper.dwcdn.net/mPZdX/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/mPZdX/full.png" alt="A line chart showing anaplasmosis cases have been increasing in NYC since 2000, with the most dramatic increase in Manhattan over other boroughs." /></noscript></div>
+<div style="min-height:1629px" id="datawrapper-vis-mPZdX" data-lazy-embed-src="https://datawrapper.dwcdn.net/mPZdX/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/mPZdX/full.png" alt="A line chart showing anaplasmosis cases have been increasing in NYC since 2000, with the most dramatic increase in Manhattan over other boroughs." /></noscript></div>
 </div>
 <div class="sr-only">
-<div style="min-height:910px" id="datawrapper-vis-wLmZA" data-lazy-embed-src="https://datawrapper.dwcdn.net/wLmZA/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/wLmZA/full.png" alt="A line chart showing babesiosis cases have been increasing in NYC since 2000, with the most dramatic increase in Manhattan over other boroughs." /></noscript></div>
+<div style="min-height:1724px" id="datawrapper-vis-wLmZA" data-lazy-embed-src="https://datawrapper.dwcdn.net/wLmZA/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/wLmZA/full.png" alt="A line chart showing babesiosis cases have been increasing in NYC since 2000, with the most dramatic increase in Manhattan over other boroughs." /></noscript></div>
 </div>
 <div class="sr-only">
-<div style="min-height:953px" id="datawrapper-vis-eDTvQ" data-lazy-embed-src="https://datawrapper.dwcdn.net/eDTvQ/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/eDTvQ/full.png" alt="A line chart showing anaplasmosis cases have been increasing in NYC since 2000, with the most dramatic increase in Manhattan over other boroughs." /></noscript></div>
+<div style="min-height:2134px" id="datawrapper-vis-eDTvQ" data-lazy-embed-src="https://datawrapper.dwcdn.net/eDTvQ/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/eDTvQ/full.png" alt="A line chart showing anaplasmosis cases have been increasing in NYC since 2000, with the most dramatic increase in Manhattan over other boroughs." /></noscript></div>
 </div>
 </div>
 
@@ -152,7 +152,7 @@ The number of days per warm season where the average temperature exceeded 86 deg
 </div>
 
 <div class="sr-only">
-<div style="min-height:910px" id="datawrapper-vis-6t3WI" data-lazy-embed-src="https://datawrapper.dwcdn.net/6t3WI/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/6t3WI/full.png" alt="The number of days over 86°F has been rising in NYC each summer (Table)" /></noscript></div>
+<div style="min-height:1399px" id="datawrapper-vis-6t3WI" data-lazy-embed-src="https://datawrapper.dwcdn.net/6t3WI/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/6t3WI/full.png" alt="The number of days over 86°F has been rising in NYC each summer (Table)" /></noscript></div>
 </div>
 
 </div>

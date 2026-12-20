@@ -11,7 +11,7 @@ draft: false
 </div>
 
 <div id="map2" class="hide">
-<div style="min-height:717px" id="datawrapper-vis-05b1J" data-lazy-embed-src="https://datawrapper.dwcdn.net/05b1J/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/05b1J/full.png" alt="Map of heat stress deaths for 2022 by neighborhood tabulation areas in New York City" /></noscript></div>
+<div style="min-height:613px" id="datawrapper-vis-05b1J" data-lazy-embed-src="https://datawrapper.dwcdn.net/05b1J/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/05b1J/full.png" alt="Map of heat stress deaths for 2022 by neighborhood tabulation areas in New York City" /></noscript></div>
 </div>
 
 <script>

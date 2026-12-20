@@ -61,7 +61,7 @@ The Department’s inspection data shows that rat activity in NYC neighborhoods 
 The areas of the city found to be the most infested need intensive inter-agency support to address the underlying, structural, and behavioral conditions that support high rat populations. The Department refers to these areas as Rat Mitigation Zones (RMZ or zone). In 2023, Local Law 110 required the Department to codify RMZ designations using certain criteria. The Department promulgated an agency regulation on July 7, 2023, and designated four RMZ: the Grand Concourse neighborhoods in the Bronx; Bushwick, Bedford Stuyvesant, and Prospect Heights in Brooklyn; West, Central, and East Harlem; and the East Village, Lower East Side, and Chinatown in Manhattan. Table 1 describes the four RMZ. These zones consist of 37,545 properties (tax lots), 193 parks, 79 NYCHA developments, and 179 public schools.
 
 <div class="border-top border-bottom my-4 py-2">
-<div style="min-height:310px" data-lazy-embed-src="https://datawrapper.dwcdn.net/PHdnO/embed.js?v=2"><noscript><img src="https://datawrapper.dwcdn.net/PHdnO/full.png" alt="" /></noscript></div>
+<div style="min-height:335px" data-lazy-embed-src="https://datawrapper.dwcdn.net/PHdnO/embed.js?v=2"><noscript><img src="https://datawrapper.dwcdn.net/PHdnO/full.png" alt="" /></noscript></div>
 </div>
 
 This report tracks progress in the first four months of implementing the Local Law.
@@ -136,7 +136,7 @@ In the first six months of 2023, the Harlem RMZ had the highest failure rate for
 </div>
 
 <div class="border-top border-bottom my-4 py-2">
-<div style="min-height:377px" data-lazy-embed-src="https://datawrapper.dwcdn.net/ZxWzI/embed.js?v=1"><noscript><img src="https://datawrapper.dwcdn.net/ZxWzI/full.png" alt="" /></noscript></div>
+<div style="min-height:504px" data-lazy-embed-src="https://datawrapper.dwcdn.net/ZxWzI/embed.js?v=1"><noscript><img src="https://datawrapper.dwcdn.net/ZxWzI/full.png" alt="" /></noscript></div>
 </div>
 
 ### Compliance Inspections and enforcement on private properties
@@ -146,7 +146,7 @@ Within about four weeks of the COTA being mailed to the owner of a private prope
 Table 4 shows the number of compliance inspections conducted on private properties during the first six months of 2023, the number and percent that failed inspection for any Health Code violation, and the number and percent that failed for ARS. Harlem had the highest failure rate on compliance at 77%, with 71% of compliance inspections failing for ARS on the property. The East Village and Chinatown had the lowest failure rate on compliance at 50%, with 44% of compliance inspections failing for ARS, suggesting that private property owners in lower Manhattan were most successful in remediation. The higher failure rate in Harlem may also be because this zone launched in 2023 while the other three zones have had multiple prior years of inspections.
 
 <div class="border-top border-bottom my-4 py-2">
-<div style="min-height:343px" data-lazy-embed-src="https://datawrapper.dwcdn.net/K7053/embed.js?v=1"><noscript><img src="https://datawrapper.dwcdn.net/K7053/full.png" alt="" /></noscript></div>
+<div style="min-height:380px" data-lazy-embed-src="https://datawrapper.dwcdn.net/K7053/embed.js?v=1"><noscript><img src="https://datawrapper.dwcdn.net/K7053/full.png" alt="" /></noscript></div>
 </div>
 
 ### Extermination and Stoppage Visits by the Department on private property and in the public realm
@@ -156,7 +156,7 @@ Property owners are required to maintain their property free of rats and the con
 Table 5 provides a count of extermination visits by the Department extermination team and the percent on which rodenticide bait is applied (rat burrow baiting or bait station installation or refill). Table 5 also includes a count of stoppage team visits to seal structural holes or collapse earthen rat burrows for the first six months of 2023. Harlem had the highest number of visits by a Department exterminator and the highest number of visits by the stoppage team.
 
 <div class="border-top border-bottom my-4 py-2">
-<div style="min-height:296px" data-lazy-embed-src="https://datawrapper.dwcdn.net/6BXNP/embed.js?v=1"><noscript><img src="https://datawrapper.dwcdn.net/6BXNP/full.png" alt="" /></noscript></div>
+<div style="min-height:332px" data-lazy-embed-src="https://datawrapper.dwcdn.net/6BXNP/embed.js?v=1"><noscript><img src="https://datawrapper.dwcdn.net/6BXNP/full.png" alt="" /></noscript></div>
 </div>
 
 3. **A description of the public outreach measures undertaken by the department in

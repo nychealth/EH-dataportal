@@ -64,7 +64,7 @@ Sometimes we can tell if food is rotten or spoiled, but most of the time, food t
 
 </div>
 <div class="wide my-4">
-<div style="min-height:158px" id="datawrapper-vis-9Hwil" data-lazy-embed-src="https://datawrapper.dwcdn.net/9Hwil/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/9Hwil/full.png" alt="The average time between ingesting a contaminated food item and becoming sick from it can vary between a few hours to several days." /></noscript></div>
+<div style="min-height:221px" id="datawrapper-vis-9Hwil" data-lazy-embed-src="https://datawrapper.dwcdn.net/9Hwil/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/9Hwil/full.png" alt="The average time between ingesting a contaminated food item and becoming sick from it can vary between a few hours to several days." /></noscript></div>
 </div>
 <figcaption class="figure-caption">Average incubation periods for the pathogens and toxins associated with most NYC foodborne illness outbreaks.</figcaption>
 
@@ -93,7 +93,7 @@ The Health Department uses both the environmental assessment and food interviews
 ### 3 of the 5 top causes of foodborne illness at NYC eating and drinking establishments are due to unsafe on-site food handling
 
 <div class="my-4">
-<div style="min-height:248px" id="datawrapper-vis-0KCMy" data-lazy-embed-src="https://datawrapper.dwcdn.net/0KCMy/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/0KCMy/full.png" alt="Bar Chart" /></noscript></div>
+<div style="min-height:294px" id="datawrapper-vis-0KCMy" data-lazy-embed-src="https://datawrapper.dwcdn.net/0KCMy/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/0KCMy/full.png" alt="Bar Chart" /></noscript></div>
 <br>
 <figcaption class="figure-caption">This chart shows the most common contributing factors for the 142 foodborne illness outbreaks from 2012 to 2022 for which the Health Department could identify the cause.</figcaption>
 </div>

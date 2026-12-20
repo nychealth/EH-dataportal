@@ -165,16 +165,16 @@ Table 3a shows the total number of compliance inspections for each RMZ in a 6-mo
 <button class="btn btn-sm btn-outline-primary table33Buttons" id="33-4" onclick="changeTable(33,4)">BK: Bed-Stuy/Bushwick</button>
 
    <div id="table-33-1" class="table33tables">
-<div style="min-height:277px" id="datawrapper-vis-A4dTB" data-lazy-embed-src="https://datawrapper.dwcdn.net/A4dTB/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/A4dTB/full.png" alt="Table 3a: BX_Compliance Inspections by elevation level (first to fourth+ comp) (Table)" /></noscript></div>
+<div style="min-height:169px" id="datawrapper-vis-A4dTB" data-lazy-embed-src="https://datawrapper.dwcdn.net/A4dTB/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/A4dTB/full.png" alt="Table 3a: BX_Compliance Inspections by elevation level (first to fourth+ comp) (Table)" /></noscript></div>
    </div>
 <div id="table-33-2" class="table33tables hide">
-<div style="min-height:277px" id="datawrapper-vis-ol6ho" data-lazy-embed-src="https://datawrapper.dwcdn.net/ol6ho/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/ol6ho/full.png" alt="Table 3a: MH_Compliance Inspections by elevation level (first to fourth+ comp) (Table)" /></noscript></div>
+<div style="min-height:249px" id="datawrapper-vis-ol6ho" data-lazy-embed-src="https://datawrapper.dwcdn.net/ol6ho/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/ol6ho/full.png" alt="Table 3a: MH_Compliance Inspections by elevation level (first to fourth+ comp) (Table)" /></noscript></div>
    </div>
 <div id="table-33-3" class="table33tables hide">
-<div style="min-height:277px" id="datawrapper-vis-JJRpq" data-lazy-embed-src="https://datawrapper.dwcdn.net/JJRpq/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/JJRpq/full.png" alt="Table 3a: EV_Compliance Inspections by elevation level (first to fourth+ comp) (Table)" /></noscript></div>
+<div style="min-height:173px" id="datawrapper-vis-JJRpq" data-lazy-embed-src="https://datawrapper.dwcdn.net/JJRpq/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/JJRpq/full.png" alt="Table 3a: EV_Compliance Inspections by elevation level (first to fourth+ comp) (Table)" /></noscript></div>
    </div>
 <div id="table-33-4" class="table33tables hide">
-<div style="min-height:277px" id="datawrapper-vis-18Wbr" data-lazy-embed-src="https://datawrapper.dwcdn.net/18Wbr/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/18Wbr/full.png" alt="Table 3a: BW_Compliance Inspections by elevation level (first to fourth+ comp) (Table)" /></noscript></div></div>
+<div style="min-height:173px" id="datawrapper-vis-18Wbr" data-lazy-embed-src="https://datawrapper.dwcdn.net/18Wbr/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/18Wbr/full.png" alt="Table 3a: BW_Compliance Inspections by elevation level (first to fourth+ comp) (Table)" /></noscript></div></div>
 </div>
 
 <strong>III.&ensp;Rat Exterminations</strong>
@@ -188,12 +188,12 @@ Tables 4 and 4a provide a count of treatment visits by the Department exterminat
 <div class="border-top mb-4 py-2">
 <strong>Table 4: Extermination Visits by RMZ</strong>
 
-<div style="min-height:415px" id="datawrapper-vis-sPNQu" data-lazy-embed-src="https://datawrapper.dwcdn.net/sPNQu/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/sPNQu/full.png" alt="Extermination visits by RMZ (Table)" /></noscript></div>
+<div style="min-height:307px" id="datawrapper-vis-sPNQu" data-lazy-embed-src="https://datawrapper.dwcdn.net/sPNQu/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/sPNQu/full.png" alt="Extermination visits by RMZ (Table)" /></noscript></div>
 </div>
 <div class=" border-bottom mb-4 py-2">
 <strong>Table 4a: Stoppage Visits by RMZ</strong>
 
-<div style="min-height:415px" id="datawrapper-vis-KhvBm" data-lazy-embed-src="https://datawrapper.dwcdn.net/KhvBm/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/KhvBm/full.png" alt="Stoppage visits by RMZ (Table)" /></noscript></div>
+<div style="min-height:307px" id="datawrapper-vis-KhvBm" data-lazy-embed-src="https://datawrapper.dwcdn.net/KhvBm/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/KhvBm/full.png" alt="Stoppage visits by RMZ (Table)" /></noscript></div>
 
 </div>
 
@@ -206,22 +206,22 @@ Tables 4 and 4a provide a count of treatment visits by the Department exterminat
 <button class="btn btn-sm btn-outline-primary table4Buttons" id="4-5" onclick="changeTable(4,5)">Totals</button>
 
 <div id="table-4-1" class="table4tables">
-	<div style="min-height:257px" id="datawrapper-vis-9PTUy" data-lazy-embed-src="https://datawrapper.dwcdn.net/9PTUy/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/9PTUy/full.png" alt="" /></noscript></div>
+	<div style="min-height:216px" id="datawrapper-vis-9PTUy" data-lazy-embed-src="https://datawrapper.dwcdn.net/9PTUy/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/9PTUy/full.png" alt="" /></noscript></div>
 	</div>
 
 <div id="table-4-2" class="table4tables hide">
-	<div style="min-height:250px" id="datawrapper-vis-wlmWL" data-lazy-embed-src="https://datawrapper.dwcdn.net/wlmWL/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/wlmWL/full.png" alt="" /></noscript></div>
+	<div style="min-height:216px" id="datawrapper-vis-wlmWL" data-lazy-embed-src="https://datawrapper.dwcdn.net/wlmWL/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/wlmWL/full.png" alt="" /></noscript></div>
 	</div>
 
 <div id="table-4-3" class="table4tables hide">
-	<div style="min-height:250px" id="datawrapper-vis-eYNEV" data-lazy-embed-src="https://datawrapper.dwcdn.net/eYNEV/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/eYNEV/full.png" alt="" /></noscript></div>
+	<div style="min-height:216px" id="datawrapper-vis-eYNEV" data-lazy-embed-src="https://datawrapper.dwcdn.net/eYNEV/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/eYNEV/full.png" alt="" /></noscript></div>
 	</div>
 
 <div id="table-4-4" class="table4tables hide">
-	<div style="min-height:250px" id="datawrapper-vis-65T5P" data-lazy-embed-src="https://datawrapper.dwcdn.net/65T5P/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/65T5P/full.png" alt="" /></noscript></div>
+	<div style="min-height:216px" id="datawrapper-vis-65T5P" data-lazy-embed-src="https://datawrapper.dwcdn.net/65T5P/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/65T5P/full.png" alt="" /></noscript></div>
 	</div>
 <div id="table-4-5" class="table4tables hide">
-	<div style="min-height:250px" id="datawrapper-vis-NeIGz" data-lazy-embed-src="https://datawrapper.dwcdn.net/NeIGz/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/NeIGz/full.png" alt="" /></noscript></div>
+	<div style="min-height:216px" id="datawrapper-vis-NeIGz" data-lazy-embed-src="https://datawrapper.dwcdn.net/NeIGz/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/NeIGz/full.png" alt="" /></noscript></div>
 	</div>
 </div>
 

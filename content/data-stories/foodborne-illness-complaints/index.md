@@ -63,7 +63,7 @@ This chart shows how many people were interviewed, had illnesses consistent with
 
 <div class="wide my-4">
 
-<div style="min-height:565px" id="datawrapper-vis-POEb7" data-lazy-embed-src="https://datawrapper.dwcdn.net/POEb7/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/POEb7/full.png" alt="Almost 25% of people interviewed had illness consistent with Campylobacter - and some were hospitalized. (Scatter Plot)" /></noscript></div>
+<div style="min-height:612px" id="datawrapper-vis-POEb7" data-lazy-embed-src="https://datawrapper.dwcdn.net/POEb7/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/POEb7/full.png" alt="Almost 25% of people interviewed had illness consistent with Campylobacter - and some were hospitalized. (Scatter Plot)" /></noscript></div>
 
 </div>
 

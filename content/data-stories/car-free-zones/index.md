@@ -65,7 +65,7 @@ First, let’s look at NO, a pollutant that primarily comes from car emissions. 
 </div>
 
 <div class="sr-only">
-<div style="min-height:473px" id="datawrapper-vis-Hb6ua" data-lazy-embed-src="https://datawrapper.dwcdn.net/Hb6ua/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/Hb6ua/full.png" alt="In summer 2009: Times Square went car-free, and Nitric oxide, a pollutant that mostly comes from car emissions, fell from 135 parts per billion in spring 2009, to 30 parts per billion that summer. " /></noscript></div>
+<div style="min-height:998px" id="datawrapper-vis-Hb6ua" data-lazy-embed-src="https://datawrapper.dwcdn.net/Hb6ua/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/Hb6ua/full.png" alt="In summer 2009: Times Square went car-free, and Nitric oxide, a pollutant that mostly comes from car emissions, fell from 135 parts per billion in spring 2009, to 30 parts per billion that summer. " /></noscript></div>
 </div>
 
 ### NO went down. Did other pollutants?
@@ -79,7 +79,7 @@ In winter 2008, Times Square’s PM2.5 was a little bit higher than the Midtown 
 </div>
 
 <div class="sr-only">
-<div style="min-height:473px" id="datawrapper-vis-4Ryy6" data-lazy-embed-src="https://datawrapper.dwcdn.net/4Ryy6/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/4Ryy6/full.png" alt="" /></noscript></div>
+<div style="min-height:940px" id="datawrapper-vis-4Ryy6" data-lazy-embed-src="https://datawrapper.dwcdn.net/4Ryy6/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/4Ryy6/full.png" alt="" /></noscript></div>
 </div>
 
 Unlike NO, the PM2.5 concentration in Times Square didn’t change much. That’s because there are a lot more sources of PM2.5 in the area – like buildings.
