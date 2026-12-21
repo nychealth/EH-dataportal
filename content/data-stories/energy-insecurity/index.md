@@ -104,11 +104,11 @@ Heat-exacerbated deaths, which can happen when being too hot makes a chronic con
 </div>
 
 <div class="my-4 py-2 border-top border-bottom">
-<div style="min-height:578px" id="datawrapper-vis-moaSW"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/moaSW/embed.js" charset="utf-8" data-target="#datawrapper-vis-moaSW"></script><noscript><img src="https://datawrapper.dwcdn.net/moaSW/full.png" alt="" /></noscript></div>
+<div style="min-height:578px" id="datawrapper-vis-moaSW" data-lazy-embed-src="https://datawrapper.dwcdn.net/moaSW/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/moaSW/full.png" alt="" /></noscript></div>
 </div>
 
 <div class="sr-only">
-<div style="min-height:910px" id="datawrapper-vis-6t3WI"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/6t3WI/embed.js" charset="utf-8" data-target="#datawrapper-vis-6t3WI"></script><noscript><img src="https://datawrapper.dwcdn.net/6t3WI/full.png" alt="" /></noscript></div>
+<div style="min-height:1399px" id="datawrapper-vis-6t3WI" data-lazy-embed-src="https://datawrapper.dwcdn.net/6t3WI/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/6t3WI/full.png" alt="" /></noscript></div>
 </div>
 <div class="narrow">
 
@@ -129,12 +129,12 @@ Renters with air conditioning are likely to have control over cooling their home
 
 <div class="my-4">
 <div aria-hidden="true">
-<div style="min-height:493px" id="datawrapper-vis-x9xYd"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/x9xYd/embed.js" charset="utf-8" data-target="#datawrapper-vis-x9xYd"></script><noscript><img src="https://datawrapper.dwcdn.net/x9xYd/full.png" alt="" /></noscript></div>
+<div style="min-height:493px" id="datawrapper-vis-x9xYd" data-lazy-embed-src="https://datawrapper.dwcdn.net/x9xYd/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/x9xYd/full.png" alt="" /></noscript></div>
 </div>
 </div>
 
 <div class="sr-only">
-<div style="min-height:962px" id="datawrapper-vis-y773P"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/y773P/embed.js" charset="utf-8" data-target="#datawrapper-vis-y773P"></script><noscript><img src="https://datawrapper.dwcdn.net/y773P/full.png" alt="" /></noscript></div>
+<div style="min-height:1392px" id="datawrapper-vis-y773P" data-lazy-embed-src="https://datawrapper.dwcdn.net/y773P/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/y773P/full.png" alt="" /></noscript></div>
 </div>
 
 <div class="narrow">
@@ -155,12 +155,12 @@ New Yorkers who have trouble paying utility bills are more likely to be renters 
 
 <div class= "my-4">
 <div aria-hidden="true">
-<div style="min-height:756px" id="datawrapper-vis-JylAM"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/JylAM/embed.js" charset="utf-8" data-target="#datawrapper-vis-JylAM"></script><noscript><img src="https://datawrapper.dwcdn.net/JylAM/full.png" alt="Map showing health-related housing problems as a percent in the context of neighborhood poverty" /></noscript></div>
+<div style="min-height:798px" id="datawrapper-vis-JylAM" data-lazy-embed-src="https://datawrapper.dwcdn.net/JylAM/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/JylAM/full.png" alt="Map showing health-related housing problems as a percent in the context of neighborhood poverty" /></noscript></div>
 </div>
 </div>
 
 <div class="sr-only">
-<div style="min-height:973px" id="datawrapper-vis-A255F"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/A255F/embed.js" charset="utf-8" data-target="#datawrapper-vis-A255F"></script><noscript><img src="https://datawrapper.dwcdn.net/A255F/full.png" alt="" /></noscript></div>
+<div style="min-height:2362px" id="datawrapper-vis-A255F" data-lazy-embed-src="https://datawrapper.dwcdn.net/A255F/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/A255F/full.png" alt="" /></noscript></div>
 </div>
 
 ### Black and Latino New Yorkers are more likely to experience energy insecurity

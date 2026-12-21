@@ -105,7 +105,9 @@ const renderSingleBarMessage = (metadata, geography) => {
 
     if (barHolder) {
         barHolder.classList.add('d-flex', 'align-items-center', 'justify-content-center');
-        barHolder.innerHTML = `<div class="alert alert-warning mb-0 w-100" role="alert">${message}</div>`;
+        // The message names the measure, from EHDP-data metadata (audit A-076).
+
+        barHolder.innerHTML = DOMPurify.sanitize(`<div class="alert alert-warning mb-0 w-100" role="alert">${message}</div>`);
     }
 
     // map.js's interop pushes hover into window.myVegaView; the view it holds is no longer on
@@ -716,7 +718,7 @@ const renderBar = (
 
     // ----- render & map-hover interop ----- //
 
-    return vegaEmbed("#barHolder", vegaSpec, {
+    return embedChart("#barHolder", vegaSpec, {
         renderer: "svg",
 
         actions: false
@@ -732,6 +734,10 @@ const renderBar = (
         window.myVegaView = result.view; // store the vega view globally
         registerBarTabResizeHandler();
         scheduleBarViewResize();
+
+        // A reused chart already carries the listeners below; adding them again would double them.
+
+        if (result.reused) return;
 
         // Mirror bar hover into the map. Which map type is behind the contract, and which
         // geography is currently highlighted, are both the map's business — see map.js's

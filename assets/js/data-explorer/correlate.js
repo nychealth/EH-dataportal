@@ -290,7 +290,9 @@ const renderNoCorrelatesMessage = (measureLabel) => {
     if (correlateHolder && linksChart) {
         correlateHolder.classList.remove('hide');
         linksChart.classList.add('d-flex', 'align-items-center', 'justify-content-center');
-        linksChart.innerHTML = `<div class="alert alert-warning mb-0 w-100" role="alert">${getNoCorrelatesMessage(measureLabel)}</div>`;
+        // The message names the measure, from EHDP-data metadata (audit A-076).
+
+        linksChart.innerHTML = DOMPurify.sanitize(`<div class="alert alert-warning mb-0 w-100" role="alert">${getNoCorrelatesMessage(measureLabel)}</div>`);
     }
 
     if (viewDescription) viewDescription.innerHTML = '';
@@ -351,7 +353,10 @@ const renderCorrelate = (
     }
 
     linksChart.classList.remove('d-flex', 'align-items-center', 'justify-content-center');
-    linksChart.innerHTML = '';
+
+    // #links is not cleared here: embedChart below either keeps the chart already drawn from this
+    // same spec (audit N-114) or calls vegaEmbed, which clears its target itself (vega-embed's
+    // embed(), `element.innerHTML = ''`). Clearing here deleted the chart embedChart would reuse.
 
     setCorrelateActionState(true);
 
@@ -726,7 +731,7 @@ const renderCorrelate = (
 
     // ----- render, bookkeeping & CSV export ----- //
 
-    vegaEmbed('#links', correlateSpec, {
+    embedChart('#links', correlateSpec, {
         renderer: "svg",
 
         actions: false

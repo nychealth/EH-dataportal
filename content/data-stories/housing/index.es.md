@@ -314,7 +314,7 @@ Las personas negras y latinas con ingresos más altos también son más propensa
 
 
 <div id="ifElow" style="display:block">
-    <iframe title="Extremely low - Spanish" aria-label="Split Bars" id="datawrapper-chart-ExaJh" src="https://datawrapper.dwcdn.net/ExaJh/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="245"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(e){if(void 0!==e.data["datawrapper-height"]){var t=document.querySelectorAll("iframe");for(var a in e.data["datawrapper-height"])for(var r=0;r<t.length;r++){if(t[r].contentWindow===e.source)t[r].style.height=e.data["datawrapper-height"][a]+"px"}}}))}();
+    <iframe loading="lazy" title="Extremely low - Spanish" aria-label="Split Bars" id="datawrapper-chart-ExaJh" src="https://datawrapper.dwcdn.net/ExaJh/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="245"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(e){if(void 0!==e.data["datawrapper-height"]){var t=document.querySelectorAll("iframe");for(var a in e.data["datawrapper-height"])for(var r=0;r<t.length;r++){if(t[r].contentWindow===e.source)t[r].style.height=e.data["datawrapper-height"][a]+"px"}}}))}();
     </script>
 </div>
 
@@ -408,7 +408,7 @@ Como resultado, las tasas más altas de visitas por asma a la sala de emergencia
 <div class="tab-content" id="myTabContent" class="mb-4">
     <div class="tab-pane fade show active mb-4" id="home" role="tabpanel"
         aria-labelledby="home-tab">
-        <iframe title="All neighborhoods - Spanish" aria-label="Table" id="datawrapper-chart-EFQma" src="https://datawrapper.dwcdn.net/EFQma/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="1095"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(e){if(void 0!==e.data["datawrapper-height"]){var t=document.querySelectorAll("iframe");for(var a in e.data["datawrapper-height"])for(var r=0;r<t.length;r++){if(t[r].contentWindow===e.source)t[r].style.height=e.data["datawrapper-height"][a]+"px"}}}))}();
+        <iframe loading="lazy" title="All neighborhoods - Spanish" aria-label="Table" id="datawrapper-chart-EFQma" src="https://datawrapper.dwcdn.net/EFQma/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="1095"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(e){if(void 0!==e.data["datawrapper-height"]){var t=document.querySelectorAll("iframe");for(var a in e.data["datawrapper-height"])for(var r=0;r<t.length;r++){if(t[r].contentWindow===e.source)t[r].style.height=e.data["datawrapper-height"][a]+"px"}}}))}();
         </script>
     </div>
     <div class="tab-pane fade mb-4" id="profile" role="tabpanel"
