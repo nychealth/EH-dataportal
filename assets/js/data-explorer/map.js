@@ -752,8 +752,10 @@ const setMapLegendValues = (minValue, maxValue, digits) => {
         maximumFractionDigits: digits
     }) + displayType;
 
-    document.getElementById('minVal').innerHTML = minFormatted;
-    document.getElementById('maxVal').innerHTML = maxFormatted;
+    // displayType is the indicator metadata's unit text, from EHDP-data (audit A-076).
+
+    document.getElementById('minVal').innerHTML = DOMPurify.sanitize(minFormatted);
+    document.getElementById('maxVal').innerHTML = DOMPurify.sanitize(maxFormatted);
 
     // Screen readers can't infer a data range from a color gradient; describe it in words instead.
 
