@@ -661,14 +661,34 @@ const renderTable = (tableData) => {
         { before: 0 }
         );
 
-    // ----- render HTML table (unchanged) ----- //
+    // ----- render the table header; rows go to DataTables as data ----- //
 
-    document.getElementById('summary-table').innerHTML = 
+    // Only the header is written into the page. Writing every held row as HTML (every time period
+    // and geography, up to ~2,000 rows, of which a draw shows ~65) made DataTables' first init lay
+    // out all of them, read them back and then remove the hidden ones: one task of 1.8s (asthma,
+    // 2380) to 3.0s (air quality, 2023) at 4x CPU throttle (audit N-126). With the rows passed as
+    // data and deferRender, DataTables creates a <tr> only for a row it draws.
+
+    document.getElementById('summary-table').innerHTML =
         filteredTableAqData.toHTML({
-            limit: Infinity,
-            align: measureAlignObj,
-            null: () => "-"
+            limit: 0,
+            align: measureAlignObj
         });
+
+    // Each cell holds the text DataTables used to read off the HTML that toHTML wrote: the value
+    // with & < > escaped, null as "-", trimmed. Every column here holds strings or integers, and
+    // toHTML writes an integer as plain digits; a fractional number would need its digit rounding.
+
+    const escapeCell = (value) => value == null
+        ? '-'
+        : String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').trim();
+
+    const tableColumns = filteredTableAqData.columnNames().map(name => filteredTableAqData.array(name));
+
+    const tableRows = Array.from(
+        { length: filteredTableAqData.numRows() },
+        (_, i) => tableColumns.map(column => escapeCell(column[i]))
+    );
 
     // DataTables expects a concrete table element in the DOM before initialization.
 
@@ -736,6 +756,8 @@ const renderTable = (tableData) => {
 
     const dataTable = $('#tableID').DataTable({
 
+        data: tableRows,
+        deferRender: true,
         scrollY: 500,
         scrollX: true,
         scrollCollapse: false,
@@ -772,7 +794,18 @@ const renderTable = (tableData) => {
 
             { visible: false, targets: [0, 1, 2, 3, 4, 5, 6, 7] },
             { searchable: false, targets: [...notSearchCols] },
-            { type: 'natural', targets: ['_all'] },
+            // Natural sort on the time period and the visible columns only. The hidden GeoID, GeoRank
+            // and BoroID helpers hold integers or "-", and sort as numbers, far faster than
+            // naturalSort: GeoRank is in every sort (audit N-126). "-" sorts last, where naturalSort
+            // put it, so a National row (no GeoRank) stays below Citywide.
+            { type: 'natural', targets: [0, ...Array.from({ length: dataColumnsCount - 8 }, (_, i) => i + 8)] },
+            {
+                type: 'num',
+                targets: [3, 4, 5],
+                render: (data, type) => (type === 'sort' && data === '-' ? Infinity : data)
+            },
+            // Right-align the measure columns, as toHTML's inline style did when it wrote the rows.
+            { className: 'dt-body-right', targets: Array.from({ length: dataColumnsCount - 9 }, (_, i) => i + 9) },
             {
                 targets: 9,
                 // Parses the numeric-value column to a sortable float for sort/type requests, leaving the display text untouched.
