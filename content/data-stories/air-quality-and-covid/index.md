@@ -43,11 +43,11 @@ As New York City and surrounding communities implemented measures to slow the sp
 </div>
 
 <div class="wide my-4" aria-hidden="true">
-<div style="min-height:646px" id="datawrapper-vis-O0SUA"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/O0SUA/embed.js" charset="utf-8" data-target="#datawrapper-vis-O0SUA"></script><noscript><img src="https://datawrapper.dwcdn.net/O0SUA/full.png" alt="" /></noscript>
+<div style="min-height:646px" id="datawrapper-vis-O0SUA" data-lazy-embed-src="https://datawrapper.dwcdn.net/O0SUA/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/O0SUA/full.png" alt="" /></noscript>
 </div>
 </div>
 <div class="sr-only">
-<div style="min-height:955px" id="datawrapper-vis-6NGID"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/6NGID/embed.js" charset="utf-8" data-target="#datawrapper-vis-6NGID"></script><noscript><img src="https://datawrapper.dwcdn.net/6NGID/full.png" alt="Air monitors show that PM2.5 values fell as New Yorkers stayed home during the pandemic. On March 1, 2020, NYC had its first confirmed case of Covid-19, followed by bans on large gatherings (on March 12) and the closings of schools and restaurants (March 15). Measurements of PM2.5 in Midtown were 14.6 micrograms per cubic meter at the beginning of March 2020, and 9.42 at Queens College. By mid-April, 2020, readings had fallen in Midtown to 8.4 and at Queens College to 7 micrograms per cubic meter. " /></noscript>
+<div style="min-height:1932px" id="datawrapper-vis-6NGID" data-lazy-embed-src="https://datawrapper.dwcdn.net/6NGID/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/6NGID/full.png" alt="Air monitors show that PM2.5 values fell as New Yorkers stayed home during the pandemic. On March 1, 2020, NYC had its first confirmed case of Covid-19, followed by bans on large gatherings (on March 12) and the closings of schools and restaurants (March 15). Measurements of PM2.5 in Midtown were 14.6 micrograms per cubic meter at the beginning of March 2020, and 9.42 at Queens College. By mid-April, 2020, readings had fallen in Midtown to 8.4 and at Queens College to 7 micrograms per cubic meter. " /></noscript>
 </div>
 </div>
 
@@ -61,12 +61,12 @@ In addition to these unusually low PM2.5 levels, there was a sizeable decrease i
 
 <div class="wide my-4" aria-hidden="true">
 
-<iframe title="Decreasing levels at a roadway site" aria-label="Interactive line chart" id="datawrapper-chart-s502E" src="https://datawrapper.dwcdn.net/s502E/16/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="628" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();
+<iframe loading="lazy" title="Decreasing levels at a roadway site" aria-label="Interactive line chart" id="datawrapper-chart-s502E" src="https://datawrapper.dwcdn.net/s502E/16/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="628" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();
 </script>
 </div>
 
 <div class="sr-only">
-<div style="min-height:914px" id="datawrapper-vis-NkzJW"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/NkzJW/embed.js" charset="utf-8" data-target="#datawrapper-vis-NkzJW"></script><noscript><img src="https://datawrapper.dwcdn.net/NkzJW/full.png" alt="During the pandemic, weekly average levels of NO2, in parts per billion, fell as many New Yorkers stayed home. On March 1, 2020, NYC had its first confirmed case of Covid-19, followed by bans on large gatherings (on March 12) and the closings of schools and restaurants (March 15). Measurements of NO2 at Horace Harding Expressway &amp;amp; 153rd St by March 14, 2020 were 14 parts per billion, compared with 18.4 parts per billion on the same date in 2019." /></noscript></div>
+<div style="min-height:1859px" id="datawrapper-vis-NkzJW" data-lazy-embed-src="https://datawrapper.dwcdn.net/NkzJW/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/NkzJW/full.png" alt="During the pandemic, weekly average levels of NO2, in parts per billion, fell as many New Yorkers stayed home. On March 1, 2020, NYC had its first confirmed case of Covid-19, followed by bans on large gatherings (on March 12) and the closings of schools and restaurants (March 15). Measurements of NO2 at Horace Harding Expressway &amp;amp; 153rd St by March 14, 2020 were 14 parts per billion, compared with 18.4 parts per billion on the same date in 2019." /></noscript></div>
 </div>
 
 <div class="narrow">

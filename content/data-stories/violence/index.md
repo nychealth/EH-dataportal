@@ -72,7 +72,7 @@ To look at violence, people often look at homicide rates. In recent years, NYCâ€
 
 </div>
 <div class="wide my-4" aria-hidden="true">
-<iframe title="" aria-label="Interactive line chart" id="datawrapper-chart-bqQeD" src="https://datawrapper.dwcdn.net/bqQeD/2/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="501" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();
+<iframe loading="lazy" title="" aria-label="Interactive line chart" id="datawrapper-chart-bqQeD" src="https://datawrapper.dwcdn.net/bqQeD/2/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="501" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();
 </script>
 </div>
 
@@ -94,7 +94,7 @@ This pattern is consistent across the three indicators. And, neighborhoods that 
 </div>
 
 <div class="wide my-4" aria-hidden="true">
-<iframe title="Violence in NYC" aria-label="Column Chart" id="datawrapper-chart-PldhR" src="https://datawrapper.dwcdn.net/PldhR/2/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="603" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();
+<iframe loading="lazy" title="Violence in NYC" aria-label="Column Chart" id="datawrapper-chart-PldhR" src="https://datawrapper.dwcdn.net/PldhR/2/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="603" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();
 </script>
 </div>
 
@@ -162,7 +162,7 @@ As a result of this disinvestment, we see a clear relationship between poverty a
 
 <div class="wide my-4" aria-hidden="true">
 
-<iframe title="" aria-label="Scatter Plot" id="datawrapper-chart-DlEvR" src="//datawrapper.dwcdn.net/DlEvR/2/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="533" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();
+<iframe loading="lazy" title="" aria-label="Scatter Plot" id="datawrapper-chart-DlEvR" src="//datawrapper.dwcdn.net/DlEvR/2/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="533" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();
 </script>
 
 </div>
@@ -268,7 +268,7 @@ Let's explore how by comparing two neighborhoods: <span style="color: #b820bb; f
 </div>
 
 <div class="wide my-4" aria-hidden="true">
-<iframe title="Poverty" aria-label="Bar Chart" id="datawrapper-chart-GXRIu" src="https://datawrapper.dwcdn.net/GXRIu/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="1469" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();
+<iframe loading="lazy" title="Poverty" aria-label="Bar Chart" id="datawrapper-chart-GXRIu" src="https://datawrapper.dwcdn.net/GXRIu/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="1469" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();
 </script>
 </div>
 
@@ -288,7 +288,7 @@ Neighborhood poverty is one of the environmental factors that can predict violen
 </div>
 
 <div class="wide my-4" aria-hidden="true">
-<iframe title="Assaults" aria-label="Bar Chart" id="datawrapper-chart-PqnEK" src="https://datawrapper.dwcdn.net/PqnEK/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="1488" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();
+<iframe loading="lazy" title="Assaults" aria-label="Bar Chart" id="datawrapper-chart-PqnEK" src="https://datawrapper.dwcdn.net/PqnEK/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="1488" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();
 </script>
 </div>
 
@@ -306,7 +306,7 @@ Another way to compare poverty and violence rates is to rank neighborhoods from 
 Below, we can see that <span style="color: #b820bb; font-weight: bold;">Belmont/East Tremont</span> ranks high in both poverty and assaults, while <span style="color: #5c8ea5; font-weight: bold;">Tottenville/Great Kills</span> ranks low for both.
 
 <div aria-hidden="true">
-<iframe title='Poverty and assaults - ranks' id="datawrapper-chart-639n0"
+<iframe loading="lazy" title='Poverty and assaults - ranks' id="datawrapper-chart-639n0"
     src='//datawrapper.dwcdn.net/639n0/1/' scrolling="no" frameborder="0"
     style="width: 0; min-width: 100% !important; border: none;" height='600'></iframe>
 <script type="text/javascript">!function () { "use strict"; window.addEventListener("message", function (a) { if (void 0 !== a.data["datawrapper-height"]) for (var e in a.data["datawrapper-height"]) { var t = document.getElementById("datawrapper-chart-" + e) || document.querySelector("iframe[src*='" + e + "']"); t && (t.style.height = a.data["datawrapper-height"][e] + "px") } }) }();

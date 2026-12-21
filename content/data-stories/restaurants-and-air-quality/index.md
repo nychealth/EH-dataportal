@@ -69,7 +69,7 @@ You can see in the chart below that neighborhoods with high building density hav
 </div>
 <div class="wide my-4">
 <div aria-hidden="true">
-<iframe title="" aria-label="Interactive line chart" id="datawrapper-chart-XPYgD" src="https://datawrapper.dwcdn.net/XPYgD/2/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="411" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();
+<iframe loading="lazy" title="" aria-label="Interactive line chart" id="datawrapper-chart-XPYgD" src="https://datawrapper.dwcdn.net/XPYgD/2/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="411" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();
 </script>
 </div>
 </div><div class="sr-only">
@@ -101,7 +101,7 @@ more about the NEI</a>.
 </div>
 <div class="wide my-4">
 <div aria-hidden="true">
-<iframe title="Emissions over time (revised)" aria-label="Interactive line chart" id="datawrapper-chart-3bOXl" src="https://datawrapper.dwcdn.net/3bOXl/3/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="450" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();
+<iframe loading="lazy" title="Emissions over time (revised)" aria-label="Interactive line chart" id="datawrapper-chart-3bOXl" src="https://datawrapper.dwcdn.net/3bOXl/3/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="450" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();
 </script></div>
 </div>
 <div class="sr-only">
@@ -126,7 +126,7 @@ With the increase in commercial cooking emissions, our model shows that the numb
 </div>
 <div class="wide my-4">
 <div aria-hidden="true">
-<iframe title="Winter" aria-label="Interactive line chart" id="datawrapper-chart-AEQXF" src="https://datawrapper.dwcdn.net/AEQXF/2/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="453" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();
+<iframe loading="lazy" title="Winter" aria-label="Interactive line chart" id="datawrapper-chart-AEQXF" src="https://datawrapper.dwcdn.net/AEQXF/2/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="453" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();
 </script></div>
 </div>
 <div class="sr-only"><iframe title="Percent of variation explained (Winter)" aria-label="Table" id="datawrapper-chart-M1AkD" src="https://datawrapper.dwcdn.net/M1AkD/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="495" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();

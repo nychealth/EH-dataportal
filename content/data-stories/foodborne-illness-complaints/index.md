@@ -63,7 +63,7 @@ This chart shows how many people were interviewed, had illnesses consistent with
 
 <div class="wide my-4">
 
-<div style="min-height:565px" id="datawrapper-vis-POEb7"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/POEb7/embed.js" charset="utf-8" data-target="#datawrapper-vis-POEb7"></script><noscript><img src="https://datawrapper.dwcdn.net/POEb7/full.png" alt="Almost 25% of people interviewed had illness consistent with Campylobacter - and some were hospitalized. (Scatter Plot)" /></noscript></div>
+<div style="min-height:612px" id="datawrapper-vis-POEb7" data-lazy-embed-src="https://datawrapper.dwcdn.net/POEb7/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/POEb7/full.png" alt="Almost 25% of people interviewed had illness consistent with Campylobacter - and some were hospitalized. (Scatter Plot)" /></noscript></div>
 
 </div>
 
@@ -121,7 +121,7 @@ This outbreak showed how a 311 complaint and a team of public health investigato
 </div>
 
 <div class="my-4 wide">
-<div style="min-height:452px" id="datawrapper-vis-5lAW6"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/5lAW6/embed.js" charset="utf-8" data-target="#datawrapper-vis-5lAW6"></script><noscript><img src="https://datawrapper.dwcdn.net/5lAW6/full.png" alt="311 food poisoning complaints rise when it's easier to report them—and fall when people dine out less (Column Chart)" /></noscript></div>
+<div style="min-height:452px" id="datawrapper-vis-5lAW6" data-lazy-embed-src="https://datawrapper.dwcdn.net/5lAW6/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/5lAW6/full.png" alt="311 food poisoning complaints rise when it's easier to report them—and fall when people dine out less (Column Chart)" /></noscript></div>
 </div>
 
 <div class="narrow">

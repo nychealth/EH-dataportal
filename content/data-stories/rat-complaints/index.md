@@ -79,10 +79,10 @@ A few weeks after the initial inspection, the Health Department conducts a compl
 In some cases, where conditions are especially severe, a Health Department exterminator may treat the property and bill the owner for the work.
 
 <div class="my-4" aria-hidden="true">
-  <div style="min-height:730px" id="datawrapper-vis-tTpnA"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/tTpnA/embed.js" charset="utf-8" data-target="#datawrapper-vis-tTpnA"></script><noscript><img src="https://datawrapper.dwcdn.net/tTpnA/full.png" alt="" /></noscript></div>
+  <div style="min-height:790px" id="datawrapper-vis-tTpnA" data-lazy-embed-src="https://datawrapper.dwcdn.net/tTpnA/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/tTpnA/full.png" alt="" /></noscript></div>
 </div>
 <div class="sr-only">
-<div style="min-height:1065px" id="datawrapper-vis-S4nq0"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/S4nq0/embed.js" charset="utf-8" data-target="#datawrapper-vis-S4nq0"></script><noscript><img src="https://datawrapper.dwcdn.net/S4nq0/full.png" alt="" /></noscript></div>
+<div style="min-height:1927px" id="datawrapper-vis-S4nq0" data-lazy-embed-src="https://datawrapper.dwcdn.net/S4nq0/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/S4nq0/full.png" alt="" /></noscript></div>
 </div>
 
 ### How to make a rat complaint – the smart way
