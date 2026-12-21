@@ -705,7 +705,7 @@ const renderTrendChart = (
 
     // ----- render & export ----- //
 
-    vegaEmbed("#trend", compspec2, {
+    embedChart("#trend", compspec2, {
         renderer: "svg",
 
         actions: false
