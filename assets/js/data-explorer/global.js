@@ -462,7 +462,9 @@ const renderUnreliabilityNotes = (holderEl, notes, wrapNote = (note) => `<div cl
 
     if (!notes.length) return;
 
-    holderEl.innerHTML = notes.map(wrapNote).join('');
+    // Notes are EHDP-data text (each row's Note), so sanitized like the metadata fields (audit A-076).
+
+    holderEl.innerHTML = DOMPurify.sanitize(notes.map(wrapNote).join(''));
     holderEl.classList.remove('hide');
 
 };

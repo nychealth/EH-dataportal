@@ -14,7 +14,9 @@ const appendTrendNote = (trendUnreliability, note) => {
 
     if (!trendUnreliability || !note) return;
 
-    trendUnreliability.innerHTML += `<div class='fs-xs'>${note}</div>`;
+    // The note can carry EHDP-data text (a time period name), so it is sanitized (audit A-076).
+
+    trendUnreliability.innerHTML += DOMPurify.sanitize(`<div class='fs-xs'>${note}</div>`);
     trendUnreliability.classList.remove('hide');
 
 };
