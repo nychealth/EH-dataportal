@@ -105,7 +105,9 @@ const renderSingleBarMessage = (metadata, geography) => {
 
     if (barHolder) {
         barHolder.classList.add('d-flex', 'align-items-center', 'justify-content-center');
-        barHolder.innerHTML = `<div class="alert alert-warning mb-0 w-100" role="alert">${message}</div>`;
+        // The message names the measure, from EHDP-data metadata (audit A-076).
+
+        barHolder.innerHTML = DOMPurify.sanitize(`<div class="alert alert-warning mb-0 w-100" role="alert">${message}</div>`);
     }
 
     // map.js's interop pushes hover into window.myVegaView; the view it holds is no longer on
