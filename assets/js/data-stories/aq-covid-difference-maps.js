@@ -132,6 +132,6 @@ const initAqCovidMap = () => {
 
 
 // shown.bs.modal fires after the fade, once the map container has a size; it is a
-// jQuery event, so it is bound through jQuery (see lazy-tab-embeds.js)
+// jQuery event, so it is bound through jQuery (see lazy-embeds.js)
 
 $('#ModalCenter').on('shown.bs.modal', initAqCovidMap);

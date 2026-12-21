@@ -56,11 +56,11 @@ This map shows the locations of [real-time air quality monitoring]({{< relURL >}
   <div class="row">
     <div class="col-md-6 col-sm-12">
       <strong>Monitors inside the tolling zone</strong>
-      <div style="min-height:529px" id="datawrapper-vis-8BsJV"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/8BsJV/embed.js" charset="utf-8" data-target="#datawrapper-vis-8BsJV"></script><noscript><img src="https://datawrapper.dwcdn.net/8BsJV/full.png" alt="" /></noscript></div>
+      <div style="min-height:348px" id="datawrapper-vis-8BsJV" data-lazy-embed-src="https://datawrapper.dwcdn.net/8BsJV/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/8BsJV/full.png" alt="" /></noscript></div>
     </div>
     <div class="col-md-6 col-sm-12">
       <strong>Monitors outside the tolling zone</strong>
-      <div style="min-height:529px" id="datawrapper-vis-F2t64"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/F2t64/embed.js" charset="utf-8" data-target="#datawrapper-vis-F2t64"></script><noscript><img src="https://datawrapper.dwcdn.net/F2t64/full.png" alt="" /></noscript></div>
+      <div style="min-height:349px" id="datawrapper-vis-F2t64" data-lazy-embed-src="https://datawrapper.dwcdn.net/F2t64/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/F2t64/full.png" alt="" /></noscript></div>
     </div>
   </div>
 </div>
@@ -93,11 +93,11 @@ PM2.5, or _fine particle air pollution_, is a major form of air pollution that c
 
 </div>
 <div class="wide my-4 py-2" aria-hidden="true">
-<div style="min-height:429px" id="datawrapper-vis-poCeg"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/poCeg/embed.js" charset="utf-8" data-target="#datawrapper-vis-poCeg"></script><noscript><img src="https://datawrapper.dwcdn.net/poCeg/full.png" alt="" /></noscript></div>
+<div style="min-height:429px" id="datawrapper-vis-poCeg" data-lazy-embed-src="https://datawrapper.dwcdn.net/poCeg/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/poCeg/full.png" alt="" /></noscript></div>
 </div>
 
 <div class="sr-only">
-<div style="min-height:499px" id="datawrapper-vis-1gL1D"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/1gL1D/embed.js" charset="utf-8" data-target="#datawrapper-vis-1gL1D"></script><noscript><img src="https://datawrapper.dwcdn.net/1gL1D/full.png" alt="" /></noscript></div>
+<div style="min-height:686px" id="datawrapper-vis-1gL1D" data-lazy-embed-src="https://datawrapper.dwcdn.net/1gL1D/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/1gL1D/full.png" alt="" /></noscript></div>
 </div>
 
 <div class="narrow">
@@ -110,11 +110,11 @@ Most locations showed steady or decreasing concentrations of PM2.5.
 
 </div>
 <div class="wide my-4 py-2" aria-hidden="true">
-<div style="min-height:683px" id="datawrapper-vis-QnCs4"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/QnCs4/embed.js" charset="utf-8" data-target="#datawrapper-vis-QnCs4"></script><noscript><img src="https://datawrapper.dwcdn.net/QnCs4/full.png" alt="" /></noscript></div>
+<div style="min-height:683px" id="datawrapper-vis-QnCs4" data-lazy-embed-src="https://datawrapper.dwcdn.net/QnCs4/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/QnCs4/full.png" alt="" /></noscript></div>
 </div>
 
 <div class="sr-only">
-<div style="min-height:496px" id="datawrapper-vis-34i25"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/34i25/embed.js" charset="utf-8" data-target="#datawrapper-vis-34i25"></script><noscript><img src="https://datawrapper.dwcdn.net/34i25/full.png" alt="" /></noscript></div>
+<div style="min-height:1006px" id="datawrapper-vis-34i25" data-lazy-embed-src="https://datawrapper.dwcdn.net/34i25/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/34i25/full.png" alt="" /></noscript></div>
 </div>
 <div class="narrow">
 
@@ -124,11 +124,11 @@ Did this location see an increase in traffic that would explain this increase in
 
 </div>
 <div class="wide my-4" aria-hidden="true">
-<iframe title="Traffic counts at Hamilton Bridge" aria-label="Multiple Columns" id="datawrapper-chart-A09XN" src="https://datawrapper.dwcdn.net/A09XN/2/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="590" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r,i=0;r=e[i];i++)if(r.contentWindow===a.source){var d=a.data["datawrapper-height"][t]+"px";r.style.height=d}}}))}();
+<iframe loading="lazy" title="Traffic counts at Hamilton Bridge" aria-label="Multiple Columns" id="datawrapper-chart-A09XN" src="https://datawrapper.dwcdn.net/A09XN/2/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="590" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r,i=0;r=e[i];i++)if(r.contentWindow===a.source){var d=a.data["datawrapper-height"][t]+"px";r.style.height=d}}}))}();
 </script>
 </div>
 <div class="sr-only">
-<div style="min-height:344px" id="datawrapper-vis-zvNzf"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/zvNzf/embed.js" charset="utf-8" data-target="#datawrapper-vis-zvNzf"></script><noscript><img src="https://datawrapper.dwcdn.net/zvNzf/full.png" alt="" /></noscript></div>
+<div style="min-height:752px" id="datawrapper-vis-zvNzf" data-lazy-embed-src="https://datawrapper.dwcdn.net/zvNzf/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/zvNzf/full.png" alt="" /></noscript></div>
 </div>
 <div class="narrow">
 

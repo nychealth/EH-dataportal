@@ -1,21 +1,21 @@
 ---
 # Newest first. The home page shows the first 10; the data explorer badges every entry.
 featured:
+- copy: Asthma hospitalizations (age 5 to 17)
+  link: asthma/?id=2381
+  id: 2381
+- copy: Asthma emergency department visits (age 5 to 17)
+  link: asthma/?id=2379
+  id: 2379
+- copy: Average Citi Bike availability
+  link: active-design/?id=2425
+  id: 2425
+- copy: Elevated blood lead levels (under age 6)
+  link: lead/?id=2184
+  id: 2184
 - copy: Fine particles (PM 2.5)
   link: air-quality/?id=2023
   id: 2023
-- copy: Black carbon
-  link: air-quality/?id=2024
-  id: 2024
-- copy: Nitric oxide (NO)
-  link: air-quality/?id=2028
-  id: 2028
-- copy: Nitrogen dioxide (NO2)
-  link: air-quality/?id=2025
-  id: 2025
-- copy: Ozone (O3)
-  link: air-quality/?id=2027
-  id: 2027
 - copy: Rat indexing in Rat Mitigation Zones (RMZs)
   link: mice-and-rats/?id=2433
   id: 2433
@@ -25,6 +25,9 @@ featured:
 - copy: Adults with diabetes
   link: chronic-disease/?id=2465
   id: 2465
+- copy: Walking distance to an accessible subway station
+  link: accessibility/?id=2458
+  id: 2458
 - copy: Adults with very high blood sugar levels (A1C > 9%)
   link: chronic-disease/?id=2466
   id: 2466
@@ -37,6 +40,33 @@ featured:
 - copy: Residents living in a hurricane evacuation zone
   link: climate/?id=2140
   id: 2140
-- copy: Walking distance to an accessible subway station
-  link: accessibility/?id=2458
-  id: 2458
+- copy: Asthma emergency department visits (age 4 and under)
+  link: asthma/?id=2048
+  id: 2048
+- copy: Asthma hospitalizations (age 4 and under)
+  link: asthma/?id=84
+  id: 84
+- copy: Asthma emergency department visits (adults)
+  link: asthma/?id=2380
+  id: 2380
+- copy: Asthma hospitalizations (adults)
+  link: asthma/?id=2382
+  id: 2382
+- copy: Adults with asthma
+  link: asthma/?id=2414
+  id: 2414
+- copy: Citi Bike stations
+  link: active-design/?id=2426
+  id: 2426
+- copy: Black carbon
+  link: air-quality/?id=2024
+  id: 2024
+- copy: Nitric oxide (NO)
+  link: air-quality/?id=2028
+  id: 2028
+- copy: Nitrogen dioxide (NO2)
+  link: air-quality/?id=2025
+  id: 2025
+- copy: Ozone (O3)
+  link: air-quality/?id=2027
+  id: 2027

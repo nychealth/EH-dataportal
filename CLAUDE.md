@@ -198,6 +198,8 @@ the "ask first" caution is about a server *you didn't start*.
 **Stopping a background task may orphan the server** — the wrapper is the tracked process, so `hugo.exe` can keep :8080. Check the port after stopping, and identify a running server by its command line before assuming it isn't yours.
 Never stop `hugo.exe` by image name: a `Stop-Process` call stops only PIDs whose `CommandLine` that same call printed and matched against this tree's path and port. Another worktree runs its own `hugo.exe` (`EH-dataportal.worktrees\<branch>`, on :8082), and `Get-Process hugo | Stop-Process` ends it too.
 
+**Don't edit `content/` with `sed -i` while a server is running.** `sed` writes its temp copy, named sed plus six random characters, beside the file, inside the watched tree, so Hugo builds it as a page: the rebuild fails with an unrelated template's error (`error calling Resize: this method is only available for image resources`) and pages answer 500. Edit with the `Edit` tool or a Python write `[2026-12-18]`.
+
 ### Site characterization
 
 ```bash
