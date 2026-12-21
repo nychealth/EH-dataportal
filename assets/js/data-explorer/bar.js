@@ -716,7 +716,7 @@ const renderBar = (
 
     // ----- render & map-hover interop ----- //
 
-    return vegaEmbed("#barHolder", vegaSpec, {
+    return embedChart("#barHolder", vegaSpec, {
         renderer: "svg",
 
         actions: false
@@ -732,6 +732,10 @@ const renderBar = (
         window.myVegaView = result.view; // store the vega view globally
         registerBarTabResizeHandler();
         scheduleBarViewResize();
+
+        // A reused chart already carries the listeners below; adding them again would double them.
+
+        if (result.reused) return;
 
         // Mirror bar hover into the map. Which map type is behind the contract, and which
         // geography is currently highlighted, are both the map's business — see map.js's
