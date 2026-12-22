@@ -61,7 +61,7 @@ Almost 3 in 10 of New Yorkers — 28% — experience three or more forms of ener
     <div class="card card-left-border shadow-sm mb-2">
       <div class="card-body">
       <p class="card-text"> “The highest [bill] I've gotten is $570. With that and my rent, that's pretty much where my income goes….I take off [in] the summer and go somewhere else, so I don't pay as much.”<br><br>
-      <strong><em>- Woman from the Bronx in her 30</em></strong></p>
+      <strong><em>- Woman from the Bronx in her 30s</em></strong></p>
       </div>
     </div>
 </div>
