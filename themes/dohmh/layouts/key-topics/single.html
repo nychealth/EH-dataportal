@@ -148,9 +148,8 @@
                                     {{- if .Params.image -}}
                                         {{ $src := .Resources.GetMatch .Params.image }}
                                         {{- if $src -}}
-                                            {{ $image := $src.Resize "740x" }}
                                             <a href="{{ .RelPermalink }}" aria-label="{{ .Title | plainify }}">
-                                                <div style="width:100%; height:200px; background-image: url({{ $image.RelPermalink }}); background-size:cover"></div>
+                                                {{ partial "card-image.html" (dict "src" $src "height" 200) }}
                                             </a>
                                         {{- else -}}
                                             <a href="{{ .RelPermalink }}" aria-label="{{ .Title | plainify }}">
