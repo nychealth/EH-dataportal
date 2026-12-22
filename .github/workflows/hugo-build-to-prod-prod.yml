@@ -10,7 +10,7 @@ on:
       - closed
   workflow_dispatch:
 
-# Read-only by default; the build job asks for write itself, to push builds/prod-prod.
+# Read-only: the publish step pushes builds/prod-prod with a deploy key, not this token.
 
 permissions:
   contents: read
@@ -33,9 +33,6 @@ jobs:
     # only run the action if the PR was merged, or it was manually triggered
 
     if: github.event.pull_request.merged == true || github.event_name == 'workflow_dispatch'
-
-    permissions:
-      contents: write
 
     # wait for other triggered jobs to finish before running this
 
@@ -143,7 +140,10 @@ jobs:
         uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4.1.0
         with:
           full_commit_message: 'Build ${{ steps.last_commit.outputs.last_hash }} ("${{ steps.last_commit.outputs.last_msg }}")'
-          github_token: ${{ secrets.GITHUB_TOKEN }}
+          # A deploy key, not GITHUB_TOKEN: only a deploy key can bypass a ruleset that
+          # restricts pushes to this branch. GitHub's API rejects its own Actions app as a
+          # bypass actor (2026-12-22, audit N-031).
+          deploy_key: ${{ secrets.PROD_PROD_DEPLOY_KEY }}
           publish_branch: builds/prod-prod
           publish_dir: ./docs/
           enable_jekyll: false
