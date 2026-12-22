@@ -104,9 +104,10 @@ job at 16:00 UTC that pushes straight to its `production` (`edheat2026_live.csv`
 | 2 | No force push or deletion on `builds/prod-prod` | EH-dataportal ruleset 30252348 | **DONE 2026-12-22** | same read-back |
 | 3 | No force push or deletion on EHDP-data `production` and `staging` | EHDP-data ruleset 30252350 | **DONE 2026-12-22** | same read-back |
 | 4 | Only a deploy key can push a restricted branch | TEST ruleset 30252481 on `builds/ruleset-test`; deploy key 174148106; secret `PROD_PROD_DEPLOY_KEY` | **DONE 2026-12-22** | The GitHub Actions app (15368) as bypass actor was rejected with a 422. With `DeployKey` as the only bypass, an admin's push was refused (GH013) and a push with the key landed (`ce361ad5c7`). The private key exists only in the secret |
-| 5 | `hugo-build-to-prod-prod.yml` publishes with the key | this branch | In progress | Test on a copy whose `publish_branch` is `builds/ruleset-test`. **Do not dispatch this branch's own copy as a test: it publishes to `builds/prod-prod`** |
-| 6 | Restrict updates on `builds/prod-prod` to deploy keys | add an `update` rule and a `DeployKey` bypass | BLOCKED on step 5 merged and one real build published with the key | |
-| 7 | Remove the test branch, then ruleset 30252481; close N-031 and N-121 in the audit | | Not started | |
+| 5 | `hugo-build-to-prod-prod.yml` publishes with the key | `7b11ed75d0`, merged by #1614 (`c0c74069ea`) | **DONE 2026-12-22** | A copy publishing to `builds/ruleset-test` with the key succeeded (run 51155765840), where `GITHUB_TOKEN` was refused (run 51152529378). The merge's own build published with the key: run 51158612600, `builds/prod-prod` @ `d2d153fe0b` |
+| 6 | Restrict updates on `builds/prod-prod` to deploy keys | EH-dataportal ruleset 30260326: an `update` rule with `DeployKey` as the only bypass | **DONE 2026-12-22** | `rules/branches/builds/prod-prod` lists `deletion`, `non_fast_forward` and `update`, and the ruleset reads `current_user_can_bypass: never` for an admin; no push was tried on the real branch |
+| 7 | Remove the test branches and ruleset 30252481; close N-031 and N-121 in the audit | *no commit* for the removals | **DONE 2026-12-22** | Both test branches and the ruleset are gone (`git ls-remote`, `gh api .../rulesets`) |
 
-Step 6 goes in its own ruleset: a bypass actor added to 30252348 would also let the key force-push.
+Step 6 is its own ruleset: a bypass actor added to 30252348 would also let the key force-push. Any
+write deploy key can bypass 30260326, so adding a second one to the repository widens it.
 To undo any of this, set the ruleset's `enforcement` to `disabled` in the repository settings.

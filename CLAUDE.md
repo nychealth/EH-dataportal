@@ -123,8 +123,8 @@ To skip a push whose code CI has already checked, such as a ledger commit, put `
 message. GitHub documents that this skips `push` and `pull_request` runs, that on a PR only the head
 commit's message counts, and that skipped checks stay Pending, which blocks a merge only where checks
 are required (docs.github.com, "Skipping workflow runs", read 2026-10-22). `production` requires
-none: its branch protection has no required status checks and there are no rulesets `[checked
-2026-10-22]`. It held on `029eb9fce4`, a PR head carrying the marker: 0 runs, where the push before
+none: neither its branch protection nor its rulesets name a status check `[checked
+2026-12-22]`. It held on `029eb9fce4`, a PR head carrying the marker: 0 runs, where the push before
 it (`cf9d58fc4d`) started both. **The marker also cancels the deploy build if that commit is still
 the PR's head when it merges**, because `hugo-build-to-prod-prod.yml` runs on `pull_request: closed`,
 which reads the same head commit. Push an ordinary commit after it before merging, or run
@@ -658,6 +658,8 @@ Available in markdown content files:
 One branch is auto-built by GitHub Actions on merge: `production` → `builds/prod-prod` (the deploy source — see below). The `build-to-dev-stage` → `builds/dev-stage` workflow was deleted on 2026-11-07, superseded by CloudCannon branch previews (readme-development.md, Branches).
 
 Branch from `production`, named `hotfix-[NAME]`, `content-[NAME]`, or `feature-[NAME]`, and merge to `production` to deploy. **Merging to `development` for testing is deprecated** — individual branches are staged in CloudCannon instead. The evidence was already in the repo when this line still said otherwise: `development` appears in no row of readme-development.md's branch table, and `hugo-build-to-dev-prod.yml` is marked "In use? No" in its workflow table `[corrected 2026-08-26]`. **A merge to `production` does not change the live site.** `builds/prod-prod` is the deploy source; the site goes live only through the team's own deploy to internal servers. The live server's `commit_hash.txt` names the deployed `builds/prod-prod` commit, and `.github/workflows/check-deploy.yml` emails when it trails the branch. EHDP-data, fetched at runtime, goes live as soon as it's pushed, so a data change that depends on a code change waits for the deploy, not the merge. Full workflow and environment tables: [readme-development.md](readme-development.md).
+
+**Both deploy branches carry rulesets, admins included** `[2026-12-22]`. `production` changes only through a PR (no approvals needed), and `builds/prod-prod` takes pushes only from a deploy key. A workflow step that pushes to either with `GITHUB_TOKEN` is refused, so test a publish change against a throwaway `builds/[branch]`. Ruleset ids and tests: [r8-ci-hardening-plan-2026-11-07.md](documents/r8-ci-hardening-plan-2026-11-07.md).
 
 **Stacked branches yes, GitHub's Stacked PRs feature no** (decided 2026-08-23). Cutting B from A's tip and C from B's is worth keeping; retarget each PR to `production` by hand as the one below it merges. Don't enable the GitHub feature: merging the bottom PR fires a server-side cascading rebase that force-pushes every branch above it, so the hashes those branches recorded in their own ledgers stop resolving. The cost and the 24-pair mapping are in [audit-backlog-production-2026-08-20.md](documents/audit-backlog-production-2026-08-20.md).
 
