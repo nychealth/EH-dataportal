@@ -88,3 +88,25 @@ Related, on another branch: DOMPurify 3.4.12 → 3.4.17 is PR #1552 (`hotfix-dom
 N-030's own case on GitHub: the audit commit's subject contains a double-quoted phrase. Push, then
 `gh workflow run hugo-build-any-branch.yml --ref feature-audit-r8-ci-hardening -f branch=feature-audit-r8-ci-hardening -f publish-branch=r8-ci-test -f environment=dev_stage`.
 Expected: success, and `builds/r8-ci-test`'s new commit and `git_last_msg` carry the quotes intact. Then `git push origin --delete builds/r8-ci-test`.
+
+## Branch rulesets (N-031, N-121), 2026-12-22
+
+Chris's decisions, 2026-12-22: block force pushes and deletion on the four branches with no bypass,
+admins included; require a PR with zero approvals into `production`; restrict pushes to
+`builds/prod-prod` to the publish workflow. No required status checks: the sweeps skip docs-only
+PRs, and a skipped required check blocks the merge. No PR rule on EHDP-data: `klane1` runs a daily
+job at 16:00 UTC that pushes straight to its `production` (`edheat2026_live.csv`, last push
+2026-10-01).
+
+| # | Step | Where | Status | Proof that ran |
+|---|---|---|---|---|
+| 1 | PR required, no force push or deletion on `production` | EH-dataportal ruleset 30252347 | **DONE 2026-12-22** | `gh api repos/nychealth/EH-dataportal/rules/branches/production` lists `deletion`, `non_fast_forward`, `pull_request`; no forbidden push was tried |
+| 2 | No force push or deletion on `builds/prod-prod` | EH-dataportal ruleset 30252348 | **DONE 2026-12-22** | same read-back |
+| 3 | No force push or deletion on EHDP-data `production` and `staging` | EHDP-data ruleset 30252350 | **DONE 2026-12-22** | same read-back |
+| 4 | Only a deploy key can push a restricted branch | TEST ruleset 30252481 on `builds/ruleset-test`; deploy key 174148106; secret `PROD_PROD_DEPLOY_KEY` | **DONE 2026-12-22** | The GitHub Actions app (15368) as bypass actor was rejected with a 422. With `DeployKey` as the only bypass, an admin's push was refused (GH013) and a push with the key landed (`ce361ad5c7`). The private key exists only in the secret |
+| 5 | `hugo-build-to-prod-prod.yml` publishes with the key | this branch | In progress | Test on a copy whose `publish_branch` is `builds/ruleset-test`. **Do not dispatch this branch's own copy as a test: it publishes to `builds/prod-prod`** |
+| 6 | Restrict updates on `builds/prod-prod` to deploy keys | add an `update` rule and a `DeployKey` bypass | BLOCKED on step 5 merged and one real build published with the key | |
+| 7 | Remove the test branch, then ruleset 30252481; close N-031 and N-121 in the audit | | Not started | |
+
+Step 6 goes in its own ruleset: a bypass actor added to 30252348 would also let the key force-push.
+To undo any of this, set the ruleset's `enforcement` to `disabled` in the repository settings.
