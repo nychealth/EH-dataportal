@@ -347,7 +347,7 @@
                 <p><a href="https://www.nyc.gov/assets/doh/downloads/pdf/eode/aqi-guidelines-general.pdf"><i class="fas fa-external-link-alt mr-1" aria-hidden="true"></i>What to do at different AQI levels</a></p>
             </div>
             <div class="col-md-3 mr-auto border-right">
-                <iframe class="my-2 float-left" title="Example 1" height="340" width="230" src="https://widget.airnow.gov/aq-dial-widget-primary-pollutant/?city=New%20York%20City&state=NY&country=USA&transparent=true" style="border: none; border-radius: 25px;"></iframe>
+                <iframe class="my-2 float-left" title="Example 1" loading="lazy" height="340" width="230" src="https://widget.airnow.gov/aq-dial-widget-primary-pollutant/?city=New%20York%20City&state=NY&country=USA&transparent=true" style="border: none; border-radius: 25px;"></iframe>
         </div>
         <div class="col-md-5 mx-auto">
             <h3>Community air quality programs</h3>
@@ -396,7 +396,7 @@
                 </button>
             </div>
             <div class="modal-body">
-                <div style="min-height:684px" id="datawrapper-vis-26bBi"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/26bBi/embed.js" charset="utf-8" data-target="#datawrapper-vis-26bBi"></script><noscript><img src="https://datawrapper.dwcdn.net/26bBi/full.png" alt="" /></noscript></div>
+                <div style="min-height:684px" id="datawrapper-vis-26bBi" data-lazy-embed-src="https://datawrapper.dwcdn.net/26bBi/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/26bBi/full.png" alt="" /></noscript></div>
             </div>
             <div class="modal-footer">
                 <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
@@ -525,6 +525,11 @@ fetch("https://raw.githubusercontent.com/nychealth/nyccas-data/refs/heads/main/R
 
 
 <!--bring in realtime JS -->
+{{- /*  drawWhenNear(), which realtime.js calls  */}}
+
+{{- $drawWhenNear := resources.Get "js/draw-when-near.js" | partial "short-fingerprint.html" }}
+<script src="{{ $drawWhenNear.RelPermalink }}" integrity="{{ $drawWhenNear.Data.Integrity }}"></script>
+
 <script type="text/javascript" src="js/realtime.js"></script>
 
 {{- end -}}

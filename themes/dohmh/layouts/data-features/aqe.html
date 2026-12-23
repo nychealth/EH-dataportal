@@ -9,8 +9,40 @@
     
     <div data-pagefind-weight="7.0">
 
-        <div class="sr-only">
-            <div style="min-height:1028px" id="datawrapper-vis-5axZx"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/5axZx/embed.js" charset="utf-8" data-target="#datawrapper-vis-5axZx"></script><noscript><img src="https://datawrapper.dwcdn.net/5axZx/full.png" alt="" /></noscript></div>
+        {{- /*  The page's data as a table for screen readers, from the CSV that aqe.js reads and
+                the page offers for download. Values are rounded as the page's cards round them.
+                Columns are read by position: NTACODE, BORO, BoroCode, NTA_NAME, PM_Avg,
+                PM_tertiles, NO2_Avg, NO2_tertiles, cook_tertiles, Building_emissions,
+                Industrial_tertiles, Traffic_tertiles  */}}
+
+        {{- $rows := .Resources.Get "aqe-nta.csv" | transform.Unmarshal }}
+
+        <div class="sr-only" data-pagefind-ignore="all">
+            <table>
+                <caption>Neighborhood air quality, and sources of emissions</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Neighborhood</th>
+                        <th scope="col">NTA Code</th>
+                        <th scope="col">Borough</th>
+                        <th scope="col">PM2.5 annual average (μg/m3)</th>
+                        <th scope="col">NO2 annual average (ppb)</th>
+                        <th scope="col">Commercial cooking (tertile)</th>
+                        <th scope="col">Building emissions (tertile)</th>
+                        <th scope="col">Industrial area (tertile)</th>
+                        <th scope="col">Traffic (tertile)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {{- range after 1 $rows }}
+                    <tr><th scope="row">{{ index . 3 }}</th><td>{{ index . 0 }}</td><td>{{ index . 1 }}</td>
+                        {{- with index . 4 }}<td>{{ printf "%.2f" (float .) }}</td>{{ else }}<td>No data</td>{{ end }}
+                        {{- with index . 6 }}<td>{{ printf "%.2f" (float .) }}</td>{{ else }}<td>No data</td>{{ end }}
+                        {{- range after 8 . }}<td>{{ . }}</td>{{ end -}}
+                    </tr>
+                    {{- end }}
+                </tbody>
+            </table>
         </div>
     </div>
     
@@ -59,7 +91,7 @@
                         meter, or μg/m<sup>3</sup>), but short-term concentrations sometimes exceed this threshold.</p>
 
                     <div class="row">
-                        <div class="col-md-6 col-sm-11">
+                        <div class="col-md-6 col-sm-11 aqe-bar-chart">
                             <div class="" style="width:100%;min-height:150px;" id="PMDestination">Chart</div>
                         </div>
 
@@ -106,7 +138,7 @@
                         concentrations sometimes exceed this threshold.</p>
 
                     <div class="row">
-                        <div class="col-md-6 col-sm-11">
+                        <div class="col-md-6 col-sm-11 aqe-bar-chart">
                             <div class="" style="width:100%;min-height:150px;" id="NODestination">Chart</div>
 
                         </div>
@@ -201,6 +233,12 @@
 
 
     <style>
+        /* The bar charts draw as the reader nears them, and come out taller than their own
+           150px boxes, which set the height of the bars. This holds the drawn height. */
+        .aqe-bar-chart {
+            min-height: 188px;
+        }
+
         .sourceBox {
             padding: 10px;
         }
@@ -243,6 +281,11 @@
 
 {{- partial "lib-d3.html" . }}
 {{- partial "lib-vega.html" . }}
+
+{{- /*  drawWhenNear(), which aqe.js calls  */}}
+
+{{- $drawWhenNear := resources.Get "js/draw-when-near.js" | partial "short-fingerprint.html" }}
+<script src="{{ $drawWhenNear.RelPermalink }}" integrity="{{ $drawWhenNear.Data.Integrity }}"></script>
 
 <!--This code uses the JS file specified in the page's frontmatter-->
 
