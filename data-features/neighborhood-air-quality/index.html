@@ -66,7 +66,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://a816-dohbesp.nyc.gov/IndicatorPublic/","name":"The Environment and Health Data Portal: Home page","position":1},{"@type":"ListItem","item":"https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/","name":"Data Features","position":2},{"@type":"ListItem","item":"https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/neighborhood-air-quality/","name":"Your Neighborhood's Air Quality","position":3}]}</script>
 <script src="/IndicatorPublic/node_modules/jquery/dist/jquery.min.9d6bd9b75ea55acc.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR&#43;8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="/IndicatorPublic/node_modules/@fortawesome/fontawesome-free/css/all.min.c2b5ea5c3ed56d7e.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck&#43;w&#43;/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous"/>
-<link rel="stylesheet" href="/IndicatorPublic/scss/theme.d361452aef43bf61ffbae43ac2f32747d2781c6664bad8d31eb534043ced7b8fea3ea8b709223dd1882d78eb304f3ba3998b704209b8a7603f332124df54e565.css" integrity="sha512-02FFKu9Dv2H/uuQ6wvMnR9J4HGZkutjTHrU0BDzte4/qPqi3CSI90YgteOswTzujmYtwQgm4p2A/MyEk31TlZQ==" />
+<link rel="stylesheet" href="/IndicatorPublic/scss/theme.cb01d54cc232cbe33565c31d2a0d4b8d62fbf1e07562315c5e8e7daa28906cf7b1507288ab1ba6c30f8006b28249534dd63d6bff595523eaf1a86641da6a758b.css" integrity="sha512-ywHVTMIyy&#43;M1ZcMdKg1LjWL78eB1YjFcXo59qiiQbPexUHKIqxumww&#43;ABrKCSVNN1j1r/1lVI&#43;rxqGZB2mp1iw==" />
 
 
 
@@ -520,8 +520,287 @@
     
     <div data-pagefind-weight="7.0">
 
-        <div class="sr-only">
-            <div style="min-height:1028px" id="datawrapper-vis-5axZx"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/5axZx/embed.js" charset="utf-8" data-target="#datawrapper-vis-5axZx"></script><noscript><img src="https://datawrapper.dwcdn.net/5axZx/full.png" alt="" /></noscript></div>
+        <div class="sr-only" data-pagefind-ignore="all">
+            <table>
+                <caption>Neighborhood air quality, and sources of emissions</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Neighborhood</th>
+                        <th scope="col">NTA Code</th>
+                        <th scope="col">Borough</th>
+                        <th scope="col">PM2.5 annual average (μg/m3)</th>
+                        <th scope="col">NO2 annual average (ppb)</th>
+                        <th scope="col">Commercial cooking (tertile)</th>
+                        <th scope="col">Building emissions (tertile)</th>
+                        <th scope="col">Industrial area (tertile)</th>
+                        <th scope="col">Traffic (tertile)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><th scope="row">Greenpoint</th><td>BK0101</td><td>Brooklyn</td><td>7.65</td><td>20.28</td><td>High</td><td>Medium</td><td>High</td><td>Low</td></tr>
+                    <tr><th scope="row">Williamsburg</th><td>BK0102</td><td>Brooklyn</td><td>6.70</td><td>15.30</td><td>High</td><td>High</td><td>High</td><td>High</td></tr>
+                    <tr><th scope="row">South Williamsburg</th><td>BK0103</td><td>Brooklyn</td><td>6.74</td><td>17.23</td><td>Low</td><td>High</td><td>High</td><td>High</td></tr>
+                    <tr><th scope="row">East Williamsburg</th><td>BK0104</td><td>Brooklyn</td><td>7.13</td><td>18.02</td><td>High</td><td>High</td><td>High</td><td>High</td></tr>
+                    <tr><th scope="row">Brooklyn Heights</th><td>BK0201</td><td>Brooklyn</td><td>7.02</td><td>19.82</td><td>High</td><td>High</td><td>Low</td><td>High</td></tr>
+                    <tr><th scope="row">Downtown Brooklyn-DUMBO-Boerum Hill</th><td>BK0202</td><td>Brooklyn</td><td>7.08</td><td>16.64</td><td>High</td><td>High</td><td>High</td><td>High</td></tr>
+                    <tr><th scope="row">Fort Greene</th><td>BK0203</td><td>Brooklyn</td><td>7.54</td><td>18.85</td><td>High</td><td>High</td><td>High</td><td>High</td></tr>
+                    <tr><th scope="row">Clinton Hill</th><td>BK0204</td><td>Brooklyn</td><td>7.36</td><td>19.32</td><td>High</td><td>High</td><td>High</td><td>High</td></tr>
+                    <tr><th scope="row">Brooklyn Navy Yard</th><td>BK0261</td><td>Brooklyn</td><td>6.88</td><td>17.36</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Bedford-Stuyvesant (West)</th><td>BK0301</td><td>Brooklyn</td><td>7.20</td><td>19.04</td><td>High</td><td>High</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">Bedford-Stuyvesant (East)</th><td>BK0302</td><td>Brooklyn</td><td>7.04</td><td>17.68</td><td>High</td><td>High</td><td>Medium</td><td>Medium</td></tr>
+                    <tr><th scope="row">Bushwick (West)</th><td>BK0401</td><td>Brooklyn</td><td>7.56</td><td>18.98</td><td>High</td><td>High</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">Bushwick (East)</th><td>BK0402</td><td>Brooklyn</td><td>6.84</td><td>17.20</td><td>High</td><td>Medium</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">The Evergreens Cemetery</th><td>BK0471</td><td>Brooklyn</td><td>6.83</td><td>17.68</td><td>Low</td><td>Low</td><td>Medium</td><td>Low</td></tr>
+                    <tr><th scope="row">Cypress Hills</th><td>BK0501</td><td>Brooklyn</td><td>6.81</td><td>16.87</td><td>Medium</td><td>Medium</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">East New York (North)</th><td>BK0502</td><td>Brooklyn</td><td>6.89</td><td>18.90</td><td>Medium</td><td>Medium</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">East New York-New Lots</th><td>BK0503</td><td>Brooklyn</td><td>7.39</td><td>21.60</td><td>Medium</td><td>Medium</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">Spring Creek-Starrett City</th><td>BK0504</td><td>Brooklyn</td><td>6.29</td><td>13.18</td><td>Low</td><td>Medium</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">East New York-City Line</th><td>BK0505</td><td>Brooklyn</td><td>6.24</td><td>14.60</td><td>Medium</td><td>Medium</td><td>Medium</td><td>Medium</td></tr>
+                    <tr><th scope="row">Highland Park-Cypress Hills Cemeteries (South)</th><td>BK0571</td><td>Brooklyn</td><td>6.38</td><td>15.07</td><td>Low</td><td>Medium</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Carroll Gardens-Cobble Hill-Gowanus-Red Hook</th><td>BK0601</td><td>Brooklyn</td><td>6.70</td><td>14.68</td><td>High</td><td>Medium</td><td>High</td><td>High</td></tr>
+                    <tr><th scope="row">Park Slope</th><td>BK0602</td><td>Brooklyn</td><td>6.80</td><td>15.69</td><td>High</td><td>High</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Windsor Terrace-South Slope</th><td>BK0701</td><td>Brooklyn</td><td>6.67</td><td>16.95</td><td>Medium</td><td>Medium</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Sunset Park (West)</th><td>BK0702</td><td>Brooklyn</td><td>7.76</td><td>24.32</td><td>High</td><td>High</td><td>High</td><td>High</td></tr>
+                    <tr><th scope="row">Sunset Park (Central)</th><td>BK0703</td><td>Brooklyn</td><td>7.59</td><td>21.85</td><td>High</td><td>Medium</td><td>High</td><td>Low</td></tr>
+                    <tr><th scope="row">Green-Wood Cemetery</th><td>BK0771</td><td>Brooklyn</td><td>6.80</td><td>15.87</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Prospect Heights</th><td>BK0801</td><td>Brooklyn</td><td>6.90</td><td>16.79</td><td>High</td><td>High</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Crown Heights (North)</th><td>BK0802</td><td>Brooklyn</td><td>6.67</td><td>15.78</td><td>High</td><td>High</td><td>High</td><td>High</td></tr>
+                    <tr><th scope="row">Lincoln Terrace Park</th><td>BK0891</td><td>Brooklyn</td><td>6.63</td><td>16.94</td><td>Low</td><td>Low</td><td>Low</td><td>Medium</td></tr>
+                    <tr><th scope="row">Crown Heights (South)</th><td>BK0901</td><td>Brooklyn</td><td>6.63</td><td>14.99</td><td>Medium</td><td>High</td><td>Medium</td><td>Medium</td></tr>
+                    <tr><th scope="row">Prospect Lefferts Gardens-Wingate</th><td>BK0902</td><td>Brooklyn</td><td>6.72</td><td>16.61</td><td>High</td><td>High</td><td>Medium</td><td>Medium</td></tr>
+                    <tr><th scope="row">Bay Ridge</th><td>BK1001</td><td>Brooklyn</td><td>6.74</td><td>20.19</td><td>High</td><td>Medium</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Dyker Heights</th><td>BK1002</td><td>Brooklyn</td><td>6.99</td><td>20.55</td><td>Medium</td><td>Medium</td><td>Medium</td><td>Medium</td></tr>
+                    <tr><th scope="row">Fort Hamilton</th><td>BK1061</td><td>Brooklyn</td><td>6.28</td><td>14.86</td><td>Low</td><td>Medium</td><td>Low</td><td>High</td></tr>
+                    <tr><th scope="row">Dyker Beach Park</th><td>BK1091</td><td>Brooklyn</td><td>6.28</td><td>15.70</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Bensonhurst</th><td>BK1101</td><td>Brooklyn</td><td>6.43</td><td>15.83</td><td>High</td><td>Medium</td><td>High</td><td>Low</td></tr>
+                    <tr><th scope="row">Bath Beach</th><td>BK1102</td><td>Brooklyn</td><td>6.27</td><td>14.91</td><td>Medium</td><td>Medium</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Gravesend (West)</th><td>BK1103</td><td>Brooklyn</td><td>6.16</td><td>13.56</td><td>High</td><td>Medium</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">Sunset Park (East)-Borough Park (West)</th><td>BK1201</td><td>Brooklyn</td><td>6.84</td><td>18.17</td><td>Medium</td><td>High</td><td>Medium</td><td>Medium</td></tr>
+                    <tr><th scope="row">Borough Park</th><td>BK1202</td><td>Brooklyn</td><td>6.72</td><td>18.21</td><td>High</td><td>Medium</td><td>High</td><td>Low</td></tr>
+                    <tr><th scope="row">Kensington</th><td>BK1203</td><td>Brooklyn</td><td>6.58</td><td>16.02</td><td>Medium</td><td>Medium</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Mapleton-Midwood (West)</th><td>BK1204</td><td>Brooklyn</td><td>6.67</td><td>15.82</td><td>Medium</td><td>Medium</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">Gravesend (South)</th><td>BK1301</td><td>Brooklyn</td><td>6.15</td><td>12.58</td><td>Medium</td><td>Medium</td><td>Medium</td><td>Medium</td></tr>
+                    <tr><th scope="row">Coney Island-Sea Gate</th><td>BK1302</td><td>Brooklyn</td><td>6.15</td><td>11.40</td><td>High</td><td>Medium</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">Brighton Beach</th><td>BK1303</td><td>Brooklyn</td><td>6.33</td><td>13.47</td><td>High</td><td>High</td><td>Low</td><td>Medium</td></tr>
+                    <tr><th scope="row">Calvert Vaux Park</th><td>BK1391</td><td>Brooklyn</td><td>6.16</td><td>12.06</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Flatbush</th><td>BK1401</td><td>Brooklyn</td><td>6.60</td><td>15.42</td><td>High</td><td>High</td><td>Medium</td><td>Medium</td></tr>
+                    <tr><th scope="row">Flatbush (West)-Ditmas Park-Parkville</th><td>BK1402</td><td>Brooklyn</td><td>6.53</td><td>16.75</td><td>High</td><td>Medium</td><td>Medium</td><td>Medium</td></tr>
+                    <tr><th scope="row">Midwood</th><td>BK1403</td><td>Brooklyn</td><td>6.49</td><td>15.99</td><td>Medium</td><td>Medium</td><td>Medium</td><td>Medium</td></tr>
+                    <tr><th scope="row">Gravesend (East)-Homecrest</th><td>BK1501</td><td>Brooklyn</td><td>6.42</td><td>15.26</td><td>High</td><td>Medium</td><td>Medium</td><td>Medium</td></tr>
+                    <tr><th scope="row">Madison</th><td>BK1502</td><td>Brooklyn</td><td>6.33</td><td>14.28</td><td>Medium</td><td>Medium</td><td>Low</td><td>Medium</td></tr>
+                    <tr><th scope="row">Sheepshead Bay-Manhattan Beach-Gerritsen Beach</th><td>BK1503</td><td>Brooklyn</td><td>6.57</td><td>16.09</td><td>High</td><td>Medium</td><td>Medium</td><td>Medium</td></tr>
+                    <tr><th scope="row">Ocean Hill</th><td>BK1601</td><td>Brooklyn</td><td>6.75</td><td>18.13</td><td>Medium</td><td>Medium</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Brownsville</th><td>BK1602</td><td>Brooklyn</td><td>6.56</td><td>17.46</td><td>Medium</td><td>High</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">East Flatbush-Erasmus</th><td>BK1701</td><td>Brooklyn</td><td>6.77</td><td>18.29</td><td>High</td><td>High</td><td>Medium</td><td>Medium</td></tr>
+                    <tr><th scope="row">East Flatbush-Farragut</th><td>BK1702</td><td>Brooklyn</td><td>6.51</td><td>16.06</td><td>Low</td><td>Medium</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">East Flatbush-Rugby</th><td>BK1703</td><td>Brooklyn</td><td>6.45</td><td>15.60</td><td>Medium</td><td>Medium</td><td>Medium</td><td>Medium</td></tr>
+                    <tr><th scope="row">East Flatbush-Remsen Village</th><td>BK1704</td><td>Brooklyn</td><td>6.64</td><td>15.82</td><td>Medium</td><td>Medium</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Holy Cross Cemetery</th><td>BK1771</td><td>Brooklyn</td><td>6.40</td><td>15.70</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Flatlands</th><td>BK1801</td><td>Brooklyn</td><td>6.46</td><td>15.89</td><td>Medium</td><td>Medium</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">Marine Park-Mill Basin-Bergen Beach</th><td>BK1802</td><td>Brooklyn</td><td>6.39</td><td>15.37</td><td>Medium</td><td>Medium</td><td>Medium</td><td>Low</td></tr>
+                    <tr><th scope="row">Canarsie</th><td>BK1803</td><td>Brooklyn</td><td>6.66</td><td>16.07</td><td>High</td><td>Medium</td><td>High</td><td>Low</td></tr>
+                    <tr><th scope="row">Marine Park-Plumb Island</th><td>BK1891</td><td>Brooklyn</td><td>6.18</td><td>11.77</td><td>Low</td><td>Low</td><td>Low</td><td>Medium</td></tr>
+                    <tr><th scope="row">McGuire Fields</th><td>BK1892</td><td>Brooklyn</td><td>6.25</td><td>11.68</td><td>Low</td><td>Low</td><td>Low</td><td>High</td></tr>
+                    <tr><th scope="row">Canarsie Park &amp; Pier</th><td>BK1893</td><td>Brooklyn</td><td>6.19</td><td>12.79</td><td>Low</td><td>Low</td><td>Low</td><td>High</td></tr>
+                    <tr><th scope="row">Prospect Park</th><td>BK5591</td><td>Brooklyn</td><td>6.61</td><td>17.28</td><td>Low</td><td>Low</td><td>Low</td><td>Medium</td></tr>
+                    <tr><th scope="row">Barren Island-Floyd Bennett Field</th><td>BK5691</td><td>Brooklyn</td><td>6.30</td><td>13.84</td><td>Low</td><td>Medium</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Jamaica Bay (West)</th><td>BK5692</td><td>Brooklyn</td><td>6.14</td><td>11.39</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Shirley Chisholm State Park</th><td>BK5693</td><td>Brooklyn</td><td>6.31</td><td>14.20</td><td>Low</td><td>Low</td><td>Low</td><td>Medium</td></tr>
+                    <tr><th scope="row">Mott Haven-Port Morris</th><td>BX0101</td><td>Bronx</td><td>7.11</td><td>17.57</td><td>Low</td><td>High</td><td>High</td><td>High</td></tr>
+                    <tr><th scope="row">Melrose</th><td>BX0102</td><td>Bronx</td><td>6.99</td><td>18.01</td><td>Low</td><td>High</td><td>Medium</td><td>Low</td></tr>
+                    <tr><th scope="row">Hunts Point</th><td>BX0201</td><td>Bronx</td><td>7.65</td><td>19.13</td><td>Medium</td><td>Medium</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">Longwood</th><td>BX0202</td><td>Bronx</td><td>7.91</td><td>22.09</td><td>Medium</td><td>High</td><td>High</td><td>Low</td></tr>
+                    <tr><th scope="row">North &amp; South Brother Islands</th><td>BX0291</td><td>Bronx</td><td>6.44</td><td>13.02</td><td>Low</td><td>Low</td><td>High</td><td>Low</td></tr>
+                    <tr><th scope="row">Morrisania</th><td>BX0301</td><td>Bronx</td><td>6.84</td><td>16.39</td><td>Medium</td><td>High</td><td>High</td><td>Low</td></tr>
+                    <tr><th scope="row">Claremont Village-Claremont (East)</th><td>BX0302</td><td>Bronx</td><td>7.05</td><td>16.95</td><td>Low</td><td>High</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">Crotona Park East</th><td>BX0303</td><td>Bronx</td><td>7.04</td><td>16.55</td><td>Medium</td><td>Medium</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">Crotona Park</th><td>BX0391</td><td>Bronx</td><td>7.15</td><td>16.25</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Concourse-Concourse Village</th><td>BX0401</td><td>Bronx</td><td>7.30</td><td>21.79</td><td>Medium</td><td>High</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">Highbridge</th><td>BX0402</td><td>Bronx</td><td>6.97</td><td>17.39</td><td>Low</td><td>High</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Mount Eden-Claremont (West)</th><td>BX0403</td><td>Bronx</td><td>6.86</td><td>17.92</td><td>Low</td><td>High</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Yankee Stadium-Macombs Dam Park</th><td>BX0491</td><td>Bronx</td><td>6.83</td><td>18.04</td><td>Low</td><td>Medium</td><td>Low</td><td>Medium</td></tr>
+                    <tr><th scope="row">Claremont Park</th><td>BX0492</td><td>Bronx</td><td>7.07</td><td>15.58</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">University Heights (South)-Morris Heights</th><td>BX0501</td><td>Bronx</td><td>7.75</td><td>26.00</td><td>Low</td><td>High</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Mount Hope</th><td>BX0502</td><td>Bronx</td><td>7.11</td><td>19.94</td><td>Low</td><td>High</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Fordham Heights</th><td>BX0503</td><td>Bronx</td><td>6.76</td><td>16.01</td><td>Medium</td><td>High</td><td>Medium</td><td>Low</td></tr>
+                    <tr><th scope="row">West Farms</th><td>BX0601</td><td>Bronx</td><td>6.98</td><td>19.17</td><td>Low</td><td>High</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Tremont</th><td>BX0602</td><td>Bronx</td><td>7.59</td><td>20.86</td><td>Medium</td><td>High</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Belmont</th><td>BX0603</td><td>Bronx</td><td>7.11</td><td>16.87</td><td>High</td><td>High</td><td>Medium</td><td>Medium</td></tr>
+                    <tr><th scope="row">University Heights (North)-Fordham</th><td>BX0701</td><td>Bronx</td><td>6.97</td><td>17.90</td><td>Medium</td><td>High</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Bedford Park</th><td>BX0702</td><td>Bronx</td><td>6.91</td><td>15.95</td><td>Medium</td><td>High</td><td>Medium</td><td>Low</td></tr>
+                    <tr><th scope="row">Norwood</th><td>BX0703</td><td>Bronx</td><td>6.80</td><td>15.75</td><td>Medium</td><td>High</td><td>Medium</td><td>Medium</td></tr>
+                    <tr><th scope="row">Kingsbridge Heights-Van Cortlandt Village</th><td>BX0801</td><td>Bronx</td><td>6.81</td><td>17.01</td><td>Low</td><td>High</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Kingsbridge-Marble Hill</th><td>BX0802</td><td>Bronx</td><td>6.73</td><td>14.02</td><td>Medium</td><td>High</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Riverdale-Spuyten Duyvil</th><td>BX0803</td><td>Bronx</td><td>6.70</td><td>14.25</td><td>High</td><td>Medium</td><td>Low</td><td>Medium</td></tr>
+                    <tr><th scope="row">Soundview-Bruckner-Bronx River</th><td>BX0901</td><td>Bronx</td><td>7.07</td><td>15.23</td><td>High</td><td>High</td><td>High</td><td>High</td></tr>
+                    <tr><th scope="row">Soundview-Clason Point</th><td>BX0902</td><td>Bronx</td><td>7.08</td><td>16.56</td><td>Low</td><td>Medium</td><td>Medium</td><td>Medium</td></tr>
+                    <tr><th scope="row">Castle Hill-Unionport</th><td>BX0903</td><td>Bronx</td><td>6.55</td><td>14.74</td><td>Medium</td><td>Medium</td><td>High</td><td>High</td></tr>
+                    <tr><th scope="row">Parkchester</th><td>BX0904</td><td>Bronx</td><td>7.23</td><td>16.36</td><td>Medium</td><td>High</td><td>Medium</td><td>Medium</td></tr>
+                    <tr><th scope="row">Soundview Park</th><td>BX0991</td><td>Bronx</td><td>7.07</td><td>15.43</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Westchester Square</th><td>BX1001</td><td>Bronx</td><td>7.12</td><td>17.20</td><td>Medium</td><td>Medium</td><td>High</td><td>Low</td></tr>
+                    <tr><th scope="row">Throgs Neck-Schuylerville</th><td>BX1002</td><td>Bronx</td><td>6.45</td><td>14.14</td><td>Medium</td><td>Low</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">Pelham Bay-Country Club-City Island</th><td>BX1003</td><td>Bronx</td><td>6.95</td><td>18.36</td><td>Medium</td><td>Medium</td><td>Medium</td><td>Low</td></tr>
+                    <tr><th scope="row">Co-op City</th><td>BX1004</td><td>Bronx</td><td>7.03</td><td>17.32</td><td>Medium</td><td>High</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Hart Island</th><td>BX1071</td><td>Bronx</td><td>6.56</td><td>11.62</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Ferry Point Park-St. Raymond Cemetery</th><td>BX1091</td><td>Bronx</td><td>6.43</td><td>14.60</td><td>Low</td><td>Low</td><td>Low</td><td>High</td></tr>
+                    <tr><th scope="row">Pelham Parkway-Van Nest</th><td>BX1101</td><td>Bronx</td><td>7.03</td><td>18.83</td><td>Medium</td><td>High</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">Morris Park</th><td>BX1102</td><td>Bronx</td><td>7.12</td><td>17.15</td><td>Medium</td><td>Medium</td><td>Medium</td><td>Low</td></tr>
+                    <tr><th scope="row">Pelham Gardens</th><td>BX1103</td><td>Bronx</td><td>6.73</td><td>14.64</td><td>Low</td><td>Medium</td><td>Medium</td><td>Low</td></tr>
+                    <tr><th scope="row">Allerton</th><td>BX1104</td><td>Bronx</td><td>6.86</td><td>14.78</td><td>Medium</td><td>High</td><td>Medium</td><td>Medium</td></tr>
+                    <tr><th scope="row">Hutchinson Metro Center</th><td>BX1161</td><td>Bronx</td><td>7.05</td><td>15.85</td><td>Low</td><td>Medium</td><td>High</td><td>High</td></tr>
+                    <tr><th scope="row">Williamsbridge-Olinville</th><td>BX1201</td><td>Bronx</td><td>6.92</td><td>15.10</td><td>Medium</td><td>Medium</td><td>Medium</td><td>Medium</td></tr>
+                    <tr><th scope="row">Eastchester-Edenwald-Baychester</th><td>BX1202</td><td>Bronx</td><td>6.76</td><td>14.98</td><td>Medium</td><td>Medium</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">Wakefield-Woodlawn</th><td>BX1203</td><td>Bronx</td><td>6.71</td><td>14.75</td><td>Medium</td><td>Medium</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">Woodlawn Cemetery</th><td>BX1271</td><td>Bronx</td><td>6.78</td><td>14.49</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Van Cortlandt Park</th><td>BX2691</td><td>Bronx</td><td>6.99</td><td>16.48</td><td>Low</td><td>Low</td><td>Low</td><td>High</td></tr>
+                    <tr><th scope="row">Bronx Park</th><td>BX2791</td><td>Bronx</td><td>6.76</td><td>14.69</td><td>Low</td><td>Low</td><td>Low</td><td>High</td></tr>
+                    <tr><th scope="row">Pelham Bay Park</th><td>BX2891</td><td>Bronx</td><td>6.95</td><td>17.45</td><td>Low</td><td>Low</td><td>Low</td><td>Medium</td></tr>
+                    <tr><th scope="row">Financial District-Battery Park City</th><td>MN0101</td><td>Manhattan</td><td>6.77</td><td>18.28</td><td>High</td><td>High</td><td>Low</td><td>High</td></tr>
+                    <tr><th scope="row">Tribeca-Civic Center</th><td>MN0102</td><td>Manhattan</td><td>7.28</td><td>23.05</td><td>High</td><td>High</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">The Battery-Governors Island-Ellis Island-Liberty Island</th><td>MN0191</td><td>Manhattan</td><td>6.30</td><td>16.16</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">SoHo-Little Italy-Hudson Square</th><td>MN0201</td><td>Manhattan</td><td>7.89</td><td>22.50</td><td>High</td><td>High</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Greenwich Village</th><td>MN0202</td><td>Manhattan</td><td>8.16</td><td>22.16</td><td>High</td><td>High</td><td>Low</td><td>Medium</td></tr>
+                    <tr><th scope="row">West Village</th><td>MN0203</td><td>Manhattan</td><td>7.10</td><td>18.55</td><td>High</td><td>High</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Chinatown-Two Bridges</th><td>MN0301</td><td>Manhattan</td><td>7.31</td><td>22.27</td><td>High</td><td>High</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Lower East Side</th><td>MN0302</td><td>Manhattan</td><td>7.17</td><td>18.41</td><td>High</td><td>High</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">East Village</th><td>MN0303</td><td>Manhattan</td><td>8.31</td><td>21.56</td><td>High</td><td>High</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Chelsea-Hudson Yards</th><td>MN0401</td><td>Manhattan</td><td>8.45</td><td>22.54</td><td>High</td><td>High</td><td>High</td><td>High</td></tr>
+                    <tr><th scope="row">Hell&#39;s Kitchen</th><td>MN0402</td><td>Manhattan</td><td>8.18</td><td>26.07</td><td>High</td><td>High</td><td>High</td><td>High</td></tr>
+                    <tr><th scope="row">Midtown South-Flatiron-Union Square</th><td>MN0501</td><td>Manhattan</td><td>8.30</td><td>24.59</td><td>High</td><td>High</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Midtown-Times Square</th><td>MN0502</td><td>Manhattan</td><td>8.61</td><td>26.75</td><td>High</td><td>High</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Stuyvesant Town-Peter Cooper Village</th><td>MN0601</td><td>Manhattan</td><td>7.34</td><td>17.66</td><td>Low</td><td>Low</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Gramercy</th><td>MN0602</td><td>Manhattan</td><td>7.99</td><td>21.29</td><td>High</td><td>High</td><td>Low</td><td>Medium</td></tr>
+                    <tr><th scope="row">Murray Hill-Kips Bay</th><td>MN0603</td><td>Manhattan</td><td>7.84</td><td>21.81</td><td>High</td><td>High</td><td>Low</td><td>High</td></tr>
+                    <tr><th scope="row">East Midtown-Turtle Bay</th><td>MN0604</td><td>Manhattan</td><td>8.24</td><td>28.71</td><td>High</td><td>High</td><td>Low</td><td>High</td></tr>
+                    <tr><th scope="row">United Nations</th><td>MN0661</td><td>Manhattan</td><td>7.18</td><td>21.60</td><td>Low</td><td>High</td><td>Low</td><td>High</td></tr>
+                    <tr><th scope="row">Upper West Side-Lincoln Square</th><td>MN0701</td><td>Manhattan</td><td>6.84</td><td>16.99</td><td>High</td><td>High</td><td>Low</td><td>High</td></tr>
+                    <tr><th scope="row">Upper West Side (Central)</th><td>MN0702</td><td>Manhattan</td><td>6.81</td><td>18.03</td><td>High</td><td>High</td><td>Low</td><td>High</td></tr>
+                    <tr><th scope="row">Upper West Side-Manhattan Valley</th><td>MN0703</td><td>Manhattan</td><td>6.79</td><td>16.68</td><td>Medium</td><td>High</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Upper East Side-Lenox Hill-Roosevelt Island</th><td>MN0801</td><td>Manhattan</td><td>6.95</td><td>16.13</td><td>High</td><td>High</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Upper East Side-Carnegie Hill</th><td>MN0802</td><td>Manhattan</td><td>7.64</td><td>24.11</td><td>High</td><td>High</td><td>Low</td><td>Medium</td></tr>
+                    <tr><th scope="row">Upper East Side-Yorkville</th><td>MN0803</td><td>Manhattan</td><td>7.01</td><td>19.92</td><td>High</td><td>High</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Morningside Heights</th><td>MN0901</td><td>Manhattan</td><td>6.80</td><td>15.76</td><td>Medium</td><td>High</td><td>Low</td><td>High</td></tr>
+                    <tr><th scope="row">Manhattanville-West Harlem</th><td>MN0902</td><td>Manhattan</td><td>6.98</td><td>17.49</td><td>Medium</td><td>High</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Hamilton Heights-Sugar Hill</th><td>MN0903</td><td>Manhattan</td><td>7.13</td><td>16.97</td><td>High</td><td>High</td><td>Low</td><td>High</td></tr>
+                    <tr><th scope="row">Harlem (South)</th><td>MN1001</td><td>Manhattan</td><td>6.87</td><td>17.21</td><td>High</td><td>High</td><td>Low</td><td>Medium</td></tr>
+                    <tr><th scope="row">Harlem (North)</th><td>MN1002</td><td>Manhattan</td><td>6.95</td><td>16.25</td><td>High</td><td>High</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">East Harlem (South)</th><td>MN1101</td><td>Manhattan</td><td>6.88</td><td>17.52</td><td>High</td><td>High</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">East Harlem (North)</th><td>MN1102</td><td>Manhattan</td><td>6.96</td><td>16.31</td><td>High</td><td>High</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Randall&#39;s Island</th><td>MN1191</td><td>Manhattan</td><td>7.04</td><td>17.72</td><td>Low</td><td>Low</td><td>High</td><td>High</td></tr>
+                    <tr><th scope="row">Washington Heights (South)</th><td>MN1201</td><td>Manhattan</td><td>6.86</td><td>17.97</td><td>High</td><td>High</td><td>Low</td><td>High</td></tr>
+                    <tr><th scope="row">Washington Heights (North)</th><td>MN1202</td><td>Manhattan</td><td>8.21</td><td>26.67</td><td>High</td><td>High</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Inwood</th><td>MN1203</td><td>Manhattan</td><td>6.99</td><td>16.51</td><td>High</td><td>High</td><td>Medium</td><td>Medium</td></tr>
+                    <tr><th scope="row">Highbridge Park</th><td>MN1291</td><td>Manhattan</td><td>6.87</td><td>16.29</td><td>Low</td><td>Low</td><td>Low</td><td>High</td></tr>
+                    <tr><th scope="row">Inwood Hill Park</th><td>MN1292</td><td>Manhattan</td><td>6.87</td><td>14.79</td><td>Low</td><td>Low</td><td>Low</td><td>Medium</td></tr>
+                    <tr><th scope="row">Central Park</th><td>MN6491</td><td>Manhattan</td><td>7.80</td><td>24.90</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Astoria (North)-Ditmars-Steinway</th><td>QN0101</td><td>Queens</td><td>7.26</td><td>21.39</td><td>High</td><td>Medium</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">Old Astoria-Hallets Point</th><td>QN0102</td><td>Queens</td><td>7.06</td><td>18.06</td><td>Low</td><td>High</td><td>High</td><td>Low</td></tr>
+                    <tr><th scope="row">Astoria (Central)</th><td>QN0103</td><td>Queens</td><td>7.44</td><td>18.24</td><td>High</td><td>High</td><td>Medium</td><td>Low</td></tr>
+                    <tr><th scope="row">Astoria (East)-Woodside (North)</th><td>QN0104</td><td>Queens</td><td>7.45</td><td>18.96</td><td>High</td><td>Medium</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">Queensbridge-Ravenswood-Dutch Kills</th><td>QN0105</td><td>Queens</td><td>7.22</td><td>18.50</td><td>High</td><td>High</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">Rikers Island</th><td>QN0151</td><td>Bronx</td><td>6.43</td><td>14.26</td><td>Low</td><td>High</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Sunnyside Yards (North)</th><td>QN0161</td><td>Queens</td><td>7.39</td><td>17.98</td><td>Low</td><td>Medium</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">St. Michael&#39;s Cemetery</th><td>QN0171</td><td>Queens</td><td>7.31</td><td>21.29</td><td>Low</td><td>Low</td><td>High</td><td>Low</td></tr>
+                    <tr><th scope="row">Astoria Park</th><td>QN0191</td><td>Queens</td><td>6.87</td><td>17.97</td><td>Low</td><td>Low</td><td>Low</td><td>High</td></tr>
+                    <tr><th scope="row">Long Island City-Hunters Point</th><td>QN0201</td><td>Queens</td><td>7.14</td><td>17.47</td><td>High</td><td>High</td><td>High</td><td>High</td></tr>
+                    <tr><th scope="row">Sunnyside</th><td>QN0202</td><td>Queens</td><td>7.65</td><td>18.76</td><td>High</td><td>Medium</td><td>High</td><td>High</td></tr>
+                    <tr><th scope="row">Woodside</th><td>QN0203</td><td>Queens</td><td>6.97</td><td>19.00</td><td>High</td><td>Medium</td><td>High</td><td>High</td></tr>
+                    <tr><th scope="row">Sunnyside Yards (South)</th><td>QN0261</td><td>Queens</td><td>7.59</td><td>19.94</td><td>Low</td><td>Low</td><td>High</td><td>Low</td></tr>
+                    <tr><th scope="row">Calvary &amp; Mount Zion Cemeteries</th><td>QN0271</td><td>Queens</td><td>7.98</td><td>24.16</td><td>Low</td><td>Low</td><td>High</td><td>High</td></tr>
+                    <tr><th scope="row">Jackson Heights</th><td>QN0301</td><td>Queens</td><td>7.40</td><td>20.76</td><td>High</td><td>High</td><td>Low</td><td>Medium</td></tr>
+                    <tr><th scope="row">East Elmhurst</th><td>QN0302</td><td>Queens</td><td>6.60</td><td>16.25</td><td>Medium</td><td>Medium</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">North Corona</th><td>QN0303</td><td>Queens</td><td>7.03</td><td>16.10</td><td>Medium</td><td>Medium</td><td>Medium</td><td>Medium</td></tr>
+                    <tr><th scope="row">Elmhurst</th><td>QN0401</td><td>Queens</td><td>7.11</td><td>22.05</td><td>High</td><td>High</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">Corona</th><td>QN0402</td><td>Queens</td><td>6.93</td><td>21.09</td><td>High</td><td>High</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">Maspeth</th><td>QN0501</td><td>Queens</td><td>7.85</td><td>19.27</td><td>Medium</td><td>Medium</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">Ridgewood</th><td>QN0502</td><td>Queens</td><td>7.94</td><td>20.77</td><td>High</td><td>Medium</td><td>High</td><td>Low</td></tr>
+                    <tr><th scope="row">Glendale</th><td>QN0503</td><td>Queens</td><td>7.11</td><td>18.37</td><td>Medium</td><td>Medium</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">Middle Village</th><td>QN0504</td><td>Queens</td><td>6.50</td><td>15.66</td><td>Medium</td><td>Medium</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">Mount Olivet &amp; All Faiths Cemeteries</th><td>QN0571</td><td>Queens</td><td>6.72</td><td>17.87</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Middle Village Cemetery</th><td>QN0572</td><td>Queens</td><td>7.06</td><td>18.11</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">St. John Cemetery</th><td>QN0573</td><td>Queens</td><td>7.32</td><td>20.24</td><td>Low</td><td>Low</td><td>Low</td><td>Medium</td></tr>
+                    <tr><th scope="row">Highland Park-Cypress Hills Cemeteries (North)</th><td>QN0574</td><td>Queens</td><td>6.65</td><td>15.00</td><td>Low</td><td>Low</td><td>Low</td><td>High</td></tr>
+                    <tr><th scope="row">Rego Park</th><td>QN0601</td><td>Queens</td><td>6.50</td><td>16.68</td><td>Medium</td><td>Medium</td><td>Low</td><td>High</td></tr>
+                    <tr><th scope="row">Forest Hills</th><td>QN0602</td><td>Queens</td><td>6.74</td><td>16.84</td><td>High</td><td>High</td><td>Low</td><td>Medium</td></tr>
+                    <tr><th scope="row">College Point</th><td>QN0701</td><td>Queens</td><td>6.59</td><td>14.63</td><td>Medium</td><td>Medium</td><td>High</td><td>Low</td></tr>
+                    <tr><th scope="row">Whitestone-Beechhurst</th><td>QN0702</td><td>Queens</td><td>6.52</td><td>16.13</td><td>Medium</td><td>Low</td><td>High</td><td>Low</td></tr>
+                    <tr><th scope="row">Bay Terrace-Clearview</th><td>QN0703</td><td>Queens</td><td>6.40</td><td>13.90</td><td>Medium</td><td>Medium</td><td>Low</td><td>Medium</td></tr>
+                    <tr><th scope="row">Murray Hill-Broadway Flushing</th><td>QN0704</td><td>Queens</td><td>6.99</td><td>15.62</td><td>High</td><td>Medium</td><td>Medium</td><td>Low</td></tr>
+                    <tr><th scope="row">East Flushing</th><td>QN0705</td><td>Queens</td><td>6.47</td><td>14.65</td><td>Medium</td><td>Medium</td><td>Medium</td><td>Low</td></tr>
+                    <tr><th scope="row">Queensboro Hill</th><td>QN0706</td><td>Queens</td><td>6.97</td><td>20.06</td><td>Low</td><td>Medium</td><td>Low</td><td>High</td></tr>
+                    <tr><th scope="row">Flushing-Willets Point</th><td>QN0707</td><td>Queens</td><td>7.30</td><td>20.17</td><td>High</td><td>High</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">Fort Totten</th><td>QN0761</td><td>Queens</td><td>6.48</td><td>13.83</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Kissena Park</th><td>QN0791</td><td>Queens</td><td>6.40</td><td>14.07</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Kew Gardens Hills</th><td>QN0801</td><td>Queens</td><td>6.61</td><td>17.29</td><td>Medium</td><td>Medium</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Pomonok-Electchester-Hillcrest</th><td>QN0802</td><td>Queens</td><td>6.54</td><td>16.04</td><td>Medium</td><td>Medium</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Fresh Meadows-Utopia</th><td>QN0803</td><td>Queens</td><td>6.35</td><td>14.20</td><td>Medium</td><td>Low</td><td>Medium</td><td>Medium</td></tr>
+                    <tr><th scope="row">Jamaica Estates-Holliswood</th><td>QN0804</td><td>Queens</td><td>6.56</td><td>15.01</td><td>Low</td><td>Medium</td><td>Low</td><td>High</td></tr>
+                    <tr><th scope="row">Jamaica Hills-Briarwood</th><td>QN0805</td><td>Queens</td><td>6.72</td><td>19.61</td><td>Medium</td><td>Medium</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Mount Hebron &amp; Cedar Grove Cemeteries</th><td>QN0871</td><td>Queens</td><td>6.55</td><td>16.85</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Cunningham Park</th><td>QN0891</td><td>Queens</td><td>6.43</td><td>15.22</td><td>Low</td><td>Low</td><td>Low</td><td>High</td></tr>
+                    <tr><th scope="row">Kew Gardens</th><td>QN0901</td><td>Queens</td><td>6.56</td><td>14.88</td><td>Medium</td><td>Medium</td><td>Medium</td><td>High</td></tr>
+                    <tr><th scope="row">Richmond Hill</th><td>QN0902</td><td>Queens</td><td>6.77</td><td>16.68</td><td>High</td><td>Medium</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">South Richmond Hill</th><td>QN0903</td><td>Queens</td><td>6.63</td><td>14.88</td><td>Medium</td><td>Medium</td><td>Medium</td><td>Low</td></tr>
+                    <tr><th scope="row">Ozone Park (North)</th><td>QN0904</td><td>Queens</td><td>7.17</td><td>19.89</td><td>Low</td><td>Medium</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">Woodhaven</th><td>QN0905</td><td>Queens</td><td>7.19</td><td>20.56</td><td>Medium</td><td>Medium</td><td>Medium</td><td>Low</td></tr>
+                    <tr><th scope="row">South Ozone Park</th><td>QN1001</td><td>Queens</td><td>6.27</td><td>14.44</td><td>High</td><td>Low</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">Ozone Park</th><td>QN1002</td><td>Queens</td><td>6.38</td><td>15.27</td><td>Medium</td><td>Low</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">Howard Beach-Lindenwood</th><td>QN1003</td><td>Queens</td><td>6.20</td><td>14.03</td><td>Medium</td><td>Low</td><td>Low</td><td>Medium</td></tr>
+                    <tr><th scope="row">Spring Creek Park</th><td>QN1091</td><td>Queens</td><td>6.18</td><td>12.44</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Auburndale</th><td>QN1101</td><td>Queens</td><td>6.78</td><td>16.79</td><td>Medium</td><td>Low</td><td>Medium</td><td>Medium</td></tr>
+                    <tr><th scope="row">Bayside</th><td>QN1102</td><td>Queens</td><td>6.94</td><td>20.98</td><td>High</td><td>Medium</td><td>Medium</td><td>Medium</td></tr>
+                    <tr><th scope="row">Douglaston-Little Neck</th><td>QN1103</td><td>Queens</td><td>6.37</td><td>14.34</td><td>Medium</td><td>Low</td><td>Medium</td><td>Medium</td></tr>
+                    <tr><th scope="row">Oakland Gardens-Hollis Hills</th><td>QN1104</td><td>Queens</td><td>6.44</td><td>15.96</td><td>High</td><td>Medium</td><td>Low</td><td>Medium</td></tr>
+                    <tr><th scope="row">Alley Pond Park</th><td>QN1191</td><td>Queens</td><td>6.36</td><td>13.86</td><td>Low</td><td>Low</td><td>Low</td><td>High</td></tr>
+                    <tr><th scope="row">Jamaica</th><td>QN1201</td><td>Queens</td><td>6.63</td><td>16.32</td><td>High</td><td>Medium</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">South Jamaica</th><td>QN1202</td><td>Queens</td><td>6.50</td><td>16.70</td><td>Medium</td><td>Medium</td><td>High</td><td>Low</td></tr>
+                    <tr><th scope="row">Baisley Park</th><td>QN1203</td><td>Queens</td><td>6.47</td><td>16.22</td><td>Medium</td><td>Low</td><td>Medium</td><td>Low</td></tr>
+                    <tr><th scope="row">Springfield Gardens (North)-Rochdale Village</th><td>QN1204</td><td>Queens</td><td>7.32</td><td>17.37</td><td>Low</td><td>High</td><td>High</td><td>Low</td></tr>
+                    <tr><th scope="row">St. Albans</th><td>QN1205</td><td>Queens</td><td>6.37</td><td>16.21</td><td>Medium</td><td>Low</td><td>High</td><td>Low</td></tr>
+                    <tr><th scope="row">Hollis</th><td>QN1206</td><td>Queens</td><td>7.02</td><td>17.58</td><td>Medium</td><td>Medium</td><td>Medium</td><td>Low</td></tr>
+                    <tr><th scope="row">Glen Oaks-Floral Park-New Hyde Park</th><td>QN1301</td><td>Queens</td><td>6.32</td><td>14.95</td><td>Medium</td><td>Medium</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Bellerose</th><td>QN1302</td><td>Queens</td><td>6.36</td><td>15.09</td><td>Medium</td><td>Low</td><td>Medium</td><td>Medium</td></tr>
+                    <tr><th scope="row">Queens Village</th><td>QN1303</td><td>Queens</td><td>6.33</td><td>15.37</td><td>Medium</td><td>Low</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">Cambria Heights</th><td>QN1304</td><td>Queens</td><td>6.24</td><td>15.19</td><td>Low</td><td>Low</td><td>Low</td><td>Medium</td></tr>
+                    <tr><th scope="row">Laurelton</th><td>QN1305</td><td>Queens</td><td>6.68</td><td>15.32</td><td>Medium</td><td>Low</td><td>High</td><td>Low</td></tr>
+                    <tr><th scope="row">Springfield Gardens (South)-Brookville</th><td>QN1306</td><td>Queens</td><td>7.65</td><td>20.84</td><td>Medium</td><td>Low</td><td>High</td><td>High</td></tr>
+                    <tr><th scope="row">Rosedale</th><td>QN1307</td><td>Queens</td><td>6.50</td><td>13.91</td><td>Low</td><td>Low</td><td>High</td><td>High</td></tr>
+                    <tr><th scope="row">Montefiore Cemetery</th><td>QN1371</td><td>Queens</td><td>6.19</td><td>13.98</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Far Rockaway-Bayswater</th><td>QN1401</td><td>Queens</td><td>6.22</td><td>9.07</td><td>Medium</td><td>Medium</td><td>Medium</td><td>Low</td></tr>
+                    <tr><th scope="row">Rockaway Beach-Arverne-Edgemere</th><td>QN1402</td><td>Queens</td><td>6.33</td><td>9.45</td><td>Medium</td><td>Medium</td><td>High</td><td>Low</td></tr>
+                    <tr><th scope="row">Breezy Point-Belle Harbor-Rockaway Park-Broad Channel</th><td>QN1403</td><td>Queens</td><td>6.04</td><td>10.03</td><td>Medium</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Rockaway Community Park</th><td>QN1491</td><td>Queens</td><td>6.05</td><td>8.75</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">LaGuardia Airport</th><td>QN8081</td><td>Queens</td><td>6.64</td><td>16.90</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Flushing Meadows-Corona Park</th><td>QN8191</td><td>Queens</td><td>6.62</td><td>16.76</td><td>Medium</td><td>Low</td><td>Low</td><td>High</td></tr>
+                    <tr><th scope="row">Forest Park</th><td>QN8291</td><td>Queens</td><td>6.47</td><td>15.29</td><td>Low</td><td>Low</td><td>Low</td><td>High</td></tr>
+                    <tr><th scope="row">John F. Kennedy International Airport</th><td>QN8381</td><td>Queens</td><td>6.18</td><td>11.92</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Jamaica Bay (East)</th><td>QN8491</td><td>Queens</td><td>6.06</td><td>7.72</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Jacob Riis Park-Fort Tilden-Breezy Point Tip</th><td>QN8492</td><td>Queens</td><td>6.02</td><td>8.80</td><td>Low</td><td>Medium</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">St. George-New Brighton</th><td>SI0101</td><td>Staten Island</td><td>6.27</td><td>17.41</td><td>Medium</td><td>Medium</td><td>Medium</td><td>Low</td></tr>
+                    <tr><th scope="row">Tompkinsville-Stapleton-Clifton-Fox Hills</th><td>SI0102</td><td>Staten Island</td><td>6.25</td><td>16.58</td><td>Medium</td><td>Medium</td><td>High</td><td>Low</td></tr>
+                    <tr><th scope="row">Rosebank-Shore Acres-Park Hill</th><td>SI0103</td><td>Staten Island</td><td>6.66</td><td>20.68</td><td>Medium</td><td>Low</td><td>High</td><td>Medium</td></tr>
+                    <tr><th scope="row">West New Brighton-Silver Lake-Grymes Hill</th><td>SI0104</td><td>Staten Island</td><td>6.26</td><td>16.76</td><td>High</td><td>Low</td><td>High</td><td>Low</td></tr>
+                    <tr><th scope="row">Westerleigh-Castleton Corners</th><td>SI0105</td><td>Staten Island</td><td>6.57</td><td>17.12</td><td>Medium</td><td>Low</td><td>Low</td><td>Medium</td></tr>
+                    <tr><th scope="row">Port Richmond</th><td>SI0106</td><td>Staten Island</td><td>6.50</td><td>17.96</td><td>High</td><td>Medium</td><td>High</td><td>Low</td></tr>
+                    <tr><th scope="row">Mariner&#39;s Harbor-Arlington-Graniteville</th><td>SI0107</td><td>Staten Island</td><td>6.47</td><td>16.19</td><td>Medium</td><td>Low</td><td>High</td><td>Low</td></tr>
+                    <tr><th scope="row">Snug Harbor</th><td>SI0191</td><td>Staten Island</td><td>6.28</td><td>17.25</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Grasmere-Arrochar-South Beach-Dongan Hills</th><td>SI0201</td><td>Staten Island</td><td>6.27</td><td>14.05</td><td>High</td><td>Low</td><td>Medium</td><td>Low</td></tr>
+                    <tr><th scope="row">New Dorp-Midland Beach</th><td>SI0202</td><td>Staten Island</td><td>6.19</td><td>11.12</td><td>High</td><td>Low</td><td>Medium</td><td>Low</td></tr>
+                    <tr><th scope="row">Todt Hill-Emerson Hill-Lighthouse Hill-Manor Heights</th><td>SI0203</td><td>Staten Island</td><td>6.25</td><td>10.60</td><td>Medium</td><td>Low</td><td>High</td><td>Low</td></tr>
+                    <tr><th scope="row">New Springville-Willowbrook-Bulls Head-Travis</th><td>SI0204</td><td>Staten Island</td><td>6.12</td><td>9.63</td><td>High</td><td>Low</td><td>High</td><td>Low</td></tr>
+                    <tr><th scope="row">Freshkills Park (North)</th><td>SI0291</td><td>Staten Island</td><td>6.11</td><td>9.75</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Oakwood-Richmondtown</th><td>SI0301</td><td>Staten Island</td><td>6.09</td><td>10.22</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Great Kills-Eltingville</th><td>SI0302</td><td>Staten Island</td><td>6.03</td><td>9.83</td><td>High</td><td>Low</td><td>Medium</td><td>Low</td></tr>
+                    <tr><th scope="row">Arden Heights-Rossville</th><td>SI0303</td><td>Staten Island</td><td>6.08</td><td>11.35</td><td>Low</td><td>Low</td><td>Medium</td><td>Low</td></tr>
+                    <tr><th scope="row">Annadale-Huguenot-Prince&#39;s Bay-Woodrow</th><td>SI0304</td><td>Staten Island</td><td>5.97</td><td>9.69</td><td>Medium</td><td>Low</td><td>Medium</td><td>Low</td></tr>
+                    <tr><th scope="row">Tottenville-Charleston</th><td>SI0305</td><td>Staten Island</td><td>5.95</td><td>10.64</td><td>High</td><td>Low</td><td>High</td><td>Low</td></tr>
+                    <tr><th scope="row">Freshkills Park (South)</th><td>SI0391</td><td>Staten Island</td><td>6.16</td><td>9.85</td><td>Low</td><td>Low</td><td>Medium</td><td>Low</td></tr>
+                    <tr><th scope="row">Fort Wadsworth</th><td>SI9561</td><td>Staten Island</td><td>6.31</td><td>14.52</td><td>Low</td><td>Low</td><td>Low</td><td>High</td></tr>
+                    <tr><th scope="row">Hoffman &amp; Swinburne Islands</th><td>SI9591</td><td>Staten Island</td><td>No data</td><td>No data</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Miller Field</th><td>SI9592</td><td>Staten Island</td><td>6.18</td><td>11.66</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                    <tr><th scope="row">Great Kills Park</th><td>SI9593</td><td>Staten Island</td><td>6.02</td><td>8.12</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td></tr>
+                </tbody>
+            </table>
         </div>
     </div>
     
@@ -570,7 +849,7 @@
                         meter, or μg/m<sup>3</sup>), but short-term concentrations sometimes exceed this threshold.</p>
 
                     <div class="row">
-                        <div class="col-md-6 col-sm-11">
+                        <div class="col-md-6 col-sm-11 aqe-bar-chart">
                             <div class="" style="width:100%;min-height:150px;" id="PMDestination">Chart</div>
                         </div>
 
@@ -617,7 +896,7 @@
                         concentrations sometimes exceed this threshold.</p>
 
                     <div class="row">
-                        <div class="col-md-6 col-sm-11">
+                        <div class="col-md-6 col-sm-11 aqe-bar-chart">
                             <div class="" style="width:100%;min-height:150px;" id="NODestination">Chart</div>
 
                         </div>
@@ -712,6 +991,11 @@
 
 
     <style>
+         
+        .aqe-bar-chart {
+            min-height: 188px;
+        }
+
         .sourceBox {
             padding: 10px;
         }
@@ -848,6 +1132,7 @@
 <script src="/IndicatorPublic/node_modules/d3/dist/d3.min.e8ba02e52482bcd1.js" integrity="sha512-vc58qvvBdrDR4etbxMdlTt4GBQk1qjvyORR2nrsPsFPyrs&#43;/u5c3&#43;1Ct6upOgdZoIl7eq6k3a1UPDSNAQi/32A=="></script>
 <script src="/IndicatorPublic/js/lib-vega-bundle.7bffeead9d7ff2c7.js" integrity="sha512-82fs/ltAJzEZhVokTuXByj29e5hwgiHtObtyA9WdVVAW&#43;22LOx4Tnw9r3peJklc&#43;FniFTaG5s5UiSRCXIw/HCQ=="></script>
 
+<script src="/IndicatorPublic/js/draw-when-near.61d556cd8fdf7f99.js" integrity="sha512-tcGWzppP9hoUItV&#43;xC5HCyl/hD8LM68rar2uQNCBgaVapqzOmcNlMzCOgbXMlL2KIESjlq039/vxRk8PtUX2Rg=="></script>
 
 
 

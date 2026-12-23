@@ -100,30 +100,24 @@ function getStationsFromData() {
         
         if (i == 0 ) {
 
-            times = dt
-            .select('starttime','timeofday')
-            .dedupe('starttime')
-            .derive({ SiteName: aq.escape(stations[i])});
+            var stationTimes = times.derive({ SiteName: aq.escape(stations[i])});
             
             var thisStation = dt.filter(aq.escape(d => d.SiteName === stations[i]));      // for this station, get data
             thisStation = thisStation.select(aq.not('SiteName','Operator','timeofday'));  // drop the other cols but starttime and Value              
             
-            var thisStationFull = times.join_full(thisStation, 'starttime');             // join to times
+            var thisStationFull = stationTimes.join_full(thisStation, 'starttime');             // join to times
             
             dataWithNulls = thisStationFull; // sets up initial table
             
         } else {
 
-            times = dt
-            .select('starttime','timeofday')
-            .dedupe('starttime')
-            .derive({ SiteName: aq.escape(stations[i])});
+            var stationTimes = times.derive({ SiteName: aq.escape(stations[i])});
             
             
             var thisStation = dt.filter(aq.escape(d => d.SiteName === stations[i]));      // for this station, get data
             thisStation = thisStation.select(aq.not('SiteName','Operator','timeofday'));  // drop the other cols but starttime and Value              
             
-            var thisStationFull = times.join_full(thisStation, 'starttime');             // join to times
+            var thisStationFull = stationTimes.join_full(thisStation, 'starttime');             // join to times
             
             // put thisStationFull into one table
 
@@ -747,7 +741,15 @@ function GetSortOrder(prop) {
 
 // ---- RENDER CHART SPEC ---- // 
 
-async function renderSpec(
+// Every draw goes through here, so the chart first draws when the reader nears it
+
+function renderSpec(data, site) {
+
+    drawWhenNear(document.getElementById('vis'), () => drawSpec(data, site));
+
+}
+
+async function drawSpec(
     data,
     site
 ) { 

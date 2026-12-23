@@ -9700,6 +9700,20 @@ ul.share-icons li > * .label {
 .geobullets:hover {
   text-decoration: none; }
 
+.data-index-table {
+  min-height: 776px; }
+
+.data-index-scroll {
+  clear: both;
+  height: 690px;
+  overflow: auto;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.3); }
+  .data-index-scroll thead th {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background-color: white; }
+
 .Citywide {
   color: black;
   background-color: #0057E764;
