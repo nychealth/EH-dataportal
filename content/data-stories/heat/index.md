@@ -30,6 +30,8 @@ related:
     url: "data-features/heat-syndrome/"
 ---
 
+<em>Updated heat mortality analyses and public health information are available in the annual <a href="{{< relURL >}}data-features/heat-report/">NYC Heat Mortality Report.</a></em>
+
 {{< updateflag data=`[
   {"src": "data-explorer/weather-related-illness/?id=2074", "text": "Heat stress: deaths"},
   {"src": "data-explorer/climate/?id=2185", "text": "Household air conditioning"}
@@ -45,7 +47,7 @@ At the NYC Health Department, we track heat stress deaths by reviewing causes of
 
 <div aria-hidden="true">
 <div class="wide my-4">
-<iframe title="Heat can be deadly" aria-label="Column Chart" id="datawrapper-chart-F8xiB" src="https://datawrapper.dwcdn.net/F8xiB/4/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="446" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();
+<iframe loading="lazy" title="Heat can be deadly" aria-label="Column Chart" id="datawrapper-chart-F8xiB" src="https://datawrapper.dwcdn.net/F8xiB/4/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="446" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();
 </script>
 </div>
 </div>
@@ -76,7 +78,7 @@ What prevents heat-related illness at home? Air conditioning. Of the records wit
 </div>
 <div aria-hidden="true">
 <div class="wide my-4">
-<iframe title="Air conditioning access varies by neighborhood." aria-label="Dot Plot" id="datawrapper-chart-z0BAM" src="https://datawrapper.dwcdn.net/z0BAM/4/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="1214" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();
+<iframe loading="lazy" title="Air conditioning access varies by neighborhood." aria-label="Dot Plot" id="datawrapper-chart-z0BAM" src="https://datawrapper.dwcdn.net/z0BAM/4/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="1214" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();
 </script>
 </div>
 </div>

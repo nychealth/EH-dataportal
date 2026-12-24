@@ -11,12 +11,12 @@ You will need the following things properly installed on your computer.
 - [Hugo](https://gohugo.io/) 
 
 With this repository cloned onto your machine, you can browse a local version of the site. In your local development environment, start the server by typing `hugo serve --environment development` into the terminal.
-- `hugo serve` starts the server - you can then browse the site at http://localhost:1313/EH-dataportal
+- `hugo serve` starts the server and prints the URL to browse the site at
 - `--environment development` specifies that it will serve the site for the development environment, using content from `/config/development/config.toml`
 
-You can browse the site at [http://localhost:1313/EH-dataportal](http://localhost:1313/EH-dataportal).
+The URL's path comes from the environment's `baseURL`, so the development environment serves at [http://localhost:1313/dev-prod/](http://localhost:1313/dev-prod/).
 
-To build the source code, simply enter the command `hugo`. This assembles the site’s files, building to `/docs` (this build-to destination can be specified in `config.toml`). 
+To build the source code, enter `hugo --environment prod_prod`. This assembles the site’s files, building to `/docs` (this build-to destination can be specified in `config.toml`). Always name the environment: a bare `hugo` builds Hugo's default environment, `production`, which gets the `noindex` tag and the development Google Analytics property (see the note on `production` vs `prod_prod` below). 
 
 More help is available by typing `hugo --help` in the terminal. You can also view help online at [Hugo's CLI docs page](https://gohugo.io/commands/hugo/).
 

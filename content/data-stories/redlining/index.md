@@ -46,7 +46,7 @@ The chart below shows the relationship between each neighborhood's poverty rate 
 
 </div>
 <div class="wide my-4">
-<iframe title="Race, poverty, and health are connected in NYC" aria-label="Scatter Plot" id="datawrapper-chart-KOI8H" src="//datawrapper.dwcdn.net/KOI8H/4/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="516" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();
+<iframe loading="lazy" title="Race, poverty, and health are connected in NYC" aria-label="Scatter Plot" id="datawrapper-chart-KOI8H" src="//datawrapper.dwcdn.net/KOI8H/4/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="516" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();
 </script>
 </div>
 <div class="sr-only">
@@ -94,7 +94,7 @@ The map below shows the extent of redlining in New York City.
 {{< rawhtml >}}
 
 <div class="py-0">
-<iframe title="Redlining in NYC" aria-label="Locator map" id="datawrapper-chart-dpI3S" src="https://datawrapper.dwcdn.net/dpI3S/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="691" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();
+<iframe loading="lazy" title="Redlining in NYC" aria-label="Locator map" id="datawrapper-chart-dpI3S" src="https://datawrapper.dwcdn.net/dpI3S/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="691" data-external="1"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();
 </script>
 </div>
 {{< /rawhtml >}}
@@ -178,7 +178,7 @@ Enormous areas of New York City were redlined. Explore the extent of HOLC's redl
     <div class="tab-pane fade show active" id="manhattan" role="tabpanel"
         aria-labelledby="manhattan-tab">
         <br>
-        <iframe title="Redlining in Manhattan" aria-label="Stacked Bars"
+        <iframe loading="lazy" title="Redlining in Manhattan" aria-label="Stacked Bars"
             id="datawrapper-chart-8RvsX" src="//datawrapper.dwcdn.net/8RvsX/4/"
             scrolling="no" frameborder="0"
             style="width: 0; min-width: 100% !important; border: none;"

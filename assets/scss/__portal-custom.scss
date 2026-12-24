@@ -1007,6 +1007,26 @@ input[type=range]:focus::-ms-fill-upper {
     text-decoration: none;
 }
 
+// The table's scroll box, and the height reserved for it before its rows arrive: the box
+// (690px) plus DataTables' search field (44px) and row count (42px).
+
+.data-index-table {
+    min-height: 776px;
+}
+.data-index-scroll {
+    clear: both;
+    height: 690px;
+    overflow: auto;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.3);
+
+    thead th {
+        position: sticky;
+        top: 0;
+        z-index: 1;
+        background-color: white;
+    }
+}
+
 
 // Citywide
 

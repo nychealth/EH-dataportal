@@ -1,0 +1,14 @@
+{{- /*
+    A listing card's image, lazy-loaded. Cards used to be a <div> with an inline
+    background-image, which the browser fetches at page load however far down the card sits, so
+    data-stories/ downloaded all 45 card images up front, 7.9 MB (audit N-129).
+
+    object-fit/object-position reproduce the old background crop exactly: background-size: cover
+    with no background-position anchors the image at its top left. alt is empty because the
+    enclosing link already carries the page title as its aria-label.
+
+    Context: dict "src" (an image resource) and "height" (the card's CSS px height).
+*/ -}}
+{{- $image := .src.Resize "740x webp q75" -}}
+<img src="{{ $image.RelPermalink }}" alt="" loading="lazy" decoding="async" width="{{ $image.Width }}" height="{{ $image.Height }}"
+    style="display: block; width: 100%; height: {{ .height }}px; object-fit: cover; object-position: left top;">

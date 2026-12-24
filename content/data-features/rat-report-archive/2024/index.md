@@ -72,7 +72,7 @@ The report summarizes data for the first three 6-month rounds (January 2023 - Ju
 
 <div class="border-top border-bottom my-4 py-2">
 <strong>Table 1: Surveyed Properties in the RMZs as of June 2024</strong>
-<div style="min-height:316px" id="datawrapper-vis-r7WzZ"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/r7WzZ/embed.js" charset="utf-8" data-target="#datawrapper-vis-r7WzZ"></script><noscript><img src="https://datawrapper.dwcdn.net/r7WzZ/full.png" alt="" /></noscript></div>
+<div style="min-height:316px" id="datawrapper-vis-r7WzZ" data-lazy-embed-src="https://datawrapper.dwcdn.net/r7WzZ/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/r7WzZ/full.png" alt="" /></noscript></div>
 </div>
 
 #### 1. The metrics the Department is using to measure the efficacy of rat mitigation in such zones, including a description of whether the department has seen improvement, as measured by such metrics, and, if so, how such improvement has been achieved.
@@ -104,18 +104,18 @@ Overall, in the first six months of 2024 in the four RMZ, 9,993 COTAs (24% of 41
 <button class="btn btn-sm btn-outline-primary table2Buttons" id="2-5" onclick="changeTable(2,5)">Totals</button>
 
    <div id="table-2-1" class="table2tables">
-      <div style="min-height:274px" id="datawrapper-vis-CKO04"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/CKO04/embed.js" charset="utf-8" data-target="#datawrapper-vis-CKO04"></script><noscript><img src="https://datawrapper.dwcdn.net/CKO04/full.png" alt="" /></noscript></div>
+      <div style="min-height:216px" id="datawrapper-vis-CKO04" data-lazy-embed-src="https://datawrapper.dwcdn.net/CKO04/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/CKO04/full.png" alt="" /></noscript></div>
    </div>
    <div id="table-2-2" class="table2tables hide">
-   		<div style="min-height:270px" id="datawrapper-vis-LUSo7"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/LUSo7/embed.js" charset="utf-8" data-target="#datawrapper-vis-LUSo7"></script><noscript><img src="https://datawrapper.dwcdn.net/LUSo7/full.png" alt="" /></noscript></div>
+   		<div style="min-height:216px" id="datawrapper-vis-LUSo7" data-lazy-embed-src="https://datawrapper.dwcdn.net/LUSo7/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/LUSo7/full.png" alt="" /></noscript></div>
 	</div>
    <div id="table-2-3" class="table2tables hide">
-   		<div style="min-height:270px" id="datawrapper-vis-IwkOp"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/IwkOp/embed.js" charset="utf-8" data-target="#datawrapper-vis-IwkOp"></script><noscript><img src="https://datawrapper.dwcdn.net/IwkOp/full.png" alt="" /></noscript></div></div>
+   		<div style="min-height:216px" id="datawrapper-vis-IwkOp" data-lazy-embed-src="https://datawrapper.dwcdn.net/IwkOp/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/IwkOp/full.png" alt="" /></noscript></div></div>
    	<div id="table-2-4" class="table2tables hide">
-		<div style="min-height:275px" id="datawrapper-vis-oY4ON"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/oY4ON/embed.js" charset="utf-8" data-target="#datawrapper-vis-oY4ON"></script><noscript><img src="https://datawrapper.dwcdn.net/oY4ON/full.png" alt="" /></noscript></div>
+		<div style="min-height:216px" id="datawrapper-vis-oY4ON" data-lazy-embed-src="https://datawrapper.dwcdn.net/oY4ON/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/oY4ON/full.png" alt="" /></noscript></div>
    </div>
     <div id="table-2-5" class="table2tables hide">
-		<div style="min-height:245px" id="datawrapper-vis-c4G1a"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/c4G1a/embed.js" charset="utf-8" data-target="#datawrapper-vis-c4G1a"></script><noscript><img src="https://datawrapper.dwcdn.net/c4G1a/full.png" alt="" /></noscript></div>
+		<div style="min-height:216px" id="datawrapper-vis-c4G1a" data-lazy-embed-src="https://datawrapper.dwcdn.net/c4G1a/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/c4G1a/full.png" alt="" /></noscript></div>
    </div>
 </div>
 <strong>II.&ensp;Summonses</strong>
@@ -136,18 +136,18 @@ Table 3 shows the total number of compliance inspections for each RMZ in a 6-mon
 
 <!-- TABLE 3 -->
    <div id="table-3-1" class="table3tables">
-      <div style="min-height:268px" id="datawrapper-vis-3ilvl"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/3ilvl/embed.js" charset="utf-8" data-target="#datawrapper-vis-3ilvl"></script><noscript><img src="https://datawrapper.dwcdn.net/3ilvl/full.png" alt="" /></noscript></div>
+      <div style="min-height:234px" id="datawrapper-vis-3ilvl" data-lazy-embed-src="https://datawrapper.dwcdn.net/3ilvl/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/3ilvl/full.png" alt="" /></noscript></div>
    </div>
 <div id="table-3-2" class="table3tables hide">
-   	<div style="min-height:268px" id="datawrapper-vis-gwes0"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/gwes0/embed.js" charset="utf-8" data-target="#datawrapper-vis-gwes0"></script><noscript><img src="https://datawrapper.dwcdn.net/gwes0/full.png" alt="" /></noscript></div>
+   	<div style="min-height:234px" id="datawrapper-vis-gwes0" data-lazy-embed-src="https://datawrapper.dwcdn.net/gwes0/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/gwes0/full.png" alt="" /></noscript></div>
    </div>
 <div id="table-3-3" class="table3tables hide">
-   	<div style="min-height:268px" id="datawrapper-vis-jPBqV"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/jPBqV/embed.js" charset="utf-8" data-target="#datawrapper-vis-jPBqV"></script><noscript><img src="https://datawrapper.dwcdn.net/jPBqV/full.png" alt="" /></noscript></div>
+   	<div style="min-height:234px" id="datawrapper-vis-jPBqV" data-lazy-embed-src="https://datawrapper.dwcdn.net/jPBqV/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/jPBqV/full.png" alt="" /></noscript></div>
    </div>
 <div id="table-3-4" class="table3tables hide">
-   	<div style="min-height:268px" id="datawrapper-vis-emPVr"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/emPVr/embed.js" charset="utf-8" data-target="#datawrapper-vis-emPVr"></script><noscript><img src="https://datawrapper.dwcdn.net/emPVr/full.png" alt="" /></noscript></div></div>
+   	<div style="min-height:234px" id="datawrapper-vis-emPVr" data-lazy-embed-src="https://datawrapper.dwcdn.net/emPVr/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/emPVr/full.png" alt="" /></noscript></div></div>
 <div id="table-3-5" class="table3tables hide">
-   	<div style="min-height:268px" id="datawrapper-vis-4kfmv"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/4kfmv/embed.js" charset="utf-8" data-target="#datawrapper-vis-4kfmv"></script><noscript><img src="https://datawrapper.dwcdn.net/4kfmv/full.png" alt="" /></noscript></div>
+   	<div style="min-height:234px" id="datawrapper-vis-4kfmv" data-lazy-embed-src="https://datawrapper.dwcdn.net/4kfmv/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/4kfmv/full.png" alt="" /></noscript></div>
 </div>
 </div>
 
@@ -169,22 +169,22 @@ Table 4 provides a count of visits by the Department's extermination team and th
 <button class="btn btn-sm btn-outline-primary table4Buttons" id="4-5" onclick="changeTable(4,5)">Totals</button>
 
 <div id="table-4-1" class="table4tables">
-	<div style="min-height:257px" id="datawrapper-vis-9PTUy"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/9PTUy/embed.js" charset="utf-8" data-target="#datawrapper-vis-9PTUy"></script><noscript><img src="https://datawrapper.dwcdn.net/9PTUy/full.png" alt="" /></noscript></div>
+	<div style="min-height:216px" id="datawrapper-vis-9PTUy" data-lazy-embed-src="https://datawrapper.dwcdn.net/9PTUy/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/9PTUy/full.png" alt="" /></noscript></div>
 	</div>
 
 <div id="table-4-2" class="table4tables hide">
-	<div style="min-height:250px" id="datawrapper-vis-wlmWL"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/wlmWL/embed.js" charset="utf-8" data-target="#datawrapper-vis-wlmWL"></script><noscript><img src="https://datawrapper.dwcdn.net/wlmWL/full.png" alt="" /></noscript></div>
+	<div style="min-height:216px" id="datawrapper-vis-wlmWL" data-lazy-embed-src="https://datawrapper.dwcdn.net/wlmWL/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/wlmWL/full.png" alt="" /></noscript></div>
 	</div>
 
 <div id="table-4-3" class="table4tables hide">
-	<div style="min-height:250px" id="datawrapper-vis-eYNEV"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/eYNEV/embed.js" charset="utf-8" data-target="#datawrapper-vis-eYNEV"></script><noscript><img src="https://datawrapper.dwcdn.net/eYNEV/full.png" alt="" /></noscript></div>
+	<div style="min-height:216px" id="datawrapper-vis-eYNEV" data-lazy-embed-src="https://datawrapper.dwcdn.net/eYNEV/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/eYNEV/full.png" alt="" /></noscript></div>
 	</div>
 
 <div id="table-4-4" class="table4tables hide">
-	<div style="min-height:250px" id="datawrapper-vis-65T5P"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/65T5P/embed.js" charset="utf-8" data-target="#datawrapper-vis-65T5P"></script><noscript><img src="https://datawrapper.dwcdn.net/65T5P/full.png" alt="" /></noscript></div>
+	<div style="min-height:216px" id="datawrapper-vis-65T5P" data-lazy-embed-src="https://datawrapper.dwcdn.net/65T5P/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/65T5P/full.png" alt="" /></noscript></div>
 	</div>
 <div id="table-4-5" class="table4tables hide">
-	<div style="min-height:250px" id="datawrapper-vis-NeIGz"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/NeIGz/embed.js" charset="utf-8" data-target="#datawrapper-vis-NeIGz"></script><noscript><img src="https://datawrapper.dwcdn.net/NeIGz/full.png" alt="" /></noscript></div>
+	<div style="min-height:216px" id="datawrapper-vis-NeIGz" data-lazy-embed-src="https://datawrapper.dwcdn.net/NeIGz/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/NeIGz/full.png" alt="" /></noscript></div>
 	</div>
 </div>
 
@@ -206,22 +206,22 @@ In the first six months of 2024 in the four RMZs, 2,358 city agency referrals (6
 <button class="btn btn-sm btn-outline-primary table5Buttons" id="5-5" onclick="changeTable(5,5)">Totals</button>
 
 <div id="table-5-1" class="table5tables">
-	<div style="min-height:268px" id="datawrapper-vis-RQ3Ix"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/RQ3Ix/embed.js" charset="utf-8" data-target="#datawrapper-vis-RQ3Ix"></script><noscript><img src="https://datawrapper.dwcdn.net/RQ3Ix/full.png" alt="" /></noscript></div>
+	<div style="min-height:216px" id="datawrapper-vis-RQ3Ix" data-lazy-embed-src="https://datawrapper.dwcdn.net/RQ3Ix/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/RQ3Ix/full.png" alt="" /></noscript></div>
 	</div>
 
 <div id="table-5-2" class="table5tables hide">
-	<div style="min-height:268px" id="datawrapper-vis-wt8vp"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/wt8vp/embed.js" charset="utf-8" data-target="#datawrapper-vis-wt8vp"></script><noscript><img src="https://datawrapper.dwcdn.net/wt8vp/full.png" alt="" /></noscript></div>
+	<div style="min-height:216px" id="datawrapper-vis-wt8vp" data-lazy-embed-src="https://datawrapper.dwcdn.net/wt8vp/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/wt8vp/full.png" alt="" /></noscript></div>
 	</div>
 
 <div id="table-5-3" class="table5tables hide">
-	<div style="min-height:268px" id="datawrapper-vis-95lYI"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/95lYI/embed.js" charset="utf-8" data-target="#datawrapper-vis-95lYI"></script><noscript><img src="https://datawrapper.dwcdn.net/95lYI/full.png" alt="" /></noscript></div>
+	<div style="min-height:216px" id="datawrapper-vis-95lYI" data-lazy-embed-src="https://datawrapper.dwcdn.net/95lYI/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/95lYI/full.png" alt="" /></noscript></div>
 	</div>
 
 <div id="table-5-4" class="table5tables hide">
-	<div style="min-height:268px" id="datawrapper-vis-brz1b"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/brz1b/embed.js" charset="utf-8" data-target="#datawrapper-vis-brz1b"></script><noscript><img src="https://datawrapper.dwcdn.net/brz1b/full.png" alt="" /></noscript></div>
+	<div style="min-height:216px" id="datawrapper-vis-brz1b" data-lazy-embed-src="https://datawrapper.dwcdn.net/brz1b/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/brz1b/full.png" alt="" /></noscript></div>
 	</div>
 <div id="table-5-5" class="table5tables hide">
-	<div style="min-height:268px" id="datawrapper-vis-oBMKf"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/oBMKf/embed.js" charset="utf-8" data-target="#datawrapper-vis-oBMKf"></script><noscript><img src="https://datawrapper.dwcdn.net/oBMKf/full.png" alt="" /></noscript></div>
+	<div style="min-height:216px" id="datawrapper-vis-oBMKf" data-lazy-embed-src="https://datawrapper.dwcdn.net/oBMKf/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/oBMKf/full.png" alt="" /></noscript></div>
 	</div>
 </div>
 
@@ -241,22 +241,22 @@ In the first six months of 2024 in the four RMZs, 169 NYC DPR properties failed 
 <button class="btn btn-sm btn-outline-primary table5aButtons" id="5a-5" onclick="changeTable('5a',5)">Totals</button>
 
 <div id="table-5a-1" class="table5atables">
-	<div style="min-height:257px" id="datawrapper-vis-qCRCW"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/qCRCW/embed.js" charset="utf-8" data-target="#datawrapper-vis-qCRCW"></script><noscript><img src="https://datawrapper.dwcdn.net/qCRCW/full.png" alt="" /></noscript></div>
+	<div style="min-height:216px" id="datawrapper-vis-qCRCW" data-lazy-embed-src="https://datawrapper.dwcdn.net/qCRCW/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/qCRCW/full.png" alt="" /></noscript></div>
 	</div>
 
 <div id="table-5a-2" class="table5atables hide">
-	<div style="min-height:250px" id="datawrapper-vis-bEy24"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/bEy24/embed.js" charset="utf-8" data-target="#datawrapper-vis-bEy24"></script><noscript><img src="https://datawrapper.dwcdn.net/bEy24/full.png" alt="" /></noscript></div>
+	<div style="min-height:216px" id="datawrapper-vis-bEy24" data-lazy-embed-src="https://datawrapper.dwcdn.net/bEy24/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/bEy24/full.png" alt="" /></noscript></div>
 	</div>
 
 <div id="table-5a-3" class="table5atables hide">
-	<div style="min-height:250px" id="datawrapper-vis-XVaYh"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/XVaYh/embed.js" charset="utf-8" data-target="#datawrapper-vis-XVaYh"></script><noscript><img src="https://datawrapper.dwcdn.net/XVaYh/full.png" alt="" /></noscript></div>
+	<div style="min-height:216px" id="datawrapper-vis-XVaYh" data-lazy-embed-src="https://datawrapper.dwcdn.net/XVaYh/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/XVaYh/full.png" alt="" /></noscript></div>
 	</div>
 
 <div id="table-5a-4" class="table5atables hide">
-	<div style="min-height:250px" id="datawrapper-vis-qOfYm"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/qOfYm/embed.js" charset="utf-8" data-target="#datawrapper-vis-qOfYm"></script><noscript><img src="https://datawrapper.dwcdn.net/qOfYm/full.png" alt="" /></noscript></div>
+	<div style="min-height:216px" id="datawrapper-vis-qOfYm" data-lazy-embed-src="https://datawrapper.dwcdn.net/qOfYm/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/qOfYm/full.png" alt="" /></noscript></div>
 	</div>
 <div id="table-5a-5" class="table5atables hide">
-	<div style="min-height:250px" id="datawrapper-vis-NmetY"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/NmetY/embed.js" charset="utf-8" data-target="#datawrapper-vis-NmetY"></script><noscript><img src="https://datawrapper.dwcdn.net/NmetY/full.png" alt="" /></noscript></div>
+	<div style="min-height:216px" id="datawrapper-vis-NmetY" data-lazy-embed-src="https://datawrapper.dwcdn.net/NmetY/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/NmetY/full.png" alt="" /></noscript></div>
 	</div>
 </div>
 
@@ -287,22 +287,22 @@ complaints in January to June 2024), with decreased complaints in rat sightings 
 <button class="btn btn-sm btn-outline-primary table6Buttons" id="6-5" onclick="changeTable(6,5)">Totals</button>
 
 <div id="table-6-1" class="table6tables">
-	<div style="min-height:286px" id="datawrapper-vis-BkS60"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/BkS60/embed.js" charset="utf-8" data-target="#datawrapper-vis-BkS60"></script><noscript><img src="https://datawrapper.dwcdn.net/BkS60/full.png" alt="" /></noscript></div>
+	<div style="min-height:252px" id="datawrapper-vis-BkS60" data-lazy-embed-src="https://datawrapper.dwcdn.net/BkS60/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/BkS60/full.png" alt="" /></noscript></div>
 	</div>
 
 <div id="table-6-2" class="table6tables hide">
-	<div style="min-height:286px" id="datawrapper-vis-IccJB"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/IccJB/embed.js" charset="utf-8" data-target="#datawrapper-vis-IccJB"></script><noscript><img src="https://datawrapper.dwcdn.net/IccJB/full.png" alt="" /></noscript></div>
+	<div style="min-height:252px" id="datawrapper-vis-IccJB" data-lazy-embed-src="https://datawrapper.dwcdn.net/IccJB/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/IccJB/full.png" alt="" /></noscript></div>
 	</div>
 
 <div id="table-6-3" class="table6tables hide">
-	<div style="min-height:286px" id="datawrapper-vis-UHBeL"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/UHBeL/embed.js" charset="utf-8" data-target="#datawrapper-vis-UHBeL"></script><noscript><img src="https://datawrapper.dwcdn.net/UHBeL/full.png" alt="" /></noscript></div>
+	<div style="min-height:252px" id="datawrapper-vis-UHBeL" data-lazy-embed-src="https://datawrapper.dwcdn.net/UHBeL/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/UHBeL/full.png" alt="" /></noscript></div>
 	</div>
 
 <div id="table-6-4" class="table6tables hide">
-	<div style="min-height:286px" id="datawrapper-vis-BTGen"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/BTGen/embed.js" charset="utf-8" data-target="#datawrapper-vis-BTGen"></script><noscript><img src="https://datawrapper.dwcdn.net/BTGen/full.png" alt="" /></noscript></div>
+	<div style="min-height:252px" id="datawrapper-vis-BTGen" data-lazy-embed-src="https://datawrapper.dwcdn.net/BTGen/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/BTGen/full.png" alt="" /></noscript></div>
 	</div>
 <div id="table-6-5" class="table6tables hide">
-	<div style="min-height:258px" id="datawrapper-vis-4VA5K"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/4VA5K/embed.js" charset="utf-8" data-target="#datawrapper-vis-4VA5K"></script><noscript><img src="https://datawrapper.dwcdn.net/4VA5K/full.png" alt="" /></noscript></div>
+	<div style="min-height:258px" id="datawrapper-vis-4VA5K" data-lazy-embed-src="https://datawrapper.dwcdn.net/4VA5K/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/4VA5K/full.png" alt="" /></noscript></div>
 </div>
 </div>
 

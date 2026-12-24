@@ -1,4 +1,5 @@
 {{- define "main" -}}
+{{- partial "lib-dompurify.html" . }}
 
 {{- partial "lib-d3.html" . }}
 {{- partial "lib-arquero.html" . }}
@@ -24,6 +25,10 @@
 
         {{- partial "de-topic-indicators.html" . -}}
 
+                {{- /*  Holds the table's height while its rows load, so the page below does not move  */}}
+
+                <div class="data-index-table">
+
                 <table id="indicators" class="display fs-sm my-1" style="font-size:12px; width:100%">
                     <thead>
                         <tr>
@@ -42,6 +47,8 @@
                     </tbody>
 
                 </table>
+
+                </div>
 
                 <button class="btn btn-sm btn-outline-primary my-2" onclick="tableToCSV()"><i class="fas fa-download mr-1" aria-hidden="true"></i>Download table</button>
 
@@ -97,7 +104,16 @@
 
             function loopThroughIndicators() {
 
+                // Measurement types, geographies and sources repeat across indicators, so each
+                // distinct string goes through DOMPurify once
 
+                const sanitized = new Map();
+                const sanitizeOnce = text => {
+
+                    if (!sanitized.has(text)) sanitized.set(text, DOMPurify.sanitize(text));
+                    return sanitized.get(text);
+
+                };
 
                 //  loop through indicators
 
@@ -213,7 +229,7 @@
                     cell_3.appendChild(ums);
                     for (m = 0; m < unique_measurements.length; m++) {
                         let li = document.createElement('li');
-                        li.innerHTML = DOMPurify.sanitize(unique_measurements[m]);
+                        li.innerHTML = sanitizeOnce(unique_measurements[m]);
                         ums.appendChild(li);
                     }
 
@@ -262,7 +278,7 @@
 
                         // setting id as geo name
 
-                        li.innerHTML = DOMPurify.sanitize(pretty_unique_geographies[l]);
+                        li.innerHTML = sanitizeOnce(pretty_unique_geographies[l]);
                         li.setAttribute("geo", pretty_unique_geographies[l]);
                         li.classList.add("btn", "btn-sm", "geobullets", pretty_unique_geographies[l]);
 
@@ -300,7 +316,7 @@
 
                     for (src = 0; src < unique_sources.length; src++) {
                         let li = document.createElement('li');
-                        li.innerHTML = DOMPurify.sanitize(unique_sources[src]);
+                        li.innerHTML = sanitizeOnce(unique_sources[src]);
                         usrc.appendChild(li);
                     }
 
@@ -320,15 +336,25 @@
 
             function initializeDataTables() {
 
+                // Hidden while DataTables starts up: its browser check forces a layout, which would
+                // otherwise lay out every row once before DataTables restyles and re-sorts them
+
+                const tableElement = document.getElementById('indicators');
+                tableElement.style.display = 'none';
+
+                // The table scrolls inside .data-index-scroll, which `dom` wraps around it, with a
+                // CSS sticky header. DataTables' own scrollX/scrollY and autoWidth measure and lay
+                // out all of the table's rows several times over at load (audit N-127).
+
                 let table = new DataTable('#indicators', {
 
                     // options
-                    scrollY: 600,
-                    scrollX: true,
-                    paging: false,
-                    responsive: true,
-                    fixedColumns: true
+                    dom: 'f<"data-index-scroll"t>i',
+                    autoWidth: false,
+                    paging: false
                 });
+
+                tableElement.style.display = '';
             }
 
 

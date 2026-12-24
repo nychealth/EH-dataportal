@@ -20,7 +20,7 @@ timeZone = "America/New_York"
 [caches]
     [caches.getresource]
       dir = ':cacheDir/:project'
-      maxAge = -1
+      maxAge = 0
 
 [imaging]
   anchor = 'Smart'

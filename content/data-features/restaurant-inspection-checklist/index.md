@@ -19,7 +19,7 @@ Violations found during inspections carry point values, and a restaurant’s sco
 
 **See below for the conditions that health inspectors look for, and the violation points they carry.**
 
-<div style="min-height:1305px" class="my-4"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/ASvZx/embed.js?v=4" charset="utf-8"></script><noscript><img src="https://datawrapper.dwcdn.net/ASvZx/full.png" alt="" /></noscript></div>
+<div style="min-height:1305px" class="my-4" data-lazy-embed-src="https://datawrapper.dwcdn.net/ASvZx/embed.js?v=4"><noscript><img src="https://datawrapper.dwcdn.net/ASvZx/full.png" alt="" /></noscript></div>
 
 "Condition" refers to the number, magnitude, pervasiveness, or seriousness of risk presented by a violation. [For details or examples of violation conditions, see Appendix 23-B, "A guide to conditions."](inspection-procedures.pdf)
 

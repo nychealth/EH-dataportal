@@ -2094,6 +2094,12 @@ const showOverlayTab = () => {
     }
 
     // Re-open the tab that matches the restored overlay after menus are rebuilt.
+    //
+    // Set by hand rather than with Bootstrap's $(target).tab('show'): bootstrap.bundle loads from
+    // js_bottom.html, below this bundle, so on a deep link whose data arrives first the plugin
+    // does not exist yet, the call threw, and the pane stayed closed and the view unrendered
+    // (audit N-123). Bootstrap's own click handler still runs later clicks; it finds the open tab
+    // by the same .active class. No listener here needs the bs.tab events tab('show') would fire.
 
     if (DE.state.overlay !== 'none') {
 
@@ -2101,7 +2107,9 @@ const showOverlayTab = () => {
 
         if (tabContent) tabContent.style.display = 'block';
 
-        $(target).tab('show');
+        target.classList.add('active');
+        target.setAttribute('aria-selected', 'true');
+        document.getElementById(target.getAttribute('aria-controls'))?.classList.add('active', 'show');
 
     } else {
 

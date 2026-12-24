@@ -66,11 +66,11 @@ surface none of the others reaches.
 ### Smoke
 
 ```bash
-npm run smoke                                          # 44 pages, one per template kind
+npm run smoke                                          # 43 pages, one per template kind
 npm run smoke:all                                      # every page the site serves
 npm run smoke:prod_prod                                # every page, on an isolated prod_prod server
 npm run smoke:env local_prod                           # every page, on any environment in config/
-npm run smoke:env local_prod sample                    # the curated 44 instead, same isolated server
+npm run smoke:env local_prod sample                    # the curated 43 instead, same isolated server
 DE_BASE_URL="http://localhost:1313/dev-prod/" npm run smoke   # against a server you already have
 ```
 
@@ -123,8 +123,8 @@ To skip a push whose code CI has already checked, such as a ledger commit, put `
 message. GitHub documents that this skips `push` and `pull_request` runs, that on a PR only the head
 commit's message counts, and that skipped checks stay Pending, which blocks a merge only where checks
 are required (docs.github.com, "Skipping workflow runs", read 2026-10-22). `production` requires
-none: its branch protection has no required status checks and there are no rulesets `[checked
-2026-10-22]`. It held on `029eb9fce4`, a PR head carrying the marker: 0 runs, where the push before
+none: neither its branch protection nor its rulesets name a status check `[checked
+2026-12-22]`. It held on `029eb9fce4`, a PR head carrying the marker: 0 runs, where the push before
 it (`cf9d58fc4d`) started both. **The marker also cancels the deploy build if that commit is still
 the PR's head when it merges**, because `hugo-build-to-prod-prod.yml` runs on `pull_request: closed`,
 which reads the same head commit. Push an ordinary commit after it before merging, or run
@@ -138,7 +138,7 @@ changed, and the two sweep jobs run only when it touches something outside the i
 has to run the sweeps anyway when `before` is not an ancestor of the new head (a force-push or
 rebase) and when the PR opens, or a rewritten branch could skip its only sweep.
 
-Twelve things to know before trusting a result:
+Eleven things to know before trusting a result:
 
 - **`npm run smoke -- --all` does not work here.** PowerShell eats the `--`, so the script gets an empty `argv` and silently runs the curated list — a pass you would read as full coverage. That is why `--all` has its own npm script. Direct `node scripts/smoke-pages.mjs --all --concurrency 12` works from either shell.
 - **Before citing the *curated* run as proof for a change that only executes on one page kind, check that page is in `PAGES`.** The comments there name the template that renders each URL, and a comment naming the wrong one is how a page ends up with no coverage while looking covered. `smoke:all` removes this concern and is the answer when you can afford the wall time.
@@ -189,16 +189,8 @@ Twelve things to know before trusting a result:
   threw *above* the `fireWeatherModal` call, so the heat and cold alerts died with the air quality
   one. Fixed on `hotfix-airnow-empty-response` at `e6a48727fe`. The 2026-08-17 entry described a
   CORS error; the 2026-09-14 one was not CORS, so the shared word is the vendor, not the fault.
-- **Smoke never checks the HTTP status.** `scripts/smoke-pages.mjs:353` calls `page.goto` and reads only
-  the console, so a 404 that renders cleanly is reported `ok` — a renamed or deleted page smokes
-  green. That compounds with `dev-server.mjs` reusing any server on :8080/:8081/:1313, **including
-  one belonging to a different worktree**, and this repo has ten. Your new pages 404, render the
-  site's 404 page, throw nothing, and pass `[verified 2026-09-14: a dev_stage server on :8080 from
-  another worktree answered 200 on /data-features/rat-report/ and 404 on
-  /data-features/rat-report-archive/2025/, which exists only on this branch]`. Read a running
-  server's command line before trusting a sweep, or use `smoke:env`, which starts its own on :8090.
 - **Only the `--all` sweep renders Data Explorer indicators, and in one view each.** Sitemap URLs carry no `?id=`, and a topic page without one opens the indicator chooser and stops (the "open chooser" guard in `assets/js/data-explorer/topic-indicator-selector.js`) `[verified 2026-10-02: 4 topic pages, no IndicatorID, 0 map paths]`. What renders indicators is the per-indicator list `--all` appends (above), which CI's PR sweep runs. The curated `PAGES` render three (2380, 26, 2427), so a `workflow_dispatch` sample run says little about the explorer; `scripts/de-characterization.mjs` renders 2380, 2414 and 2023.
-- **The broad `Failed to load resource` allowlist entry hides the *cause* of a blocked script**, leaving only the downstream `X is not defined` — the entry in `scripts/smoke-pages.mjs` is `{ page: null, error: /favicon|Failed to load resource|net::ERR/i }`, and the file carries its own CAUTION comment about it. Diagnose those failures with a separate unfiltered probe rather than from the sweep's output.
+- **The broad `Failed to load resource` allowlist entry hides the *cause* of a blocked third-party script**, leaving only the downstream `X is not defined` — the entry in `scripts/smoke-pages.mjs` is `{ page: null, error: /favicon|Failed to load resource|net::ERR/i }`, and the file carries its own CAUTION comment about it. Diagnose those failures with a separate unfiltered probe rather than from the sweep's output. A script or stylesheet from the site's own host is not hidden: it fails the page as `Site <type> responded <status>: <url>` or `Site <type> failed (<error>): <url>`, and a page whose own navigation answers 4xx/5xx fails as `page responded <status>` `[2026-12-12, audit A-062 and N-001: a 404'd jQuery, three aborted stylesheets and a draft page each failed by name on a dev_stage server]`. A new message smoke emits passes through `matchNoise` too, so it must contain none of the broad entry's terms (`net::ERR`, `Failed to load resource`, `favicon`): run a control that makes it fire before trusting it.
 - **A cache-cold first run has been seen to fail spuriously** — `documents/site-wide-audit-2026-06-27.md` §5j.
 
 `scripts/dev-server.mjs` resolves the server. It reuses one that is already answering on :8080, :8081 or :1313, starts one (`--environment dev_stage`, so **staging data**) when nothing is running, and never stops a server it didn't start. If a `hugo` process exists but answers on no prefix it knows, it aborts rather than start a second builder — set `DE_BASE_URL` in that case.
@@ -215,6 +207,8 @@ the "ask first" caution is about a server *you didn't start*.
 
 **Stopping a background task may orphan the server** — the wrapper is the tracked process, so `hugo.exe` can keep :8080. Check the port after stopping, and identify a running server by its command line before assuming it isn't yours.
 Never stop `hugo.exe` by image name: a `Stop-Process` call stops only PIDs whose `CommandLine` that same call printed and matched against this tree's path and port. Another worktree runs its own `hugo.exe` (`EH-dataportal.worktrees\<branch>`, on :8082), and `Get-Process hugo | Stop-Process` ends it too.
+
+**Don't edit `content/` with `sed -i` while a server is running.** `sed` writes its temp copy, named sed plus six random characters, beside the file, inside the watched tree, so Hugo builds it as a page: the rebuild fails with an unrelated template's error (`error calling Resize: this method is only available for image resources`) and pages answer 500. Edit with the `Edit` tool or a Python write `[2026-12-18]`.
 
 ### Site characterization
 
@@ -445,9 +439,11 @@ JS files under `assets/js/` are fingerprinted and served with Subresource Integr
 
 #### Library loading
 
-`head.html` loads only what every page needs: jQuery, Font Awesome (CSS webfont), and DOMPurify. Everything else is a **`lib-*` partial that the template including it opts into** — seven of them, each wrapping one library's `resources.Get` calls, fingerprinting and SRI:
+`head.html` loads only what every page needs: jQuery and Font Awesome (CSS webfont). Everything else is a **`lib-*` partial that the template including it opts into** — nine of them, each wrapping one library's `resources.Get` calls, fingerprinting and SRI:
 
-`lib-leaflet` · `lib-easybutton-coloricon` · `lib-uhflist` · `lib-vega` · `lib-arquero` · `lib-d3` · `lib-datatables`
+`lib-leaflet` · `lib-easybutton-coloricon` · `lib-uhflist` · `lib-vega` · `lib-arquero` · `lib-d3` · `lib-datatables` · `lib-topojson` · `lib-dompurify`
+
+- **`lib-dompurify` left `head.html` on 2026-12-12 (audit N-089)** and is included at the top of `main` by the eight templates whose scripts call `DOMPurify`. A new caller needs the include too, and smoke sees a missing one only if the call runs at load. The check that covers every call is over a build: each page whose inline or local scripts mention `DOMPurify` loads `purify.min.*.js` before the first of them `[2026-12-12: 297 of 892 pages, the same set before and after]`.
 
 - **`lib-easybutton-coloricon` must follow `lib-leaflet`** — both extend the global `L`.
 - **`lib-uhflist` emits the global `neighborhoods`**, generated at build time from `data/globals/uhflist.json` via `resources.FromString` into a fingerprinted `uhflist-data` script. The old hand-maintained `uhflist.js` source under `assets/js/` is gone; a comment naming it is stale.
@@ -672,6 +668,8 @@ Available in markdown content files:
 One branch is auto-built by GitHub Actions on merge: `production` → `builds/prod-prod` (the deploy source — see below). The `build-to-dev-stage` → `builds/dev-stage` workflow was deleted on 2026-11-07, superseded by CloudCannon branch previews (readme-development.md, Branches).
 
 Branch from `production`, named `hotfix-[NAME]`, `content-[NAME]`, or `feature-[NAME]`, and merge to `production` to deploy. **Merging to `development` for testing is deprecated** — individual branches are staged in CloudCannon instead. The evidence was already in the repo when this line still said otherwise: `development` appears in no row of readme-development.md's branch table, and `hugo-build-to-dev-prod.yml` is marked "In use? No" in its workflow table `[corrected 2026-08-26]`. **A merge to `production` does not change the live site.** `builds/prod-prod` is the deploy source; the site goes live only through the team's own deploy to internal servers. The live server's `commit_hash.txt` names the deployed `builds/prod-prod` commit, and `.github/workflows/check-deploy.yml` emails when it trails the branch. EHDP-data, fetched at runtime, goes live as soon as it's pushed, so a data change that depends on a code change waits for the deploy, not the merge. Full workflow and environment tables: [readme-development.md](readme-development.md).
+
+**Both deploy branches carry rulesets, admins included** `[2026-12-22]`. `production` changes only through a PR (no approvals needed), and `builds/prod-prod` takes pushes only from a deploy key. A workflow step that pushes to either with `GITHUB_TOKEN` is refused, so test a publish change against a throwaway `builds/[branch]`. Ruleset ids and tests: [r8-ci-hardening-plan-2026-11-07.md](documents/r8-ci-hardening-plan-2026-11-07.md).
 
 **Stacked branches yes, GitHub's Stacked PRs feature no** (decided 2026-08-23). Cutting B from A's tip and C from B's is worth keeping; retarget each PR to `production` by hand as the one below it merges. Don't enable the GitHub feature: merging the bottom PR fires a server-side cascading rebase that force-pushes every branch above it, so the hashes those branches recorded in their own ledgers stop resolving. The cost and the 24-pair mapping are in [audit-backlog-production-2026-08-20.md](documents/audit-backlog-production-2026-08-20.md).
 

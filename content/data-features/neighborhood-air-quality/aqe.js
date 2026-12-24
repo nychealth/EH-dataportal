@@ -272,7 +272,7 @@ const renderChart = (
 
     // console.log(barSpec)
 
-    vegaEmbed(destination, barSpec, {renderer: "svg", actions:false});
+    drawWhenNear(document.querySelector(destination), () => vegaEmbed(destination, barSpec, {renderer: "svg", actions:false}));
 
 };
 
@@ -456,7 +456,7 @@ const renderMap = (
         ]
     };
     
-    vegaEmbed("#mapHolder", mapSpec, {renderer: "svg", actions:false});
+    drawWhenNear(document.getElementById("mapHolder"), () => vegaEmbed("#mapHolder", mapSpec, {renderer: "svg", actions:false}));
 
 
 };
