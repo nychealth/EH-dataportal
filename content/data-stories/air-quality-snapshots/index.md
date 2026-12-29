@@ -61,7 +61,7 @@ related:
 <div class="col-xl-8 overflow-hidden fs-rg mr-auto" id="primary-content">
     <div class="my-2">
         <div class="narrow">
-        <p><em>TK TK</em></p>
+        <p><em>We have updated this story in December 2026 with current information and data about our monitoring at Environmental Justice sites.</em></p>
             <p>{{< updateflag data=`[
   {"src": "data-explorer/air-quality/?id=2023", "text": "Seasonal fine particles (PM2.5)"},
   {"src": "data-explorer/air-quality/?id=2025", "text": "Seasonal Nitrogen dioxide (NO2)"},
