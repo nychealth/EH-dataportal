@@ -61,6 +61,7 @@ related:
 <div class="col-xl-8 overflow-hidden fs-rg mr-auto" id="primary-content">
     <div class="my-2">
         <div class="narrow">
+        <p><em>TK TK</em></p>
             <p>{{< updateflag data=`[
   {"src": "data-explorer/air-quality/?id=2023", "text": "Seasonal fine particles (PM2.5)"},
   {"src": "data-explorer/air-quality/?id=2025", "text": "Seasonal Nitrogen dioxide (NO2)"},
@@ -130,7 +131,7 @@ related:
             </div>
             <div class="sr-only"><div style="min-height:1711px" id="datawrapper-vis-5yPxF" data-lazy-embed-src="https://datawrapper.dwcdn.net/5yPxF/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/5yPxF/full.png" alt="" /></noscript></div>
             </div>
-            <p>Then, we estimated the health benefits of reduced exposure to air pollution. We gathered neighborhood-level population and health outcome data, and we estimated the health events (like asthma, deaths, and more) that New Yorkers avoided due to this cleaner air. Here's what we found:</p>
+            <p>Then, we estimated the health benefits of reduced exposure to air pollution. We gathered neighborhood-level population and health outcome data, and we estimated the health events (like asthma, deaths, and more) that New Yorkers avoided due to this cleaner air. Here's what we found for the 11 EJ sites monitored in 2025:</p>
             <p><strong>Mortality reductions in areas with the worst air quality:</strong> Cleaner fuels will save the most lives in areas with the greatest reduction in PM2.5, and areas with the highest rates of baseline premature mortality.  These are the neighborhoods that already have poor air quality and high rates of death - including the Upper East and West Sides and Northern Manhattan. </p>
             <p><strong>Fewer adverse health events throughout the city:</strong> Cleaner fuels will result in reductions in other health events throughout the city, notably in the Bronx and Brooklyn. Even in neighborhoods with better air quality, hospitalizations and emergency department visits for cardiovascular disease, asthma emergency department visits, and respiratory diseases will go down as PM2.5 levels drop. </p>
             <p>In other words, reducing PM2.5 benefits areas that have high PM2.5, but also communities with lower PM2.5 but high rates of respiratory diseases. You can explore these findings in the maps below.
@@ -187,7 +188,7 @@ related:
             <div class="narrow my-4 py-4">
             <h2 id="section5">Special monitoring for environmental justice</h2>
             <p>Across public health research, we see that communities with higher concentrations of poverty have higher rates of a variety of health conditions - including health conditions that are sensitive to air pollution. This makes people in these communities more vulnerable to harm from air pollution.</p>
-            <p>We make sure that our monitoring network accurately models air quality in high-poverty neighborhoods with supplemental monitoring at 15 environmental justice (EJ) sites. We placed monitors in high-poverty neighborhoods with lower than average density of air quality monitors, or near important emissions sources, starting in 2014. </p>
+            <p>We make sure that our monitoring network accurately models air quality in high-poverty neighborhoods with supplemental monitoring at between 10 to 15 environmental justice (EJ) sites. We placed monitors in high-poverty neighborhoods with lower than average density of air quality monitors, or near important emissions sources, starting in 2014. </p>
             <div class="nav nav-tabs device-md fs-sm" role="tablist">
                 <a class="nav-item nav-link active" id="tab-btn-02-a" href="#tab-02-a" data-toggle="tab"
                     aria-controls="tab-02-a" aria-selected="true" role="tab">
@@ -243,7 +244,7 @@ related:
                 <div class="sr-only"><div style="min-height:573px" id="datawrapper-vis-Gebhh" data-lazy-embed-src="https://datawrapper.dwcdn.net/Gebhh/embed.js"><noscript><img src="https://datawrapper.dwcdn.net/Gebhh/full.png" alt="" /></noscript></div></div>
                 </div>
             </div>
-        <p><strong>Lower average concentrations of pollutants at 15 EJ sites</strong>. The 15 environmental justice sites measured, on average, 4% less PM2.5 than the citywide average of the 60 core sites, and 6% lower average NO2.</p>
+        <p><strong>Lower average concentrations of pollutants at 11 EJ sites</strong>. The 11 environmental justice sites measured, on average, 6% less PM2.5 than the citywide average of the 60 core sites, and 8% lower average NO2.</p>
         <p>But like other sites citywide, there was variation in the levels measured at the new sites.
             </p>
             <div style="background: white;" class="py-2 px-2 border mb-2">
