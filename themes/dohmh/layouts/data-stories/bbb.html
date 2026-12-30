@@ -403,6 +403,7 @@ div.alt-event.right::after { top: 20%; left: auto; right: 107%; }
 
             <strong class="keywords">Published on:</strong><br>
             {{- .Date.Format "January 2, 2006" -}}
+            {{- partial "last-updated.html" (dict "page" . "class" "keywords") -}}
         </div>
 
 
