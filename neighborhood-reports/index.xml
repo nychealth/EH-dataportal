@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Neighborhood Reports on Environment &amp; Health Data Portal</title>
+    <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/neighborhood-reports/</link>
+    <description>Recent content in Neighborhood Reports on Environment &amp; Health Data Portal</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="https://a816-dohbesp.nyc.gov/IndicatorPublic/neighborhood-reports/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Active Design, Physical Activity and Health</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/neighborhood-reports/active_design_physical_activity_and_health/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/neighborhood-reports/active_design_physical_activity_and_health/</guid>
+      <description>&lt;p&gt;The design and conditions of buildings, streets, public transportation and parks influence physical activity, use of active transportation and other healthy behavior. A neighborhood&amp;rsquo;s features can also impact the safety of its residents.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Asthma and the Environment</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/neighborhood-reports/asthma_and_the_environment/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/neighborhood-reports/asthma_and_the_environment/</guid>
+      <description>&lt;p&gt;Asthma is a leading cause of hospitalizations for children. It can be made worse by housing and neighborhood characteristics. There are powerful inequities that drive racial disparities in asthma in NYC.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Climate and Health</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/neighborhood-reports/climate_and_health/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/neighborhood-reports/climate_and_health/</guid>
+      <description>&lt;p&gt;As the climate changes, we track New York City&amp;rsquo;s risk for extreme heat, storms and flooding, and episodes of elevated ozone. These have important public health impacts: already, heat kills more people than all other natural disasters.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Housing and Health</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/neighborhood-reports/housing_and_health/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/neighborhood-reports/housing_and_health/</guid>
+      <description>&lt;p&gt;Housing conditions can drive health outcomes like asthma, lead poisoning, and carbon monoxide poisoning. We track housing neighborhood characteristics that can put people at risk - and special populations that are vulnerable.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Outdoor Air and Health</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/neighborhood-reports/outdoor_air_and_health/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/neighborhood-reports/outdoor_air_and_health/</guid>
+      <description>&lt;p&gt;Air pollution is one of the most important environmental threats to people who live in urban areas. Exposures are linked to respiratory and heart diseases, cancers, and premature deaths. Meanwhile, emissions, levels of exposure, and population vulnerability vary across neighborhoods.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

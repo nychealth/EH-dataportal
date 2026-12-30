@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Suicide on Environment &amp; Health Data Portal</title>
+    <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/keywords/suicide/</link>
+    <description>Recent content in Suicide on Environment &amp; Health Data Portal</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Tue, 28 May 2024 18:02:58 +0000</lastBuildDate>
+    <atom:link href="https://a816-dohbesp.nyc.gov/IndicatorPublic/keywords/suicide/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mental health</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/mental-health/</link>
+      <pubDate>Tue, 28 May 2024 18:02:58 +0000</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/mental-health/</guid>
+      <description>&lt;p&gt;Mental health is a person’s emotional, psychological, and social wellbeing. It is an important part of overall health.&lt;/p&gt;&#xA;&lt;p&gt;Many factors can contribute to poor mental health. These include chronic disease, poverty, and poor environmental conditions. Many adults with mental illness do not receive the treatment they need.&lt;/p&gt;&#xA;&lt;h3&gt;Mental health and the environment&lt;/h3&gt;&#xA;&lt;p&gt;A person’s environment affects their mental health.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Neighborhood factors&lt;/strong&gt; like green space, noise, and infrastructure can affect mental health. People who say their neighborhood gives them more opportunities to be physically active are less likely to report poor mental health.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Injury deaths in NYC adults: how homicide and suicide contribute</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/injury-deaths/</link>
+      <pubDate>Wed, 18 Oct 2023 13:11:44 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/injury-deaths/</guid>
+      <description>&lt;div class=&#34;border mb-4 p-1 fs-sm&#34; data-card-exclude&gt;&#xA;    &lt;i class=&#34;far fa-clock mr-1&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;Since we published this data story, some data in it have been updated. Get updated data on:&lt;ul&gt;&#xA;            &lt;li&gt;&lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/violence/&#34;&gt;Violence&lt;/a&gt;&lt;/li&gt;&#xA;        &lt;/ul&gt;&#xA;&lt;/div&gt;&#xA;&#xA;&lt;p&gt;Young and middle-aged adults (ages 15 to 44) do not typically die from the natural causes that kill older adults. Injuries, both intentional — violence or suicide — and unintentional, dominate as causes of death. These premature deaths are tragic, unnecessary and preventable.&lt;/p&gt;&#xA;&lt;p&gt;Below we focus on homicide and suicide, reflecting areas of focus in the &lt;a href=&#34;https://www.nyc.gov/site/doh/about/about-doh/healthynyc.page&#34;&gt;NYC Health Department’s recently released HealthyNYC&lt;/a&gt;, which identifies the major drivers of decreasing life expectancy and health equity in our city and identifies strategies to reduce each driver’s impact.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Injury and violence</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/key-topics/injury-and-violence/</link>
+      <pubDate>Fri, 01 Oct 2021 07:59:16 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/key-topics/injury-and-violence/</guid>
+      <description>&lt;p&gt;Injuries, whether intentional or unintentional, are a significant cause of death among New Yorkers. Each injury death is tragic and virtually all are preventable.&lt;/p&gt;&#xA;&lt;p&gt;Violence is a public health issue. Violence, which includes harm to others as well as harm to oneself, affects not just the victim but also the community in which it happens. Experiencing and witnessing violence can lead to poor birth outcomes, developmental delays in children, physical and mental illness, and early death.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

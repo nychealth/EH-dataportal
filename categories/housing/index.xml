@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Housing on Environment &amp; Health Data Portal</title>
+    <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/categories/housing/</link>
+    <description>Recent content in Housing on Environment &amp; Health Data Portal</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Wed, 10 Dec 2025 11:51:01 -0400</lastBuildDate>
+    <atom:link href="https://a816-dohbesp.nyc.gov/IndicatorPublic/categories/housing/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Rats in your neighborhood</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/rats-in-your-neighborhood/</link>
+      <pubDate>Mon, 31 Mar 2025 11:14:56 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/rats-in-your-neighborhood/</guid>
+      <description>&lt;p&gt;What&amp;rsquo;s going on with rats in your neighborhood, what&amp;rsquo;s being done to fight them, and how can you help?&lt;/p&gt;&#xA;&lt;p&gt;Find out here. Enter an address to see data on neighborhood-level rat inspections, and individual inspection results for your property.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Interactive Heat Vulnerability Index</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/hvi/</link>
+      <pubDate>Wed, 25 Aug 2021 10:49:05 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/hvi/</guid>
+      <description>&lt;p&gt;Hot weather is dangerous. In New York City – and across the country – more people die from heat than from all other natural disasters combined. As our climate continues to warm, we expect more heat events that can put people’s lives at risk.&lt;/p&gt;&#xA;&lt;p&gt;In New York City, the risk of death from heat is unfairly distributed across neighborhoods. We identified neighborhood environmental and social factors associated with increased risk to create a heat vulnerability index. This can identify neighborhoods at highest risk and help inform neighborhood-level policies and programs that can protect people - sending resources to where they&amp;rsquo;re needed the most.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Rat Mitigation Zones</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/rat-mitigation-zones/</link>
+      <pubDate>Thu, 01 Jun 2023 11:14:56 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/rat-mitigation-zones/</guid>
+      <description>&lt;p&gt;Rats can contaminate food, spread disease and reduce our quality of life. Rat Mitigation Zones (RMZ) are areas with high levels of rat activity, where City agencies focus resources to address rats and the conditions that support them.&lt;/p&gt;&#xA;&lt;p&gt;Choose an RMZ on the map below to view data on complaints and NYC Health Department rat control activity.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Real-time heat-related illness</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/heat-syndrome/</link>
+      <pubDate>Mon, 30 Aug 2021 11:51:01 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/heat-syndrome/</guid>
+      <description>&lt;p&gt;The weather forecast is the best way to predict heat-related health outcomes.&lt;/p&gt;&#xA;&lt;p&gt;We can also track heat-related illness with near real-time electronic data from emergency departments at hospitals throughout NYC. These data include illnesses directly attributed to heat (including heat exhaustion, muscle cramps, fainting and heat stroke), not the full burden of heat-related health impacts.&lt;/p&gt;&#xA;&lt;p&gt;We track these outcomes citywide by using a system called &lt;strong&gt;syndromic surveillance&lt;/strong&gt; which lets us know how many people who visit the emergency room (ED) are being affected by certain health conditions. About 10,000 patients visit the ED per day in NYC, and reasons for their visits are captured in hospital records. These reasons are de-identified and sent to the Health Department. The Health Department then searches the records for diagnostic codes (when available) and words describing why patients are at the ED to track specific health conditions in near real-time and understand citywide trends.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Proximity indicators</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/proximity/</link>
+      <pubDate>Wed, 10 Dec 2025 11:51:01 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/proximity/</guid>
+      <description>&lt;p&gt;How close people live to important resources, like transit, schools, or clinics, affects their ability to use them.&lt;/p&gt;&#xA;&lt;p&gt;So, we calculated a series of &lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/accessibility/?id=2458#display=summary&#34;&gt;&amp;lsquo;proximity&amp;rsquo; indicators&lt;/a&gt; - the percent of each neighborhood&amp;rsquo;s population that lives within walking distance to parks, subway stations, and more.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;To calculate these indicators,&lt;/strong&gt; we calculate an area that is the walking distance around points of interest, and then determine a geography&amp;rsquo;s population that is inside this area. In this example, we&amp;rsquo;re determining the percent of each neighborhood&amp;rsquo;s population that lives within walking distance of an accessible subway stop.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Flood Vulnerability Index</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/flood-vulnerability-index/</link>
+      <pubDate>Wed, 28 May 2025 11:51:01 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/flood-vulnerability-index/</guid>
+      <description>&lt;p&gt;The Flood Vulnerability Index estimates the vulnerability to flooding across NYC. It combines information about &lt;strong&gt;exposure&lt;/strong&gt; (estimated flood extents under different current and future scenarios) with information about &lt;strong&gt;susceptibility to harm and capacity to recover&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;This information is used to estimate areas&amp;rsquo; relative vulnerability to flooding to storm surges, and to tidal flooding. To account for changes in sea levels and flood plains, there are Flood Vulnerability Indices for three time periods: present-day (the 2020s), the 2050s, and the 2080s.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Displacement Risk</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/displacement-risk/</link>
+      <pubDate>Sat, 02 Oct 2021 07:56:00 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/displacement-risk/</guid>
+      <description>&lt;p&gt;Housing stability creates health, but in NYC, many people have difficulty accessing healthy, stable housing.&lt;/p&gt;&#xA;&lt;p&gt;In some neighborhoods, residents at are higher risk of being displaced - forced to leave their homes, and their neighborhoods, due combinations of market pressure, rent burden, housing conditions, poverty, and injustice in the housing market.&lt;/p&gt;&#xA;&lt;p&gt;To show people&amp;rsquo;s risk of being forced out of their homes or neighborhoods, the Department of City Planning and the Department of Housing Preservation and Development created a Displacement Risk Index, part of the Equitable Development Data Explorer.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Inspection data are the key to controlling NYC’s rats</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/rat-inspections/</link>
+      <pubDate>Mon, 04 Aug 2025 08:49:22 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/rat-inspections/</guid>
+      <description>&lt;p&gt;Rats are one of New York City’s hottest topics. You see them on the news, while scrolling on social media, and you’ve probably spied more than a few on your commute. We all want to know where in the city the rats are worst, and if the rats are multiplying or their numbers are declining.&lt;/p&gt;&#xA;&lt;p&gt;Each year, the Health Department gets about 40,000 complaints about rat activity through 311 &lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/rat-mitigation-zones/&#34;&gt;(you can explore these data on NYC Open Data)&lt;/a&gt;. But complaint data — how many 311 complaints, and what neighborhoods have the most complaints — doesn&amp;rsquo;t give us a full picture of rat activity in NYC. Some neighborhoods with high levels of rat activity don’t always generate a lot of complaints, and some neighborhoods with a lot of complaints don’t always have a high level of rat activity.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Energy is critical for health and climate resilience — but not all New Yorkers may be able to afford it</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/energy-insecurity/</link>
+      <pubDate>Tue, 24 Jun 2025 09:01:00 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/energy-insecurity/</guid>
+      <description>&lt;p&gt;Whether it’s electricity powering air conditioning in the summer, gas or oil heating in the winter, or the other forms that energy can take, people need energy to stay healthy and safe. Energy also powers life-sustaining medical equipment, keeps refrigerators running at safe temperatures for food and medicines, and lets us charge phones needed to call for help and get information during an emergency. But not every New Yorker can afford the energy they need. While conserving energy is good for the environment, being forced to go without energy when it’s needed due to cost is dangerous to health. When people can’t afford to pay their energy bill or to purchase or maintain a heating or cooling system, it’s a form of energy insecurity. Due to rising outdoor temperatures, the demand for energy to keep us safe goes up, and so do the costs.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Rat complaints and NYC’s rat problem</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/rat-complaints/</link>
+      <pubDate>Thu, 12 Jun 2025 08:29:34 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/rat-complaints/</guid>
+      <description>&lt;p&gt;Everyone has a story about rats — or more likely, a complaint. If you have made a complaint using 311, you may wonder who receives it, and how it fits into the bigger picture of rat mitigation.&lt;/p&gt;&#xA;&lt;h3&gt;What happens to my 311 complaint?&lt;/h3&gt;&#xA;&lt;p&gt;Each year, the Health Department gets about 40,000 complaints about rat activity through 311 (&lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/rat-mitigation-zones/&#34;&gt;you can explore these data on NYC Open Data)&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;When you submit a complaint via 311, it goes to the NYC Health Department, which is responsible for enforcing the New York City Health Code requirement that building owners keep their properties pest-free. The Health Department checks your complaint against our records. If the property hasn&amp;rsquo;t been inspected recently, the Health Department will send an inspector.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>What Hurricane Ida and Superstorm Sandy taught us about flooding and health</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/flooding-and-health/</link>
+      <pubDate>Tue, 11 Jun 2024 09:01:00 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/flooding-and-health/</guid>
+      <description>&lt;p&gt;&lt;em&gt;Superstorm Sandy (2012) and rainfall from Hurricane Ida (2021) broke records in NYC and resulted in injury and death. Both showed how the climate crisis is affecting the strength of storms and how profound the threat of flooding is to New Yorkers’ health.&lt;/em&gt;&lt;/p&gt;&#xA;&lt;h3&gt;Superstorm Sandy’s coastal flooding damaged hundreds of thousands of homes&lt;/h3&gt;&#xA;&lt;p&gt;When Superstorm Sandy hit New York City in October 2012, 52 people died as a result of injuries and &lt;a href=&#34;https://www.science.org/doi/10.1126/sciadv.adg6633&#34;&gt;there were increases in deaths from other causes,&lt;/a&gt; such as chronic health conditions. Thousands of people were evacuated from hospitals, nursing homes and other facilities. Two million homes and facilities lost power. Altogether, the storm caused billions of dollars of damage to people’s homes and businesses.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Mental health</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/mental-health/</link>
+      <pubDate>Tue, 28 May 2024 18:02:58 +0000</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/mental-health/</guid>
+      <description>&lt;p&gt;Mental health is a person’s emotional, psychological, and social wellbeing. It is an important part of overall health.&lt;/p&gt;&#xA;&lt;p&gt;Many factors can contribute to poor mental health. These include chronic disease, poverty, and poor environmental conditions. Many adults with mental illness do not receive the treatment they need.&lt;/p&gt;&#xA;&lt;h3&gt;Mental health and the environment&lt;/h3&gt;&#xA;&lt;p&gt;A person’s environment affects their mental health.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Neighborhood factors&lt;/strong&gt; like green space, noise, and infrastructure can affect mental health. People who say their neighborhood gives them more opportunities to be physically active are less likely to report poor mental health.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Housing creates health</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/housing-creates-health/</link>
+      <pubDate>Tue, 05 Mar 2024 01:18:56 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/housing-creates-health/</guid>
+      <description>&lt;div class=&#34;border mb-4 p-1 fs-sm&#34; data-card-exclude&gt;&#xA;    &lt;i class=&#34;far fa-clock mr-1&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;Since we published this data story, some data in it have been updated. Get updated data on:&lt;ul&gt;&#xA;            &lt;li&gt;&lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/housing-stability/?id=15&#34;&gt;Housing stability&lt;/a&gt;&lt;/li&gt;&#xA;            &lt;li&gt;&lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/economic-conditions/?id=103&#34;&gt;Neighborhood poverty&lt;/a&gt;&lt;/li&gt;&#xA;            &lt;li&gt;&lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/housing-maintenance/?id=45&#34;&gt;Housing maintenance&lt;/a&gt;&lt;/li&gt;&#xA;        &lt;/ul&gt;&#xA;&lt;/div&gt;&#xA;&#xA;&lt;p&gt;Health is determined by many factors. People tend to be healthier when they have economic stability, live in quality housing and have access to public space and safe, connected communities. In 2020, the NYC Health Department held a series of community conversations with residents and local stakeholders across 26 neighborhoods. New Yorkers shared personal stories about their priorities for building healthier neighborhoods, healthier childhoods and more. This is one part of a three-part series on how &lt;strong&gt; housing, &lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/economic-stability/&#34;&gt; economic stability &lt;/a&gt; and public space create health.&lt;/strong&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Economic stability creates health</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/economic-stability/</link>
+      <pubDate>Thu, 08 Feb 2024 09:01:00 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/economic-stability/</guid>
+      <description>&lt;div class=&#34;border mb-4 p-1 fs-sm&#34; data-card-exclude&gt;&#xA;    &lt;i class=&#34;far fa-clock mr-1&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;Since we published this data story, some data in it have been updated. Get updated data on:&lt;ul&gt;&#xA;            &lt;li&gt;&lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/mortality/?id=2322&#34;&gt;Premature death&lt;/a&gt;&lt;/li&gt;&#xA;            &lt;li&gt;&lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/economic-conditions/?id=103&#34;&gt;Neighborhood poverty&lt;/a&gt;&lt;/li&gt;&#xA;            &lt;li&gt;&lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/healthy-eating/?id=2389&#34;&gt;Unhealthy food access&lt;/a&gt;&lt;/li&gt;&#xA;            &lt;li&gt;&lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/health-care/?id=2232&#34;&gt;Self-reported health&lt;/a&gt;&lt;/li&gt;&#xA;        &lt;/ul&gt;&#xA;&lt;/div&gt;&#xA;&#xA;&lt;p&gt;Health is determined by many factors. People tend to be healthier when they have economic stability, live in quality housing and have access to public space and safe, connected communities. In 2020, the NYC Health Department held a series of community conversations with residents and local stakeholders across 26 neighborhoods. New Yorkers shared personal stories about their priorities for building healthier neighborhoods, healthier childhoods and more. This is one part of a three-part series on how &lt;strong&gt; &lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/housing-creates-health/&#34;&gt;housing&lt;/a&gt;, economic stability, and &lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/public-space-creates-health/&#34;&gt;public space&lt;/a&gt; create health. &lt;/strong&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A walk through history</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/block-by-block/</link>
+      <pubDate>Sun, 19 Mar 2023 08:49:22 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/block-by-block/</guid>
+      <description>&lt;p&gt;A neighborhood is not only shaped by its residents, but also by governmental practices and policies. Some of these have discriminated against residents because of the color of their skin and have segregated neighborhoods across the nation - including in New York City. This timeline is a selection of key processes and policies that shaped the physical environment and population of East Harlem, and some of the efforts to respond to local issues.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Staying safe in cold weather</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/cold/</link>
+      <pubDate>Thu, 15 Dec 2022 13:11:44 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/cold/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/weather-related-illness/?id=2175#display=summary&#34;&gt;Cold weather can be dangerous&lt;/a&gt;. Here are some tips for staying safe this winter.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www1.nyc.gov/site/doh/health/emergency-preparedness/emergencies-extreme-weather-cold-weather.page&#34;&gt;Learn more about cold weather health risks and get resources to stay safe this winter&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Housing</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/key-topics/housing/</link>
+      <pubDate>Sat, 02 Oct 2021 07:56:00 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/key-topics/housing/</guid>
+      <description>&lt;p&gt;Most people spend most of their time at home - so the household environment can significantly affect health. Disrepair that stems from long-term maintenance neglect can lead to serious health problems, including: lead poisoning from lead paint; asthma and other respiratory issues triggered by pests; and carbon monoxide poisoning.&lt;/p&gt;&#xA;&lt;p&gt;In NYC, substandard housing is disproportionately located in low-income neighborhoods, as historical disinvestment lead to severe, systemic maintenance deficiencies that threatens people&amp;rsquo;s health. No family should have to choose between affordable and healthy housing - all tenants are entitled to safe, decent, healthy housing that prevents disease and injury.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Accessibility</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/accessibility/</link>
+      <pubDate>Fri, 28 May 2021 18:02:58 +0000</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/accessibility/</guid>
+      <description>&lt;p&gt;About 10% of New Yorkers have a disability with varying access needs. The environment can create barriers to meet those needs, or remove those barriers.&lt;/p&gt;&#xA;&lt;p&gt;For example, when someone who needs electric medical equipment has access to reliable and affordable energy, or someone who uses a wheelchair or scooter has access to smooth, crack-free streets and sidewalks, and transit stations with working elevators. While there is no one-size-fits-all approach to ensuring accessibility in every context, there are so many ways to improve it: we can ensure ASL interpretation is available at doctor’s offices and safety trainings, evacuation plans for storms include guidance for people using mobility aids, and parks are close and easy to visit for physical activity.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Asthma</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/asthma/</link>
+      <pubDate>Fri, 28 May 2021 18:02:58 +0000</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/asthma/</guid>
+      <description>&lt;p&gt;Asthma is a &lt;strong&gt;common disease in which the lungs become swollen, making breathing difficult&lt;/strong&gt;. Symptoms include wheezing, coughing, shortness of breath and tightness in the chest. The exact causes of asthma are not known. &lt;strong&gt;Asthma cannot be cured, but it can be controlled&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Asthma is a leading cause of emergency room visits, hospitalizations and missed school days in New York City&amp;rsquo;s poorest neighborhoods. In NYC, asthma is more common among &lt;strong&gt;low-income Black and Latino children&lt;/strong&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Asthma triggers at home</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/asthma-triggers/</link>
+      <pubDate>Fri, 28 May 2021 18:02:58 +0000</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/asthma-triggers/</guid>
+      <description>&lt;p&gt;Housing conditions can trigger asthma. In New York City, childhood asthma is a significant health threat that affects thousands of children per year.&lt;/p&gt;&#xA;&lt;p&gt;No family should have to choose between affordable and healthy housing. All tenants are entitled to safe, decent and sanitary housing, which prevents disease and injury.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Bed bugs</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/bed-bugs/</link>
+      <pubDate>Fri, 28 May 2021 18:02:58 +0000</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/bed-bugs/</guid>
+      <description>&lt;p&gt;Bed bugs are small insects that feed mainly on human blood. They are often confused with other insects, and many people are not even aware of their presence until they have been bitten. However, not everyone has a reaction to bed bug bites. You may not discover that you have bed bugs until you see other signs of the pests such as, bed bugs themselves, their eggs or droppings, or the blood stains they leave behind in mattresses, box springs, chairs or other materials.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cancer</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/cancer/</link>
+      <pubDate>Fri, 28 May 2021 18:02:58 +0000</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/cancer/</guid>
+      <description>&lt;p&gt;Cancer is the general name for a group of more than 100 diseases in which cells in a part of the body begin to grow out of control.&lt;/p&gt;&#xA;&lt;p&gt;In New York City cancer kills nearly 13,000 residents every year, with smoking as the leading cause. One of every two men, and one of every three women, will be diagnosed with cancer at some time in their life. In women, breast is the most common type of cancer diagnosed. In men, prostate is the most common type of cancer diagnosed. For both men and women, lung cancers are the leading causes of death from cancer.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Carbon monoxide</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/carbon-monoxide-incidents/</link>
+      <pubDate>Fri, 28 May 2021 18:02:58 +0000</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/carbon-monoxide-incidents/</guid>
+      <description>&lt;p&gt;Carbon monoxide (CO) is a poisonous gas that forms when fuel or other materials are burned. It is invisible and has no odor.&lt;/p&gt;&#xA;&lt;p&gt;Even short-term exposure to high levels of carbon monoxide can be fatal. Carbon monoxide blocks oxygen transport in the body. Symptoms of mild carbon monoxide poisoning include headache, nausea, fatigue, dizziness and disorientation. Breathing high concentrations of carbon monoxide can cause somebody to lose consciousness and have permanent neurological injury - or even death.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cigarette smoke</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/cigarette-smoke/</link>
+      <pubDate>Fri, 28 May 2021 18:02:58 +0000</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/cigarette-smoke/</guid>
+      <description>&lt;p&gt;Smoking causes over a dozen cancers, heart disease, stroke, type 2 diabetes and many other diseases; it remains a leading cause of death in New York City (NYC). On average, people who do not smoke live about 10 years longer than people who do.&lt;/p&gt;&#xA;&lt;p&gt;Additionally, there is no safe level of exposure to secondhand smoke. Secondhand smoke causes cancer, heart disease and other illnesses in adults. Children exposed to smoke are more likely to have bronchitis, asthma attacks, ear infections, pneumonia and sudden infant death syndrome (SIDS).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cockroaches</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/cockroaches/</link>
+      <pubDate>Fri, 28 May 2021 18:02:58 +0000</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/cockroaches/</guid>
+      <description>&lt;p&gt;Cockroaches are a common urban pest. Though there are more than a thousand species of roaches, just a few are found in NYC homes. The most common are American Cockroaches, typically found in moist basements and lower floors, and German Cockroaches, found anywhere inside homes.&lt;/p&gt;&#xA;&lt;p&gt;Cockroaches like warm, dark places such as toasters, clocks, microwave ovens, walls, and cabinets. They need regular access to food and water to live and breed.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Economic conditions</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/economic-conditions/</link>
+      <pubDate>Fri, 28 May 2021 18:02:58 +0000</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/economic-conditions/</guid>
+      <description>&lt;p&gt;Social and economic conditions affect people’s health. These conditions (also called “social determinants of health”) are conditions that people may be born into or fall into over the course of their lives.&lt;/p&gt;&#xA;&lt;p&gt;People tend to be healthier when they have access to:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Economic and financial stability&lt;/li&gt;&#xA;&lt;li&gt;Higher education&lt;/li&gt;&#xA;&lt;li&gt;Adequate health care&lt;/li&gt;&#xA;&lt;li&gt;Healthy neighborhoods and safe, strong communities&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Access to these are shaped by local, national and global distribution of resources and power. When people are deprived of the resources they need to maintain health, they experience worse health outcomes. Discrimination based on race, or limited access to resources because of their cost, often results in &lt;strong&gt;health inequity&lt;/strong&gt; – &lt;strong&gt;avoidable and unfair health outcomes.&lt;/strong&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Falls among older adults</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/falls-among-older-adults/</link>
+      <pubDate>Fri, 28 May 2021 18:02:58 +0000</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/falls-among-older-adults/</guid>
+      <description>&lt;p&gt;Each year, one in three older adults (65 years and older) falls. Among New York City&amp;rsquo;s older adults, there are approximately 30,500 emergency department (ED) visits, 16,600 hospitalizations, and 300 deaths each year. Falls are not a normal part of aging, and research shows that many falls can be prevented.&lt;/p&gt;&#xA;&lt;h3&gt;Falls and the environment&lt;/h3&gt;&#xA;&lt;p&gt;Although falls can occur anywhere, falls among older adults frequently happen at home. More than one-half of fall-related hospitalizations among older adults were due to falls in the home. There are many risk factors for falls among older adults including previous falls, gait or balance problems, and use of multiple medications that interact with one another or cause side effects. Physical features of the environment can also put seniors at risk. Common fall risks hazards in homes include slippery surfaces, inadequate lighting, and tripping hazards, such as clutter, loose rugs, or uneven flooring.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Housing maintenance</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/housing-maintenance/</link>
+      <pubDate>Fri, 28 May 2021 18:02:58 +0000</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/housing-maintenance/</guid>
+      <description>&lt;p&gt;Buildings with maintenance issues and disrepair can harm health. Across NYC, low-income neighborhoods have a higher percentage of buildings in disrepair due to past and present disinvestment and housing discrimination. This housing disrepair harms residents&amp;rsquo; health.&lt;/p&gt;&#xA;&lt;p&gt;No family should have to choose between affordable and healthy housing. All tenants are entitled to safe, decent and sanitary housing, which prevents disease and injury. All building owners are required by law to provide essential services such as heat and hot water, make timely repairs, and maintain a pest-free building.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Housing safety</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/housing-safety/</link>
+      <pubDate>Fri, 28 May 2021 18:02:58 +0000</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/housing-safety/</guid>
+      <description>&lt;p&gt;Most people spend most of their time in their home. That makes the home a crucial environment that can affect one&amp;rsquo;s health - both in terms of safety characteristics within the home, and in terms of factors that affect housing stability.&lt;/p&gt;&#xA;&lt;h3&gt;Safety characteristics&lt;/h3&gt;&#xA;&lt;p&gt;A home&amp;rsquo;s safety characteristics might include:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Air conditioning, which is a vital tool to protect people who are at risk of heat-related illness and death&lt;/li&gt;&#xA;&lt;li&gt;Electric medical equipment. People who rely on electric medical equipment are at risk during power outages.&lt;/li&gt;&#xA;&lt;li&gt;Grab bars in bathrooms, which can help older people and people with mobility impairments stay safe.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Housing stability</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/housing-stability/</link>
+      <pubDate>Fri, 28 May 2021 18:02:58 +0000</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/housing-stability/</guid>
+      <description>&lt;p&gt;Most people spend most of their time in their home. That makes the home a crucial environment that can affect one&amp;rsquo;s health.&lt;/p&gt;&#xA;&lt;h3&gt;Housing stability&lt;/h3&gt;&#xA;&lt;p&gt;In NYC, about one out of every three homes is owned by the person living there - about half the national average. Owning a home is a powerful way to build intergenerational wealth, but historical and contemporary disinvestment and housing discrimination has made it hard for many New Yorkers to own homes.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lead poisoning</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/lead/</link>
+      <pubDate>Fri, 28 May 2021 18:02:58 +0000</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/lead/</guid>
+      <description>&lt;p&gt;Lead is a metal that is toxic to people. There is no safe level of lead in your body. It can cause learning and behavior problems, and delay physical growth and mental development.&lt;/p&gt;&#xA;&lt;p&gt;In the past, it was used in gasoline, paint, ceramics, caulking, pipes and solder. In 1960, NYC banned the use of lead-based paint in homes. A national ban came into effect in 1978. Leaded gasoline was phased out beginning in the 1970&amp;rsquo;s. However, lead can still be found in some products and in our environment. Layers of lead paint may still be present in older buildings and can become dangerous when the paint chips or peels or is abraded, or when renovations or repairs are conducted without properly controlling dust. Families living in older, poorly maintained housing are at higher risk for lead poisoning.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Mice and rats</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/mice-and-rats/</link>
+      <pubDate>Fri, 28 May 2021 18:02:58 +0000</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/mice-and-rats/</guid>
+      <description>&lt;p&gt;Rats and mice are common, but preventable. In NYC, rats tend to be seen on streets, alleys and sidewalks, and in yards and basements, while mice are almost always found inside buildings.&lt;/p&gt;&#xA;&lt;p&gt;Rats and mice thrive where there are sources of food and shelter and where property owners fail to prevent and adequately respond to their presence.&lt;/p&gt;&#xA;&lt;h3&gt;Mice, Rats and Health&lt;/h3&gt;&#xA;&lt;p&gt;Today, rats are recognized for their contribution to neighborhood stress, poor quality of life, contamination of food, potential threat to public health, and for their contribution to the destruction of infrastructure. Mice can contaminate food, and their urine and dander are potent allergens, which can exacerbate the symptoms of asthma in sensitive people.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Social conditions</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/social-conditions/</link>
+      <pubDate>Fri, 28 May 2021 18:02:58 +0000</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/social-conditions/</guid>
+      <description>&lt;p&gt;Social and economic conditions affect people’s health. These conditions (also called “social determinants of health”) are conditions that people may be born into or fall into over the course of their lives.&lt;/p&gt;&#xA;&lt;p&gt;People tend to be healthier when they have access to:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Economic and financial stability&lt;/li&gt;&#xA;&lt;li&gt;Higher education&lt;/li&gt;&#xA;&lt;li&gt;Adequate health care&lt;/li&gt;&#xA;&lt;li&gt;Healthy neighborhoods and safe, strong communities&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;But when people don’t have access to these conditions, they experience worse health outcomes. Discrimination based on race (and other personal or social characteristics) results in disparities in access to resources that protect and maintain health – and thus, results in unfair disparities in health outcomes. This is &lt;strong&gt;health inequity&lt;/strong&gt; – &lt;strong&gt;avoidable and unfair health outcomes.&lt;/strong&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Why violence is a public health issue</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/violence/</link>
+      <pubDate>Mon, 08 Feb 2021 08:07:31 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/violence/</guid>
+      <description>&lt;div class=&#34;border mb-4 p-1 fs-sm&#34; data-card-exclude&gt;&#xA;    &lt;i class=&#34;far fa-clock mr-1&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;Since we published this data story, some data in it have been updated. Get updated data on:&lt;ul&gt;&#xA;            &lt;li&gt;&lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/violence/?id=2400&#34;&gt;Violence&lt;/a&gt;&lt;/li&gt;&#xA;            &lt;li&gt;&lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/economic-conditions/?id=103&#34;&gt;Economic conditions&lt;/a&gt;&lt;/li&gt;&#xA;        &lt;/ul&gt;&#xA;&lt;/div&gt;&#xA;&#xA;&lt;h2&gt;Using public health to prevent violence&lt;/h2&gt;&#xA;&lt;p&gt;Experiencing violence affects people in many ways. It not only causes physical injury or death, but being exposed to it can also cause emotional and psychological trauma. Violence doesn’t just affect the immediate victim, it affects their surrounding community, too.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A brief history of redlining</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/redlining/</link>
+      <pubDate>Wed, 06 Jan 2021 08:07:31 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/redlining/</guid>
+      <description>&lt;div class=&#34;border mb-4 p-1 fs-sm&#34; data-card-exclude&gt;&#xA;    &lt;i class=&#34;far fa-clock mr-1&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;Since we published this data story, some data in it have been updated. Get updated data on:&lt;ul&gt;&#xA;            &lt;li&gt;&lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/economic-conditions/?id=103&#34;&gt;Neighborhood poverty&lt;/a&gt;&lt;/li&gt;&#xA;            &lt;li&gt;&lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/asthma/?id=2379&#34;&gt;Asthma emergency department visits (ages 5 to 17)&lt;/a&gt;&lt;/li&gt;&#xA;            &lt;li&gt;&lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/social-conditions/?id=2325&#34;&gt;Race and ethnicity&lt;/a&gt;&lt;/li&gt;&#xA;        &lt;/ul&gt;&#xA;&lt;/div&gt;&#xA;&#xA;&lt;h3&gt;Inside the 90-year-old financial policy that harms our health&lt;/h3&gt;&#xA;&lt;p&gt;In public health, we often cite structural racism to help explain health patterns in our society. But what, specifically, does this mean? A close look at the history of redlining shows this connection.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Health, housing, and history</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/housing/</link>
+      <pubDate>Wed, 06 Jan 2021 08:07:31 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/housing/</guid>
+      <description>&lt;div class=&#34;border mb-4 p-1 fs-sm&#34; data-card-exclude&gt;&#xA;    &lt;i class=&#34;far fa-clock mr-1&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;Since we published this data story, some data in it have been updated. Get updated data on:&lt;ul&gt;&#xA;            &lt;li&gt;&lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/housing-maintenance/?id=45&#34;&gt;Housing maintenance&lt;/a&gt;&lt;/li&gt;&#xA;            &lt;li&gt;&lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/economic-conditions/?id=103&#34;&gt;Neighborhood poverty&lt;/a&gt;&lt;/li&gt;&#xA;            &lt;li&gt;&lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/asthma/?id=2379&#34;&gt;Asthma emergency department visits (ages 5 to 17)&lt;/a&gt;&lt;/li&gt;&#xA;            &lt;li&gt;&lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/social-conditions/?id=2325&#34;&gt;Race and ethnicity&lt;/a&gt;&lt;/li&gt;&#xA;        &lt;/ul&gt;&#xA;&lt;/div&gt;&#xA;&#xA;&lt;h3&gt;For health, place matters&lt;/h3&gt;&#xA;&lt;p&gt;What determines whether or not you’re healthy? You may think about what you eat, whether you exercise, whether you smoke and your family medical history.&lt;/p&gt;&#xA;&#xA;&#xA;&lt;p&gt;But you may not think about &lt;a href=&#34;#healthcollapse&#34; data-toggle=&#34;collapse&#34;&#xA;        class=&#34;badge badge-pill badge-success&#34;&gt;how your home affects your health&lt;/a&gt;&#xA;    - and you may not think about the factors that influence where you live.&#xA;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Why asthma is a social justice issue</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/asthma-and-poverty/</link>
+      <pubDate>Thu, 24 Oct 2019 08:18:56 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/asthma-and-poverty/</guid>
+      <description>&lt;div class=&#34;border mb-4 p-1 fs-sm&#34; data-card-exclude&gt;&#xA;    &lt;i class=&#34;far fa-clock mr-1&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;Since we published this data story, some data in it have been updated. Get updated data on:&lt;ul&gt;&#xA;            &lt;li&gt;&lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/economic-conditions/?id=103&#34;&gt;Neighborhood poverty&lt;/a&gt;&lt;/li&gt;&#xA;            &lt;li&gt;&lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/asthma/?id=2379&#34;&gt;Asthma ED visits (age 5 to 17)&lt;/a&gt;&lt;/li&gt;&#xA;        &lt;/ul&gt;&#xA;&lt;/div&gt;&#xA;&#xA;&lt;p&gt;Poverty affects health in many ways. In New York City, the story of asthma clearly illustrates this connection.&lt;/p&gt;&#xA;&lt;p&gt;To understand the connection between poverty and asthma, take a look at this map of poverty rates in New York City, below. The darker the color, the more residents living in poverty.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Active Design, Physical Activity and Health</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/neighborhood-reports/active_design_physical_activity_and_health/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/neighborhood-reports/active_design_physical_activity_and_health/</guid>
+      <description>&lt;p&gt;The design and conditions of buildings, streets, public transportation and parks influence physical activity, use of active transportation and other healthy behavior. A neighborhood&amp;rsquo;s features can also impact the safety of its residents.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Asthma and the Environment</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/neighborhood-reports/asthma_and_the_environment/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/neighborhood-reports/asthma_and_the_environment/</guid>
+      <description>&lt;p&gt;Asthma is a leading cause of hospitalizations for children. It can be made worse by housing and neighborhood characteristics. There are powerful inequities that drive racial disparities in asthma in NYC.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Climate and Health</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/neighborhood-reports/climate_and_health/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/neighborhood-reports/climate_and_health/</guid>
+      <description>&lt;p&gt;As the climate changes, we track New York City&amp;rsquo;s risk for extreme heat, storms and flooding, and episodes of elevated ozone. These have important public health impacts: already, heat kills more people than all other natural disasters.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Housing and Health</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/neighborhood-reports/housing_and_health/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/neighborhood-reports/housing_and_health/</guid>
+      <description>&lt;p&gt;Housing conditions can drive health outcomes like asthma, lead poisoning, and carbon monoxide poisoning. We track housing neighborhood characteristics that can put people at risk - and special populations that are vulnerable.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

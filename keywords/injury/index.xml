@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Injury on Environment &amp; Health Data Portal</title>
+    <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/keywords/injury/</link>
+    <description>Recent content in Injury on Environment &amp; Health Data Portal</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 08 Nov 2025 21:14:56 -0400</lastBuildDate>
+    <atom:link href="https://a816-dohbesp.nyc.gov/IndicatorPublic/keywords/injury/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Leading causes of injuries and deaths in NYC (2021 - 2023)</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/leading-causes/</link>
+      <pubDate>Sat, 08 Nov 2025 21:14:56 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/leading-causes/</guid>
+      <description>&lt;p&gt;This tool shows the leading causes of emergency department visits (ED visits), hospitalizations, and deaths in New York City with a special focus on injuries by age group.&lt;/p&gt;&#xA;&lt;p&gt;Showing injuries by severity (ED visits, hospitalizations, or deaths) demonstrates patterns of harm. While many injuries can cause deaths, some, such as those caused by firearms, are more deadly. Unintentional falls, on the other hand, are the leading cause of non-fatal injury ED visits and hospitalizations.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Injury and violence</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/key-topics/injury-and-violence/</link>
+      <pubDate>Fri, 01 Oct 2021 07:59:16 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/key-topics/injury-and-violence/</guid>
+      <description>&lt;p&gt;Injuries, whether intentional or unintentional, are a significant cause of death among New Yorkers. Each injury death is tragic and virtually all are preventable.&lt;/p&gt;&#xA;&lt;p&gt;Violence is a public health issue. Violence, which includes harm to others as well as harm to oneself, affects not just the victim but also the community in which it happens. Experiencing and witnessing violence can lead to poor birth outcomes, developmental delays in children, physical and mental illness, and early death.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Violence</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/violence/</link>
+      <pubDate>Fri, 28 May 2021 18:02:58 +0000</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/violence/</guid>
+      <description>&lt;p&gt;Violence is the use of physical, verbal and/or emotional force to injure, harm, abuse, damage or destroy. While violence can be self-inflicted, community violence occurs outside the home between people who or may not know each other.&lt;/p&gt;&#xA;&lt;p&gt;Violence is frequently described through homicide statistics. While homicide is a leading cause of death, especially among 15–34-year-olds, and captures the most severe form of violence, non-fatal violence-related injuries are much more common and help paint the larger picture on the burden of violence and its impact on the health and future of individuals, families, and communities.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

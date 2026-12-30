@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Heat on Environment &amp; Health Data Portal</title>
+    <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/keywords/heat/</link>
+    <description>Recent content in Heat on Environment &amp; Health Data Portal</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 14 Jun 2026 10:14:56 -0400</lastBuildDate>
+    <atom:link href="https://a816-dohbesp.nyc.gov/IndicatorPublic/keywords/heat/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Interactive Heat Vulnerability Index</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/hvi/</link>
+      <pubDate>Wed, 25 Aug 2021 10:49:05 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/hvi/</guid>
+      <description>&lt;p&gt;Hot weather is dangerous. In New York City – and across the country – more people die from heat than from all other natural disasters combined. As our climate continues to warm, we expect more heat events that can put people’s lives at risk.&lt;/p&gt;&#xA;&lt;p&gt;In New York City, the risk of death from heat is unfairly distributed across neighborhoods. We identified neighborhood environmental and social factors associated with increased risk to create a heat vulnerability index. This can identify neighborhoods at highest risk and help inform neighborhood-level policies and programs that can protect people - sending resources to where they&amp;rsquo;re needed the most.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Your heat story</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/heat-story/</link>
+      <pubDate>Mon, 28 Apr 2025 11:51:01 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/heat-story/</guid>
+      <description>&lt;p&gt;As climate change worsens, extreme heat becomes more frequent and more intense. &lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/localtemp/&#34;&gt; Cities get even hotter because of the urban heat island effect.&lt;/a&gt; But even within New York City, some areas are hotter than others.&lt;/p&gt;&#xA;&lt;p&gt;Heat can &lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/heat/&#34;&gt; harm people’s health and more than 500 people die from heat-related causes each year in New York City.&lt;/a&gt; But these health impacts are not distributed equally; historic patterns of discrimination and disinvestment create disproportionate public health impacts from heat. For example, &lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/heat-report/&#34;&gt;death rates are higher among Black New Yorkers and in neighborhoods with more residents living below the poverty line.&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Real-time heat-related illness</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/heat-syndrome/</link>
+      <pubDate>Mon, 30 Aug 2021 11:51:01 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/heat-syndrome/</guid>
+      <description>&lt;p&gt;The weather forecast is the best way to predict heat-related health outcomes.&lt;/p&gt;&#xA;&lt;p&gt;We can also track heat-related illness with near real-time electronic data from emergency departments at hospitals throughout NYC. These data include illnesses directly attributed to heat (including heat exhaustion, muscle cramps, fainting and heat stroke), not the full burden of heat-related health impacts.&lt;/p&gt;&#xA;&lt;p&gt;We track these outcomes citywide by using a system called &lt;strong&gt;syndromic surveillance&lt;/strong&gt; which lets us know how many people who visit the emergency room (ED) are being affected by certain health conditions. About 10,000 patients visit the ED per day in NYC, and reasons for their visits are captured in hospital records. These reasons are de-identified and sent to the Health Department. The Health Department then searches the records for diagnostic codes (when available) and words describing why patients are at the ED to track specific health conditions in near real-time and understand citywide trends.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>2026 NYC Heat-Related Mortality Report</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/heat-report/</link>
+      <pubDate>Sun, 14 Jun 2026 10:14:56 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/heat-report/</guid>
+      <description>&lt;p&gt;Each summer, on average, more than 500 New Yorkers die prematurely because of hot weather in New York City (NYC). These heat-related deaths account for about 3% of all deaths over the warm season months of May through September.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>2025 NYC Heat-Related Mortality Report</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/heat-report-archive/2025/</link>
+      <pubDate>Mon, 16 Jun 2025 10:14:56 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/heat-report-archive/2025/</guid>
+      <description>&lt;p&gt;Each summer, on average, more than 500 New Yorkers die prematurely because of hot weather in New York City (NYC). These heat-related deaths account for about 3% of all deaths over the warm season months of May through September.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>2024 NYC Heat-Related Mortality Report</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/heat-report-archive/2024/</link>
+      <pubDate>Wed, 08 Sep 2021 11:14:56 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/heat-report-archive/2024/</guid>
+      <description>&lt;p&gt;Each summer, on average, an estimated 350 New Yorkers die prematurely because of hot weather in New York City (NYC). These heat-related deaths account for about 2% of all deaths over the warm season months of May through September.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>NYC is working to protect your health — but we can’t do it alone</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/federal-funding/</link>
+      <pubDate>Tue, 04 Nov 2025 08:49:22 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/federal-funding/</guid>
+      <description>&lt;p&gt;New Yorkers benefit from one of the largest health departments in the world. And at the NYC Health Department, we have one of the most robust environmental health programs in the country. From investigating foodborne illnesses, to monitoring local air, to creating guidance before deadly storms or extreme heat — and much more — the Health Department&amp;rsquo;s work supports the health of all New Yorkers.&lt;/p&gt;&#xA;&lt;p&gt;But we can’t do it alone. We depend on a broad network of public-sector resources from the city, state and federal government to plan for and protect New Yorkers against many public health threats.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Energy is critical for health and climate resilience — but not all New Yorkers may be able to afford it</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/energy-insecurity/</link>
+      <pubDate>Tue, 24 Jun 2025 09:01:00 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/energy-insecurity/</guid>
+      <description>&lt;p&gt;Whether it’s electricity powering air conditioning in the summer, gas or oil heating in the winter, or the other forms that energy can take, people need energy to stay healthy and safe. Energy also powers life-sustaining medical equipment, keeps refrigerators running at safe temperatures for food and medicines, and lets us charge phones needed to call for help and get information during an emergency. But not every New Yorker can afford the energy they need. While conserving energy is good for the environment, being forced to go without energy when it’s needed due to cost is dangerous to health. When people can’t afford to pay their energy bill or to purchase or maintain a heating or cooling system, it’s a form of energy insecurity. Due to rising outdoor temperatures, the demand for energy to keep us safe goes up, and so do the costs.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Accessibility</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/key-topics/accessibility/</link>
+      <pubDate>Tue, 03 Jun 2025 12:33:17 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/key-topics/accessibility/</guid>
+      <description>&lt;p&gt;About 10% of New Yorkers have a disability with varying access needs. The environment can create barriers to meet those needs, or remove those barriers.&lt;/p&gt;&#xA;&lt;p&gt;For example, when someone who needs electric medical equipment has access to reliable and affordable energy, or someone who uses a wheelchair or scooter has access to smooth, crack-free streets and sidewalks, and transit stations with working elevators. While there is no one-size-fits-all approach to ensuring accessibility in every context, there are so many ways to improve it: we can ensure ASL interpretation is available at doctor’s offices and safety trainings, evacuation plans for storms include guidance for people using mobility aids, and parks are close and easy to visit for physical activity.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Stay safe from heat and air pollution</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/cooling-info/</link>
+      <pubDate>Sun, 01 Jun 2025 11:51:01 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/cooling-info/</guid>
+      <description>&lt;p&gt;When it is hot and the air outside is unhealthy, how can you stay safe?&lt;/p&gt;&#xA;&lt;p&gt;Answer these questions - for you, or for someone in your household - to get tips on how to stay safe on hot days. &lt;a href=&#34;https://www.nyc.gov/site/doh/providers/emergency-prep/heat-and-medications.page&#34;&gt;Medications and certain conditions might mean different recommendations for you.&lt;/a&gt; These are general tips, not personal medical advice.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Climate and health</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/key-topics/climatehealth/</link>
+      <pubDate>Sun, 03 Oct 2021 12:33:17 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/key-topics/climatehealth/</guid>
+      <description>&lt;p&gt;Climate, including extreme weather, has a direct impact on health. As NYC&amp;rsquo;s climate changes, along with the world&amp;rsquo;s climate, we expect more frequent and intense heat waves, increased rainfall and more severe storms. These will add to existing weather-related risks. Already, heat kills more people than all other natural disasters combined.&lt;/p&gt;&#xA;&lt;p&gt;In New York City, those most vulnerable to the dangers of hot weather are older adults and people with health conditions like heart disease, diabetes, and cognitive impairment - especially those in low-income, Black, and Brown communities. Air conditioning is the best defense against the heat. Equitable access and responsible use of air conditioning is crucial to protect the lives of all New Yorkers while reducing impacts on the environment.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>2021 NYC Heat-Related Mortality Report</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/heat-report-archive/2021/</link>
+      <pubDate>Wed, 08 Sep 2021 11:14:56 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/heat-report-archive/2021/</guid>
+      <description>&lt;h2&gt;Summary: Heat Stress Deaths&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Each summer from 2010-2019, there were, on average,10 heat stress deaths (those caused directly by heat) in New York City (NYC).&lt;/li&gt;&#xA;&lt;li&gt;Lack of home air conditioning (AC) continues to be an important risk factor for heat stress death. Among those who died from heat stress, the place of death was most often an un-air-conditioned home.&lt;/li&gt;&#xA;&lt;li&gt;Black New Yorkers are more likely to die from heat stress, with death rates two times higher than among other New Yorkers. This inequity is the result of past and current structural racism that creates economic, educational, health care, housing, and other systems that benefit white people, but put at a disadvantage Black, Indigenous and other people of color.&lt;/li&gt;&#xA;&lt;li&gt;Even though the number of heat stress deaths has decreased in recent years, the racial inequity persists.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2&gt;Summary: Heat-Exacerbated Deaths and Neighborhood Impacts&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;From 2010-2018, there was an average of approximately 100 heat-exacerbated deaths (those caused indirectly by heat, such as by aggravating an underlying illness) each summer associated with extreme heat events, which are defined as at least 2 consecutive days with 95°F or higher daily maximum heat index (HI) or any day with a maximum HI of 100°F or higher, the threshold used for the City&amp;rsquo;s heat advisory.&lt;/li&gt;&#xA;&lt;li&gt;An estimated 350 heat-exacerbated deaths were associated on average each year with hot days overall – daily maximum temperature above 82°F – or about 2% of all natural-cause deaths over summer.&lt;/li&gt;&#xA;&lt;li&gt;Heat-exacerbated mortality is higher in neighborhoods that are home to a greater proportion of Black New Yorkers, reflecting the impacts of structural racism at the neighborhood level. Heat-exacerbated mortality is also higher in communities with a greater proportion of people with household incomes below the federal poverty line.&lt;/li&gt;&#xA;&lt;li&gt;Summers are growing hotter. Although the number of days meeting the National Weather Service extreme heat threshold has stayed constant, the number of non-extreme hot days, (i.e., days with temperature below the heat advisory threshold) is increasing, contributing the most to heat-exacerbated deaths each summer and highlighting the need for heat-mitigation outside of emergency response measures.&lt;/li&gt;&#xA;&lt;li&gt;Emergency response to extreme heat must be coupled with equitable investments in structural interventions and heat mitigation measures to protect New Yorkers throughout the increasingly hot summer weather.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2&gt;Introduction&lt;/h2&gt;&#xA;&lt;p&gt;Hot weather is dangerous to health, sometimes resulting in death.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>2022 NYC Heat-Related Mortality Report</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/heat-report-archive/2022/</link>
+      <pubDate>Wed, 08 Sep 2021 11:14:56 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/heat-report-archive/2022/</guid>
+      <description>&lt;h2&gt;Summary&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Each summer, an estimated 370 New Yorkers die prematurely because of hot weather in New York City (NYC). These heat-related deaths account for about 2% of all deaths over the warm season months of May - September. Of the 370 deaths:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;From 2011-2020, there was an average of 10 heat-stress deaths (caused directly by heat).&lt;/li&gt;&#xA;&lt;li&gt;From 2011-2019, there was an average of about 360 heat-exacerbated deaths (caused indirectly by heat aggravating an underlying illness).&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Black New Yorkers are more likely to die from heat stress, with death rates two times higher than among White New Yorkers. This inequity is due to past and current structural racism that creates economic, health care, housing, energy, and other systems that benefit white people and disadvantage people of color.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>2023 NYC Heat-Related Mortality Report</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/heat-report-archive/2023/</link>
+      <pubDate>Wed, 08 Sep 2021 11:14:56 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/heat-report-archive/2023/</guid>
+      <description>&lt;h2&gt;Summary&lt;/h2&gt;&#xA;&lt;div class=&#34;asidebox mb-2&#34;&gt;&#xA;        &lt;p class=&#34;fs-sm&#34;&gt;This report was corrected on Apr. 2, 2025, after we identified an error. The number of heat-exacerbated deaths was corrected from 345 to 555 and corresponding Figures 3 and 4 in the report were updated. We apologize for this error. &lt;a href=&#34;#&#34; data-toggle=&#34;modal&#34; data-target=&#34;#noteModal&#34;&gt; More details on the correction&lt;/a&gt;.&lt;/p&gt;&#xA;      &lt;/div&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Each summer, on average, &lt;strong&gt;an estimated 560 New Yorkers die prematurely because of hot weather&lt;/strong&gt; in New York City (NYC). These heat-related deaths account for about 3% of all deaths over the warm season months of May through September. Of the 560 deaths:&#xA;&lt;ul&gt;&#xA;&lt;li&gt;From 2012-2021, there were an average of &lt;strong&gt;7 heat-stress deaths&lt;/strong&gt; (caused directly by heat).&lt;/li&gt;&#xA;&lt;li&gt;From 2016-2020, there were an average of about &lt;strong&gt;555 heat-exacerbated deaths&lt;/strong&gt; (caused indirectly by heat aggravating an underlying illness).&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Heat-exacerbated deaths have been increasing in the past decade&lt;/strong&gt;, mainly due to hotter summers overall with more “non-extreme hot days” of 82°F or up to but below the extreme heat threshold.  &lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Black New Yorkers are more likely to die from heat stress&lt;/strong&gt;, with death rates two times higher than White New Yorkers. This inequity is due to past and current structural racism that creates economic, health care, housing, energy, and other systems that benefit White people and disadvantage people of color.  &lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Lack of access to home air conditioning (AC) is an important risk factor for heat-stress death.&lt;/strong&gt; Among those who died from heat stress, the place of death was most often an un-air-conditioned home.&lt;/li&gt;&#xA;&lt;li&gt;NYC summers are getting hotter because of climate change. &lt;strong&gt;Emergency response to extreme heat must be coupled with equitable investments in structural interventions and heat mitigation measures that reduce risk throughout the season.&lt;/strong&gt; For example, New Yorkers will need energy efficient home cooling that they can afford to run, while tree planting and greening can help reduce local temperatures while providing shade.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr class=&#34;my-4&#34; /&gt;&#xA;&lt;h2&gt;Introduction&lt;/h2&gt;&#xA;&lt;p&gt;Hot weather is dangerous to health, sometimes resulting in death. Heat-related deaths are preventable. In this third annual report on heat-related mortality, the NYC Health Department examined data from 2012-2021.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The urban heat island effect in NYC</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/urban-heat-island/</link>
+      <pubDate>Fri, 20 Aug 2021 12:52:43 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/urban-heat-island/</guid>
+      <description>&lt;div class=&#34;border mb-4 p-1 fs-sm&#34; data-card-exclude&gt;&#xA;    &lt;i class=&#34;far fa-clock mr-1&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;Since we published this data story, some data in it have been updated. Get updated data on:&lt;ul&gt;&#xA;            &lt;li&gt;&lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/climate/?id=2143&#34;&gt;Climate&lt;/a&gt;&lt;/li&gt;&#xA;        &lt;/ul&gt;&#xA;&lt;/div&gt;&#xA;&#xA;&lt;p&gt;In New York City and across the country, more people die from extreme heat than from all other natural disasters combined. To understand how to keep New Yorkers safe from extreme heat, we studied neighborhood factors that affect temperature, and found that grass, shrubs, and trees can play a major role. Let’s take a look.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Weather-related illness</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/weather-related-illness/</link>
+      <pubDate>Fri, 28 May 2021 18:02:58 +0000</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/weather-related-illness/</guid>
+      <description>&lt;p&gt;The climate of a region is characterized by its usual weather conditions, seasons, and patterns in extreme weather events such as heat waves, droughts, and hurricanes. New York City (NYC) faces public health risks from extreme weather events such as heat waves and coastal storms. With climate change, the severity of some of these risks will increase. A 2013 New York City Panel on Climate Change (NPCC) report predicts that by the 2020s, average summer temperatures in New York City will increase by 2.0°F to 3.0°F compared to a 1971-2000 baseline. Heat waves will become more frequent, intense, and longer in duration. Rainfall and precipitation are expected to increase, together with another 4-8 inches of sea level rise and increased probability of coastal storms with flooding (NPCC, Climate Risk Information, 2013).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Protecting New Yorkers from extreme heat</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/heat/</link>
+      <pubDate>Wed, 09 Sep 2020 08:33:22 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/heat/</guid>
+      <description>&lt;p&gt;&lt;em&gt;Updated heat mortality analyses and public health information are available in the annual &lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/heat-report/&#34;&gt;NYC Heat Mortality Report.&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&#xA;&lt;div class=&#34;border mb-4 p-1 fs-sm&#34; data-card-exclude&gt;&#xA;    &lt;i class=&#34;far fa-clock mr-1&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;Since we published this data story, some data in it have been updated. Get updated data on:&lt;ul&gt;&#xA;            &lt;li&gt;&lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/weather-related-illness/?id=2074&#34;&gt;Heat stress: deaths&lt;/a&gt;&lt;/li&gt;&#xA;            &lt;li&gt;&lt;a href=&#34;https://a816-dohbesp.nyc.gov/IndicatorPublic/data-explorer/climate/?id=2185&#34;&gt;Household air conditioning&lt;/a&gt;&lt;/li&gt;&#xA;        &lt;/ul&gt;&#xA;&lt;/div&gt;&#xA;&#xA;&lt;p&gt;Hot weather is dangerous. In New York City and across the country, more people on average die from extreme heat each year than from all other natural disasters.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>What hot weather means for food safety</title>
+      <link>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/food/</link>
+      <pubDate>Thu, 24 Oct 2019 08:18:56 -0400</pubDate>
+      <guid>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-stories/food/</guid>
+      <description>&lt;p&gt;New Yorkers eat out more than a billion times a year. To help keep diners safe, the Health Department educates restaurant operators about food safety practices and inspects all 27,000 city restaurants at least once a year. Over 90 percent of NYC restaurants have &amp;ldquo;A&amp;rdquo; grades in the window, showing excellent compliance with food safety requirements.&lt;/p&gt;&#xA;&lt;p&gt;However, warmer weather creates special challenges keeping food safe. We dug into the data to find out how hot weather affects food safety.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
