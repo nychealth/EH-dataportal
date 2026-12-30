@@ -53,7 +53,7 @@ Pay special attention to `categories`, which determines which Key Topic pages a 
 
 ## Leave "Published on" alone when updating a story
 
-Keep `date` as the original publish date. When you change a story's text, data, charts, images or where its links go, its "Last updated" date appears automatically on the day the change goes into `production`. Typo fixes, formatting, alt text and accessibility fixes are recognized and don't change it. If the date is wrong for an edit, ask a developer to override it; to set it yourself, add `lastmod:` to the front matter. Details are in [readme-development.md](readme-development.md).
+Keep `date` as the original publish date. When you change a story's text, data, charts, images or where its links go, its "Last updated" date appears automatically on the day the change goes into `production`. Typo fixes, formatting, alt text and accessibility fixes are recognized and don't change it. If the date is wrong for an edit, ask a developer to override it; to set it yourself, add `lastmod:` to the front matter. What counts is listed in [documents/last-updated-dates.md](documents/last-updated-dates.md).
 
 ## Follow basic accessibility heuristics 
 

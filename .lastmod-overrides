@@ -6,9 +6,10 @@
 # in the merge message), instead of adding it here.
 #
 # Seeded 2026-12-08 from the classifier's disagreements with 226 hand-labelled commits
-# (scripts/content-lastmod-labels.txt), keeping only those where the classifier was clearly wrong. To find what decided a page's date, run
-# `node scripts/content-lastmod.mjs --report <file>` and read the page's entry in
-# data/generated/content_lastmod.json.
+# (scripts/content-lastmod-labels.txt), keeping only those where the classifier was clearly
+# wrong. To find what decided a page's date, run `npm run lastmod:report`: the page's entry in
+# data/generated/content_lastmod.json names the commit, and content_lastmod_report.json beside
+# it gives every change's verdict. documents/last-updated-dates.md has the rules.
 
 # Read as updates, but nothing a reader would call new
 skip 1908469128  # 2026-10-28 hand-written update notice converted to the updateflag shortcode

@@ -129,5 +129,5 @@ documents/rat-report-2026-figures-to-confirm.html
 # git submodule foreach against a submodule with no .gitmodules entry (audit R8).
 /.worktrees/
 
-# generated before each build by scripts/content-lastmod.mjs
+# generated before each build by scripts/content-lastmod.mjs, with its --report output
 data/generated/

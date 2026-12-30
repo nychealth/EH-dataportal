@@ -9,8 +9,9 @@
 // The rules, per page (an index*.md in a leaf bundle, or a standalone .md):
 //   - A change is any non-merge commit touching the page file, or any file in its bundle.
 //   - It counts when a reader would see it: content-lastmod-classify.mjs compares the visible
-//     text of each markdown version, and counts any change to a data file. Formatting, markup,
-//     link, image, code and metadata changes do not count.
+//     text, charts, images, update notices and link targets of each markdown version, and the
+//     values of each data file. Formatting, markup, code and metadata changes do not count.
+//     documents/last-updated-dates.md has the full table.
 //   - Overrides beat the classifier, for the commits it gets wrong. [no-lastmod] in a commit's
 //     message, or in the merge that landed it (a PR title is in the merge message), skips it;
 //     [lastmod] counts it. .lastmod-overrides does the same by hash, for commits already made.
@@ -24,8 +25,9 @@
 // --strict turns that into exit 1, which is what CI wants.
 //
 // Run: npm run lastmod            (then hugo serve, to see the dates locally)
+//      npm run lastmod:report     also every change's verdict, as JSON, in REPORT_FILE
 //      node scripts/content-lastmod.mjs --strict
-//      node scripts/content-lastmod.mjs --report <file>    every change's verdict, as JSON
+//      node scripts/content-lastmod.mjs --report [file]    the report, to another path if given
 //      node scripts/content-lastmod.mjs --no-overrides     the classifier alone, for tuning it
 
 import { execFileSync, spawnSync } from "node:child_process";
@@ -38,6 +40,8 @@ import { changedWords, classifyChange, needsContents, visibleWords } from "./con
 const REPO_ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const CONTENT_DIR = join(REPO_ROOT, "content");
 const OUT_FILE = join(REPO_ROOT, "data", "generated", "content_lastmod.json");
+// beside the dates, so the same .gitignore line covers it
+const REPORT_FILE = join(REPO_ROOT, "data", "generated", "content_lastmod_report.json");
 const OVERRIDES_FILE = join(REPO_ROOT, ".lastmod-overrides");
 
 // Content sections whose pages get a date, relative to content/.
@@ -69,8 +73,9 @@ for (let i = 0; i < args.length; i++) {
         strict = true;
     } else if (args[i] === "--no-overrides") {
         useOverrides = false;
-    } else if (args[i] === "--report" && args[i + 1]) {
-        reportFile = resolve(args[++i]);
+    } else if (args[i] === "--report") {
+        // the path is optional: a following argument is one unless it is another flag
+        reportFile = args[i + 1] && !args[i + 1].startsWith("--") ? resolve(args[++i]) : REPORT_FILE;
     } else {
         console.error(`content-lastmod: unknown argument: ${args[i]}`);
         process.exit(2);
@@ -549,6 +554,8 @@ if (reportFile) {
         override: change.override,
         counted: change.counted,
     })), null, 1) + "\n");
+
+    console.log(`content-lastmod: report -> ${reportFile.startsWith(REPO_ROOT) ? reportFile.slice(REPO_ROOT.length + 1) : reportFile}`);
 }
 
 console.log(
