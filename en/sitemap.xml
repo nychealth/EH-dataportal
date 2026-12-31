@@ -22,6 +22,8 @@
     <loc>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/rat-information-portal/</loc>
     <lastmod>2021-09-08T11:14:56-04:00</lastmod></url><url>
     <loc>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/rat-report/</loc>
+    <lastmod>2026-09-14T11:14:56-04:00</lastmod></url><url>
+    <loc>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/rat-report-archive/2025/</loc>
     <lastmod>2025-12-01T11:14:56-04:00</lastmod></url><url>
     <loc>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/leading-causes/</loc>
     <lastmod>2025-11-08T21:14:56-04:00</lastmod></url><url>
@@ -91,13 +93,17 @@
                 hreflang="en"
                 href="https://a816-dohbesp.nyc.gov/IndicatorPublic/"
                 /></url><url>
+    <loc>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/</loc>
+    <lastmod>2026-09-14T11:14:56-04:00</lastmod></url><url>
+    <loc>https://a816-dohbesp.nyc.gov/IndicatorPublic/categories/pests/</loc>
+    <lastmod>2026-09-14T11:14:56-04:00</lastmod></url><url>
+    <loc>https://a816-dohbesp.nyc.gov/IndicatorPublic/keywords/pests/</loc>
+    <lastmod>2026-09-14T11:14:56-04:00</lastmod></url><url>
     <loc>https://a816-dohbesp.nyc.gov/IndicatorPublic/keywords/air-quality/</loc>
     <lastmod>2026-08-14T11:14:56-04:00</lastmod></url><url>
     <loc>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/congestion-pricing-report/</loc>
     <lastmod>2026-08-14T11:14:56-04:00</lastmod></url><url>
     <loc>https://a816-dohbesp.nyc.gov/IndicatorPublic/categories/airquality/</loc>
-    <lastmod>2026-08-14T11:14:56-04:00</lastmod></url><url>
-    <loc>https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/</loc>
     <lastmod>2026-08-14T11:14:56-04:00</lastmod></url><url>
     <loc>https://a816-dohbesp.nyc.gov/IndicatorPublic/keywords/emissions/</loc>
     <lastmod>2026-08-14T11:14:56-04:00</lastmod></url><url>
@@ -165,10 +171,6 @@
     <lastmod>2025-12-10T11:51:01-04:00</lastmod></url><url>
     <loc>https://a816-dohbesp.nyc.gov/IndicatorPublic/keywords/transit/</loc>
     <lastmod>2025-12-10T11:51:01-04:00</lastmod></url><url>
-    <loc>https://a816-dohbesp.nyc.gov/IndicatorPublic/categories/pests/</loc>
-    <lastmod>2025-12-01T11:14:56-04:00</lastmod></url><url>
-    <loc>https://a816-dohbesp.nyc.gov/IndicatorPublic/keywords/pests/</loc>
-    <lastmod>2025-12-01T11:14:56-04:00</lastmod></url><url>
     <loc>https://a816-dohbesp.nyc.gov/IndicatorPublic/keywords/deaths/</loc>
     <lastmod>2025-11-08T21:14:56-04:00</lastmod></url><url>
     <loc>https://a816-dohbesp.nyc.gov/IndicatorPublic/keywords/ed-visits/</loc>
