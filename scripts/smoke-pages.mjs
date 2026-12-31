@@ -74,8 +74,11 @@ const PAGES = [
     "data-features/heat-report-archive/2021/",      // report layout
     // report layout WITH a `js:` frontmatter param, which 2021 above does not have. That
     // <script src="{{ .Params.js }}"> carries no relURL, so it resolves against the PAGE
-    // url -- a branch nothing else in this list executes.
+    // url -- a branch only these three entries execute. The two archives are where a
+    // site-rooted path would break and the current report is not.
     "data-features/rat-report/",                    // report layout -- Datawrapper embeds, zone switchers
+    "data-features/rat-report-archive/2025/",       // report layout, nested archive URL -- its own rat-report.js copy
+    "data-features/rat-report-archive/2024/",       // report layout, nested archive URL -- its own rat-report.js copy
     "data-features/neighborhood-air-quality/",      // aqe layout
     "data-features/hvi/",                           // hvi layout
     "data-features/leading-causes/",                // leading-causes layout
